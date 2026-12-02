@@ -1,0 +1,29 @@
+# Variabili d'ambiente e segreti
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+backend/src/main/resources/application-local.*
+backend/src/main/resources/application-dev.*
+
+# Docker override locali
+docker-compose.override.yml
+
+# Java / Maven
+backend/target/
+backend/.mvn/
+*.jar
+*.log
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini

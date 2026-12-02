@@ -1,0 +1,9 @@
+{
+  "name": "ARCADE Milano 2026 App",
+  "short_name": "ARCADE 26",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#6366f1",
+  "icons": []
+}
