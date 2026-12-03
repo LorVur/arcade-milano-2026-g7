@@ -30,9 +30,20 @@ public class KpiAndSimulatorService {
         this.anomalyRepo = anomalyRepo;
     }
 
-    // 1. PORTALE ESPOSITORE: Row-Level Security applicativa (blocco 403 se chiede dati di un altro espositore)
+    // 1. PORTALE ESPOSITORE: Row-Level Security applicativa (blocco 403 + log audit su anomaly_logs)
     public Map<String, Object> getExhibitorDashboard(String requestedIdEspositore, UserPrincipal user) {
         if (user.isEspositore() && !Objects.equals(user.idEspositore(), requestedIdEspositore)) {
+            String codiceStand = user.codiceStand() != null ? user.codiceStand() : "N/D";
+            anomalyRepo.save(new AnomalyLog(
+                    "PORTALE_ESPOSITORE",
+                    "ACCESSO_NON_AUTORIZZATO_403",
+                    "Tentativo di lettura KPI dell'espositore " + requestedIdEspositore
+                            + " da parte dello stand " + codiceStand
+                            + " (espositore " + user.idEspositore() + ").",
+                    codiceStand,
+                    "BLOCCATO_403"
+            ));
+
             throw new ResponseStatusException(
                     HttpStatus.FORBIDDEN,
                     "Accesso negato (403): un espositore può consultare esclusivamente i propri dati."
