@@ -1,0 +1,136 @@
+id_espositore,ragione_sociale,partita_iva,settore,citta,referente,email_referente
+ESP001,Onda Collectibles S.p.A.,25634216073,Merchandise e collezionismo,Varsavia,Matteo Bruno,commerciale@onda-merchandise.example.org
+ESP002,Sestante Merch S.r.l.,30365414586,Merchandise e collezionismo,Milano,Luca Greco,commerciale@sestante-merchandise.example.org
+ESP003,Corallo Gear S.p.A.,01965569816,Hardware e periferiche,Padova,Marco Costa,commerciale@corallo-hardware.example.org
+ESP004,Elica Games S.r.l.,56159514846,Publisher,Londra,Andrea Esposito,commerciale@elica-publisher.example.org
+ESP005,Eclisse Devices S.r.l.,29946804436,Hardware e periferiche,Varsavia,Irene Fontana,commerciale@eclisse-hardware.example.org
+ESP006,Pixelia Pixel S.r.l.s.,21489513433,Studio indie,Milano,Marco Marino,commerciale@pixelia-studio.example.org
+ESP007,Rombo Craft S.r.l.s.,76936763201,Cosplay e artigianato,Napoli,Davide Fontana,commerciale@rombo-cosplay.example.org
+ESP008,Brina Games S.r.l.s.,17278895798,Publisher,Varsavia,Davide Moretti,commerciale@brina-publisher.example.org
+ESP009,Magma TV S.r.l.,48734714345,Media e streaming,Milano,Chiara Esposito,commerciale@magma-media.example.org
+ESP010,Dinamo Labs S.r.l.s.,31665876036,Hardware e periferiche,Milano,Anna Moretti,commerciale@dinamo-hardware.example.org
+ESP011,Idra Entertainment S.r.l.s.,46688937346,Publisher,Milano,Anna Gallo,commerciale@idra-publisher.example.org
+ESP012,Pino Pixel,27298069901,Studio indie,Parigi,Chiara Fontana,commerciale@pino-studio.example.org
+ESP013,Bussola Gear S.r.l.s.,65375564641,Hardware e periferiche,Milano,Marco Conti,commerciale@bussola-hardware.example.org
+ESP014,Nuvola Tech S.p.A.,00330923271,Hardware e periferiche,Varsavia,Marta Conti,commerciale@nuvola-hardware.example.org
+ESP015,Rubino Tech S.p.A.,24190496631,Hardware e periferiche,Roma,Andrea Ferrari,commerciale@rubino-hardware.example.org
+ESP016,Vela Collectibles S.r.l.s.,58651850671,Merchandise e collezionismo,Genova,Irene Esposito,commerciale@vela-merchandise.example.org
+ESP017,Zinco Energy S.r.l.s.,98776945314,Food & beverage,Napoli,Irene Mancini,commerciale@zinco-food.example.org
+ESP018,Tasso Shop S.r.l.,52735454948,Retail e distribuzione,Firenze,Sara Marino,commerciale@tasso-retail.example.org
+ESP019,Airone Pixel APS,83777014363,Studio indie,Genova,Stefano Conti,commerciale@airone-studio.example.org
+ESP020,Quota Energy S.p.A.,57444313518,Food & beverage,Firenze,Elena Moretti,commerciale@quota-food.example.org
+ESP021,Opale Gear S.r.l.,13435240824,Hardware e periferiche,Milano,Andrea Esposito,commerciale@opale-hardware.example.org
+ESP022,Lampo Pixel APS,10947775204,Studio indie,Roma,Sara Mancini,commerciale@lampo-studio.example.org
+ESP023,Ferro Media S.p.A.,22941318699,Media e streaming,Londra,Irene Fontana,commerciale@ferro-media.example.org
+ESP024,Icaro Shop S.p.A.,49909133412,Retail e distribuzione,Bologna,Sara Romano,commerciale@icaro-retail.example.org
+ESP025,Grifone Studios S.p.A.,97403447134,Publisher,Parigi,Luca Marino,commerciale@grifone-publisher.example.org
+ESP026,Fonte Workshop,21024994717,Studio indie,Bergamo,Anna Greco,commerciale@fonte-studio.example.org
+ESP027,Torre Institute S.r.l.,71906594013,Formazione,Padova,Marco Romano,commerciale@torre-formazione.example.org
+ESP028,Duna Channel S.r.l.,42967175655,Media e streaming,Bologna,Francesca Costa,commerciale@duna-media.example.org
+ESP029,Urano Workshop S.r.l.s.,68071545168,Studio indie,Varsavia,Simone Bianchi,commerciale@urano-studio.example.org
+ESP030,Uragano Gear S.r.l.,97703482477,Hardware e periferiche,Milano,Paolo Romano,commerciale@uragano-hardware.example.org
+ESP031,Brezza Store S.r.l.,86131712748,Retail e distribuzione,Parigi,Stefano Moretti,commerciale@brezza-retail.example.org
+ESP032,Castoro Labs S.r.l.,63982146584,Hardware e periferiche,Bergamo,Andrea Moretti,commerciale@castoro-hardware.example.org
+ESP033,Zefiro Toys S.r.l.s.,87558867533,Merchandise e collezionismo,Napoli,Simone Bianchi,commerciale@zefiro-merchandise.example.org
+ESP034,Gelso Shop S.r.l.,66270289517,Retail e distribuzione,Varsavia,Giulia Esposito,commerciale@gelso-retail.example.org
+ESP035,Isola Snack S.r.l.s.,17459615865,Food & beverage,Milano,Sara Marino,commerciale@isola-food.example.org
+ESP036,Delta Workshop S.r.l.s.,31611724005,Studio indie,Bergamo,Matteo Conti,commerciale@delta-studio.example.org
+ESP037,Polaris Snack S.r.l.s.,86922219693,Food & beverage,Torino,Paolo Fontana,commerciale@polaris-food.example.org
+ESP038,Vento Pixel,40748217594,Studio indie,Parigi,Marta Fontana,commerciale@vento-studio.example.org
+ESP039,Sole Merch S.r.l.s.,67136959440,Merchandise e collezionismo,Padova,Giulia Bianchi,commerciale@sole-merchandise.example.org
+ESP040,Menta Toys S.r.l.,43953394210,Merchandise e collezionismo,Varsavia,Marco Conti,commerciale@menta-merchandise.example.org
+ESP041,Nebula Studio S.r.l.s.,45623285884,Studio indie,Padova,Stefano Bruno,commerciale@nebula-studio.example.org
+ESP042,Orbita Workshop APS,17123685160,Studio indie,Roma,Irene Conti,commerciale@orbita-studio.example.org
+ESP043,Scirocco Workshop S.r.l.s.,96513709859,Studio indie,Milano,Irene Bruno,commerciale@scirocco-studio.example.org
+ESP044,Baia Studio APS,20047113826,Studio indie,Genova,Simone Esposito,commerciale@baia-studio.example.org
+ESP045,Eco Collectibles S.r.l.,79640537735,Merchandise e collezionismo,Genova,Matteo Bianchi,commerciale@eco-merchandise.example.org
+ESP046,Saetta Snack S.p.A.,17139005329,Food & beverage,Milano,Elena Ricci,commerciale@saetta-food.example.org
+ESP047,Lumen Merch S.r.l.,52904228421,Merchandise e collezionismo,Torino,Giulia Conti,commerciale@lumen-merchandise.example.org
+ESP048,Vesta Collective APS,95024026811,Studio indie,Varsavia,Matteo Ferrari,commerciale@vesta-studio.example.org
+ESP049,Radice TV S.r.l.s.,90847007661,Media e streaming,Varsavia,Sara Colombo,commerciale@radice-media.example.org
+ESP050,Iride Distribuzione S.r.l.s.,12499856984,Retail e distribuzione,Parigi,Luca Ferrari,commerciale@iride-retail.example.org
+ESP051,Mandorla Merch S.r.l.,67365766156,Merchandise e collezionismo,Padova,Matteo Esposito,commerciale@mandorla-merchandise.example.org
+ESP052,Nettuno Pixel,11116152809,Studio indie,Verona,Luca Costa,commerciale@nettuno-studio.example.org
+ESP053,Ulivo Shop S.p.A.,04945198327,Retail e distribuzione,Roma,Matteo Conti,commerciale@ulivo-retail.example.org
+ESP054,Nord Entertainment S.p.A.,93689980940,Publisher,Padova,Andrea Gallo,commerciale@nord-publisher.example.org
+ESP055,Tundra Distribuzione S.r.l.s.,29612018366,Retail e distribuzione,Verona,Davide Conti,commerciale@tundra-retail.example.org
+ESP056,Ardesia Market S.r.l.s.,99102290147,Retail e distribuzione,Monaco,Irene Costa,commerciale@ardesia-retail.example.org
+ESP057,Alba Tech S.r.l.,56149784036,Hardware e periferiche,Milano,Elena Bruno,commerciale@alba-hardware.example.org
+ESP058,Giove Atelier S.p.A.,44510762268,Cosplay e artigianato,Genova,Sara Mancini,commerciale@giove-cosplay.example.org
+ESP059,Prisma Collectibles S.r.l.,60715969664,Merchandise e collezionismo,Londra,Giulia Gallo,commerciale@prisma-merchandise.example.org
+ESP060,Kappa Devices S.r.l.,51613696816,Hardware e periferiche,Verona,Paolo Gallo,commerciale@kappa-hardware.example.org
+ESP061,Salice Studio APS,81883552312,Studio indie,Firenze,Davide Esposito,commerciale@salice-studio.example.org
+ESP062,Mirto Studio APS,27799799552,Studio indie,Milano,Stefano Fontana,commerciale@mirto-studio.example.org
+ESP063,Tempesta Workshop APS,90581477005,Studio indie,Milano,Sara Mancini,commerciale@tempesta-studio.example.org
+ESP064,Ibisco Media S.r.l.,79359782071,Media e streaming,Milano,Davide Bianchi,commerciale@ibisco-media.example.org
+ESP065,Dardo Devices S.r.l.,78892554665,Hardware e periferiche,Verona,Sara Gallo,commerciale@dardo-hardware.example.org
+ESP066,Zenit Studios S.p.A.,44925192546,Publisher,Milano,Andrea Mancini,commerciale@zenit-publisher.example.org
+ESP067,Abete Workshop APS,28168505423,Studio indie,Monaco,Elena Marino,commerciale@abete-studio.example.org
+ESP068,Kobalto Atelier S.r.l.s.,14188805929,Cosplay e artigianato,Torino,Davide Romano,commerciale@kobalto-cosplay.example.org
+ESP069,Lago Merch S.p.A.,70653794738,Merchandise e collezionismo,Bergamo,Stefano Ricci,commerciale@lago-merchandise.example.org
+ESP070,Luna Connect S.r.l.,74688623924,Telecomunicazioni,Monaco,Matteo Ferrari,commerciale@luna-telecomunicazioni.example.org
+ESP071,Edera Studio APS,41247826137,Studio indie,Milano,Simone Bianchi,commerciale@edera-studio.example.org
+ESP072,Pavone Mobile S.r.l.,36153051522,Telecomunicazioni,Bergamo,Stefano Esposito,commerciale@pavone-telecomunicazioni.example.org
+ESP073,Ghiaccio Pixel APS,79010432898,Studio indie,Roma,Andrea Marino,commerciale@ghiaccio-studio.example.org
+ESP074,Orso Store S.p.A.,36971179808,Retail e distribuzione,Torino,Andrea Costa,commerciale@orso-retail.example.org
+ESP075,Canto Entertainment S.r.l.,39621851888,Publisher,Londra,Stefano Bianchi,commerciale@canto-publisher.example.org
+ESP076,Nimbo Workshop APS,40515319520,Studio indie,Verona,Davide Fontana,commerciale@nimbo-studio.example.org
+ESP077,Fiocco Props S.r.l.,22170430305,Cosplay e artigianato,Londra,Stefano Greco,commerciale@fiocco-cosplay.example.org
+ESP078,Argento Games S.r.l.,45054156676,Publisher,Bologna,Stefano Moretti,commerciale@argento-publisher.example.org
+ESP079,Lava Mobile S.r.l.,16169284511,Telecomunicazioni,Bergamo,Andrea Fontana,commerciale@lava-telecomunicazioni.example.org
+ESP080,Volpe Pixel,27570596401,Studio indie,Londra,Matteo Romano,commerciale@volpe-studio.example.org
+ESP081,Terra Atelier S.p.A.,97021355690,Cosplay e artigianato,Varsavia,Matteo Conti,commerciale@terra-cosplay.example.org
+ESP082,Aquila Drinks S.r.l.s.,92856543102,Food & beverage,Londra,Luca Greco,commerciale@aquila-food.example.org
+ESP083,Bosco Pixel S.r.l.s.,39473121727,Studio indie,Verona,Matteo Colombo,commerciale@bosco-studio.example.org
+ESP084,Cometa Campus S.r.l.,42258313237,Formazione,Genova,Matteo Fontana,commerciale@cometa-formazione.example.org
+ESP085,Fiume Merch S.p.A.,91146786691,Merchandise e collezionismo,Verona,Sara Fontana,commerciale@fiume-merchandise.example.org
+ESP086,Diadema Stream S.r.l.,28922680182,Media e streaming,Bologna,Davide Gallo,commerciale@diadema-media.example.org
+ESP087,Ippo Atelier S.r.l.,58414384249,Cosplay e artigianato,Bologna,Chiara Romano,commerciale@ippo-cosplay.example.org
+ESP088,Lupo Workshop,90010943969,Studio indie,Milano,Stefano Bruno,commerciale@lupo-studio.example.org
+ESP089,Cristallo Workshop APS,73647102767,Studio indie,Firenze,Francesca Esposito,commerciale@cristallo-studio.example.org
+ESP090,Olmo Market S.r.l.,56258815371,Retail e distribuzione,Varsavia,Paolo Esposito,commerciale@olmo-retail.example.org
+ESP091,Ferrovia Entertainment S.r.l.s.,69632595327,Publisher,Monaco,Andrea Moretti,commerciale@ferrovia-publisher.example.org
+ESP092,Tessera Studios S.r.l.s.,87339500479,Publisher,Bergamo,Giulia Ferrari,commerciale@tessera-publisher.example.org
+ESP093,Crono Energy S.r.l.,56506098358,Food & beverage,Milano,Anna Fontana,commerciale@crono-food.example.org
+ESP094,Rugiada Workshop S.r.l.s.,99121655852,Studio indie,Londra,Marco Bianchi,commerciale@rugiada-studio.example.org
+ESP095,Pietra Entertainment S.r.l.s.,78729825952,Publisher,Bergamo,Francesca Moretti,commerciale@pietra-publisher.example.org
+ESP096,Astro Workshop APS,70551694097,Studio indie,Napoli,Marco Moretti,commerciale@astro-studio.example.org
+ESP097,Estro Devices S.r.l.s.,23091307562,Hardware e periferiche,Firenze,Simone Moretti,commerciale@estro-hardware.example.org
+ESP098,Nodo Collectibles S.r.l.,28385786527,Merchandise e collezionismo,Genova,Marta Moretti,commerciale@nodo-merchandise.example.org
+ESP099,Falco Labs S.r.l.,48434437575,Hardware e periferiche,Bergamo,Luca Mancini,commerciale@falco-hardware.example.org
+ESP100,Gemma Toys S.p.A.,52404157473,Merchandise e collezionismo,Padova,Marta Esposito,commerciale@gemma-merchandise.example.org
+ESP101,Gufo Games S.p.A.,30833016571,Publisher,Milano,Davide Costa,commerciale@gufo-publisher.example.org
+ESP102,Indaco Pixel S.r.l.s.,73454019380,Studio indie,Parigi,Davide Bianchi,commerciale@indaco-studio.example.org
+ESP103,Mare Props S.r.l.s.,72400499154,Cosplay e artigianato,Monaco,Chiara Fontana,commerciale@mare-cosplay.example.org
+ESP104,Dora Tech S.r.l.s.,52742054932,Hardware e periferiche,Parigi,Francesca Colombo,commerciale@dora-hardware.example.org
+ESP105,Borea Drinks S.r.l.,22753046374,Food & beverage,Bergamo,Giulia Greco,commerciale@borea-food.example.org
+ESP106,Giada Collective,01742684145,Studio indie,Napoli,Paolo Esposito,commerciale@giada-studio.example.org
+ESP107,Ermes Channel S.r.l.s.,95687833918,Media e streaming,Genova,Sara Ferrari,commerciale@ermes-media.example.org
+ESP108,Drago Games S.r.l.,98225871397,Publisher,Varsavia,Marco Fontana,commerciale@drago-publisher.example.org
+ESP109,Bronzo Studios S.r.l.,79087406403,Publisher,Milano,Simone Conti,commerciale@bronzo-publisher.example.org
+ESP110,Vulcano Studio APS,17046226567,Studio indie,Londra,Sara Esposito,commerciale@vulcano-studio.example.org
+ESP111,Cedro Workshop,12868230047,Studio indie,Parigi,Anna Marino,commerciale@cedro-studio.example.org
+ESP112,Lanterna Gear S.r.l.,24310690331,Hardware e periferiche,Milano,Irene Bianchi,commerciale@lanterna-hardware.example.org
+ESP113,Faro Tech S.r.l.,67383028439,Hardware e periferiche,Verona,Paolo Bruno,commerciale@faro-hardware.example.org
+ESP114,Tigre Merch S.r.l.,64408926870,Merchandise e collezionismo,Londra,Francesca Costa,commerciale@tigre-merchandise.example.org
+ESP115,Vortice Energy S.r.l.s.,62873342708,Food & beverage,Parigi,Chiara Mancini,commerciale@vortice-food.example.org
+ESP116,Meteora Labs S.r.l.,51751830469,Hardware e periferiche,Milano,Elena Ricci,commerciale@meteora-hardware.example.org
+ESP117,Ostrica Stream S.r.l.,40331739363,Media e streaming,Bergamo,Anna Fontana,commerciale@ostrica-media.example.org
+ESP118,Gabbiano Campus S.r.l.,44587717535,Formazione,Parigi,Marco Marino,commerciale@gabbiano-formazione.example.org
+ESP119,Monte Studio,48996423536,Studio indie,Napoli,Stefano Gallo,commerciale@monte-studio.example.org
+ESP120,Riflesso Devices S.r.l.,77252287280,Hardware e periferiche,Milano,Marco Rossi,commerciale@riflesso-hardware.example.org
+ESP121,Marea Snack S.r.l.s.,12038750997,Food & beverage,Milano,Giulia Costa,commerciale@marea-food.example.org
+ESP122,Granito Entertainment S.p.A.,84086211823,Publisher,Padova,Matteo Greco,commerciale@granito-publisher.example.org
+ESP123,Fenice Collectibles S.r.l.s.,56793341016,Merchandise e collezionismo,Londra,Stefano Bianchi,commerciale@fenice-merchandise.example.org
+ESP124,Neve Collective APS,17659180339,Studio indie,Padova,Marco Colombo,commerciale@neve-studio.example.org
+ESP125,Etna Workshop APS,89025039261,Studio indie,Bologna,Paolo Mancini,commerciale@etna-studio.example.org
+ESP126,Quarzo Workshop,62185016315,Studio indie,Londra,Francesca Rossi,commerciale@quarzo-studio.example.org
+ESP127,Quercia Pixel APS,73586629619,Studio indie,Napoli,Sara Colombo,commerciale@quercia-studio.example.org
+ESP128,Ottone Devices S.r.l.,26551104754,Hardware e periferiche,Torino,Sara Romano,commerciale@ottone-hardware.example.org
+ESP129,Cirro Food S.r.l.,10158199560,Food & beverage,Parigi,Anna Colombo,commerciale@cirro-food.example.org
+ESP130,Selva Collective S.r.l.s.,98262244472,Studio indie,Bologna,Simone Greco,commerciale@selva-studio.example.org
+ESP131,Lucciola Food S.r.l.,15437993712,Food & beverage,Milano,Anna Gallo,commerciale@lucciola-food.example.org
+ESP132,Riccio Toys S.r.l.,57569245937,Merchandise e collezionismo,Bologna,Anna Gallo,commerciale@riccio-merchandise.example.org
+ESP133,Bruma Devices S.p.A.,93564651939,Hardware e periferiche,Milano,Irene Ricci,commerciale@bruma-hardware.example.org
+ESP134,Fulmine Energy S.r.l.s.,16724342661,Food & beverage,Monaco,Anna Costa,commerciale@fulmine-food.example.org
+ESP135,Ambra Campus S.r.l.,89113529096,Formazione,Parigi,Luca Rossi,commerciale@ambra-formazione.example.org

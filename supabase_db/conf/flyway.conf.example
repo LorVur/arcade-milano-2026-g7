@@ -1,0 +1,5 @@
+flyway.url=jdbc:postgresql://aws-0-eu-central-1.pooler.supabase.com:5432/postgres
+flyway.user=postgres.INSERISCI_ID_PROGETTO
+flyway.password=INSERISCI_PASSWORD_DB
+flyway.schemas=public
+flyway.locations=filesystem:./sql

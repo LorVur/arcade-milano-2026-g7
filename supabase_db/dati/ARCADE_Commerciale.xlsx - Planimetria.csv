@@ -1,0 +1,131 @@
+codice_stand,padiglione,nome_padiglione,mq,posizione,attivo_dal
+P1-A01,P1,Console & PC,36,linea,2024
+P1-A02,P1,Console & PC,64,linea,2024
+P1-A03,P1,Console & PC,48,penisola,2024
+P1-A04,P1,Console & PC,144,linea,2024
+P1-A05,P1,Console & PC,96,linea,2024
+P1-A06,P1,Console & PC,36,linea,2024
+P1-A07,P1,Console & PC,144,angolo,2024
+P1-A08,P1,Console & PC,144,linea,2024
+P1-A09,P1,Console & PC,144,angolo,2024
+P1-A10,P1,Console & PC,96,angolo,2024
+P1-A11,P1,Console & PC,36,penisola,2024
+P1-A12,P1,Console & PC,48,penisola,2024
+P1-A13,P1,Console & PC,64,linea,2024
+P1-A14,P1,Console & PC,48,isola,2024
+P1-A15,P1,Console & PC,64,linea,2024
+P1-B01,P1,Console & PC,48,linea,2024
+P1-B02,P1,Console & PC,48,angolo,2024
+P1-B03,P1,Console & PC,36,penisola,2024
+P1-B04,P1,Console & PC,64,linea,2024
+P1-B05,P1,Console & PC,48,linea,2024
+P1-B06,P1,Console & PC,48,penisola,2024
+P1-B07,P1,Console & PC,64,penisola,2024
+P1-B08,P1,Console & PC,48,angolo,2024
+P1-B09,P1,Console & PC,64,linea,2024
+P1-B10,P1,Console & PC,64,linea,2024
+P1-B11,P1,Console & PC,48,isola,2024
+P1-B12,P1,Console & PC,36,penisola,2024
+P1-B13,P1,Console & PC,48,linea,2024
+P1-B14,P1,Console & PC,64,penisola,2024
+P1-B15,P1,Console & PC,36,linea,2024
+P1-C01,P1,Console & PC,18,angolo,2024
+P1-C02,P1,Console & PC,36,penisola,2024
+P1-C03,P1,Console & PC,36,linea,2024
+P1-C04,P1,Console & PC,36,linea,2024
+P1-C05,P1,Console & PC,36,linea,2024
+P1-C06,P1,Console & PC,24,linea,2024
+P1-C07,P1,Console & PC,36,angolo,2024
+P1-C08,P1,Console & PC,18,angolo,2024
+P1-C09,P1,Console & PC,18,linea,2024
+P1-C10,P1,Console & PC,18,angolo,2024
+P1-C11,P1,Console & PC,24,linea,2024
+P1-C12,P1,Console & PC,18,penisola,2024
+P1-C13,P1,Console & PC,36,angolo,2024
+P1-C14,P1,Console & PC,24,linea,2024
+P1-C15,P1,Console & PC,24,linea,2024
+P2-A01,P2,Esports & Community,120,linea,2024
+P2-A02,P2,Esports & Community,64,linea,2024
+P2-A03,P2,Esports & Community,96,penisola,2024
+P2-A04,P2,Esports & Community,120,isola,2024
+P2-A05,P2,Esports & Community,120,angolo,2024
+P2-A06,P2,Esports & Community,64,angolo,2024
+P2-A07,P2,Esports & Community,48,penisola,2024
+P2-A08,P2,Esports & Community,48,linea,2024
+P2-A09,P2,Esports & Community,64,penisola,2024
+P2-A10,P2,Esports & Community,120,angolo,2024
+P2-A11,P2,Esports & Community,120,angolo,2024
+P2-A12,P2,Esports & Community,120,angolo,2024
+P2-B01,P2,Esports & Community,48,penisola,2024
+P2-B02,P2,Esports & Community,24,angolo,2024
+P2-B03,P2,Esports & Community,24,angolo,2024
+P2-B04,P2,Esports & Community,48,angolo,2024
+P2-B05,P2,Esports & Community,48,linea,2024
+P2-B06,P2,Esports & Community,36,linea,2024
+P2-B07,P2,Esports & Community,36,linea,2024
+P2-B08,P2,Esports & Community,48,penisola,2024
+P2-B09,P2,Esports & Community,36,penisola,2024
+P2-B10,P2,Esports & Community,24,angolo,2024
+P2-B11,P2,Esports & Community,24,penisola,2024
+P2-B12,P2,Esports & Community,36,penisola,2024
+P2-B13,P2,Esports & Community,48,angolo,2024
+P2-B14,P2,Esports & Community,24,linea,2024
+P2-C01,P2,Esports & Community,12,linea,2024
+P2-C02,P2,Esports & Community,24,angolo,2024
+P2-C03,P2,Esports & Community,24,linea,2024
+P2-C04,P2,Esports & Community,12,linea,2024
+P2-C05,P2,Esports & Community,18,angolo,2024
+P2-C06,P2,Esports & Community,18,linea,2024
+P2-C07,P2,Esports & Community,12,angolo,2024
+P2-C08,P2,Esports & Community,12,linea,2024
+P2-C09,P2,Esports & Community,18,angolo,2024
+P2-C10,P2,Esports & Community,24,angolo,2024
+P2-C11,P2,Esports & Community,12,linea,2024
+P2-C12,P2,Esports & Community,24,linea,2024
+P2-C13,P2,Esports & Community,24,angolo,2024
+P2-C14,P2,Esports & Community,18,angolo,2024
+P3-A01,P3,"Indie, Retro & Cosplay",16,linea,2024
+P3-A02,P3,"Indie, Retro & Cosplay",16,linea,2024
+P3-A03,P3,"Indie, Retro & Cosplay",12,linea,2024
+P3-A04,P3,"Indie, Retro & Cosplay",16,linea,2024
+P3-A05,P3,"Indie, Retro & Cosplay",12,angolo,2024
+P3-A06,P3,"Indie, Retro & Cosplay",12,linea,2024
+P3-A07,P3,"Indie, Retro & Cosplay",9,linea,2024
+P3-A08,P3,"Indie, Retro & Cosplay",9,linea,2024
+P3-A09,P3,"Indie, Retro & Cosplay",9,linea,2024
+P3-A10,P3,"Indie, Retro & Cosplay",9,linea,2024
+P3-A11,P3,"Indie, Retro & Cosplay",16,linea,2024
+P3-A12,P3,"Indie, Retro & Cosplay",9,angolo,2024
+P3-A13,P3,"Indie, Retro & Cosplay",12,linea,2024
+P3-A14,P3,"Indie, Retro & Cosplay",9,linea,2024
+P3-A15,P3,"Indie, Retro & Cosplay",12,linea,2024
+P3-B01,P3,"Indie, Retro & Cosplay",9,linea,2024
+P3-B02,P3,"Indie, Retro & Cosplay",16,linea,2024
+P3-B03,P3,"Indie, Retro & Cosplay",9,linea,2024
+P3-B04,P3,"Indie, Retro & Cosplay",12,linea,2024
+P3-B05,P3,"Indie, Retro & Cosplay",9,linea,2024
+P3-B06,P3,"Indie, Retro & Cosplay",12,linea,2024
+P3-B07,P3,"Indie, Retro & Cosplay",12,angolo,2024
+P3-B08,P3,"Indie, Retro & Cosplay",9,linea,2024
+P3-B09,P3,"Indie, Retro & Cosplay",16,linea,2024
+P3-B10,P3,"Indie, Retro & Cosplay",12,linea,2024
+P3-B11,P3,"Indie, Retro & Cosplay",9,linea,2024
+P3-B12,P3,"Indie, Retro & Cosplay",9,linea,2024
+P3-B13,P3,"Indie, Retro & Cosplay",9,linea,2024
+P3-B14,P3,"Indie, Retro & Cosplay",12,linea,2024
+P3-B15,P3,"Indie, Retro & Cosplay",9,linea,2024
+P3-C01,P3,"Indie, Retro & Cosplay",9,linea,2025
+P3-C02,P3,"Indie, Retro & Cosplay",9,angolo,2025
+P3-C03,P3,"Indie, Retro & Cosplay",4,angolo,2025
+P3-C04,P3,"Indie, Retro & Cosplay",4,linea,2025
+P3-C05,P3,"Indie, Retro & Cosplay",6,linea,2025
+P3-C06,P3,"Indie, Retro & Cosplay",6,angolo,2025
+P3-C07,P3,"Indie, Retro & Cosplay",4,linea,2025
+P3-C08,P3,"Indie, Retro & Cosplay",6,linea,2025
+P3-C09,P3,"Indie, Retro & Cosplay",6,linea,2025
+P3-C10,P3,"Indie, Retro & Cosplay",9,angolo,2025
+P3-C11,P3,"Indie, Retro & Cosplay",9,linea,2025
+P3-C12,P3,"Indie, Retro & Cosplay",6,linea,2025
+P3-C13,P3,"Indie, Retro & Cosplay",6,linea,2025
+P3-C14,P3,"Indie, Retro & Cosplay",4,linea,2025
+P3-C15,P3,"Indie, Retro & Cosplay",9,linea,2025

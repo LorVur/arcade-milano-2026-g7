@@ -1,0 +1,1708 @@
+id_contatto,codice_stand,id_espositore,timestamp,email,fascia_eta,provincia,consenso_marketing,interesse
+L2500001,P1-C01,ESP001,2025-12-21 12:09,visitatore27391@example.org,35-44,MB,SI,lavoro/stage
+L2500002,P1-C01,ESP001,2025-12-19 14:46,visitatore61965@example.org,25-34,MB,SI,evento
+L2500003,P1-C01,ESP001,2025-12-20 12:01,visitatore58764@example.org,18-24,MI,SI,lavoro/stage
+L2500004,P1-C01,ESP001,2025-12-20 14:14,visitatore24258@example.org,25-34,MI,SI,beta test
+L2500005,P3-B06,ESP094,2025-12-20 09:52,visitatore79643@example.org,45+,MI,SI,evento
+L2500006,P3-B06,ESP094,2025-12-21 16:23,visitatore95830@example.org,45+,CO,SI,evento
+L2500007,P3-B06,ESP094,2025-12-21 13:50,visitatore39788@example.org,18-24,CO,SI,prodotto
+L2500008,P3-B06,ESP094,2025-12-19 12:20,visitatore95908@example.org,18-24,VA,SI,beta test
+L2500009,P1-A12,ESP025,2025-12-20 11:21,visitatore63354@example.org,35-44,MI,SI,newsletter
+L2500010,P1-A12,ESP025,2025-12-21 14:40,visitatore93378@example.org,18-24,TO,SI,lavoro/stage
+L2500011,P1-A12,ESP025,2025-12-20 16:31,visitatore66771@example.org,45+,LO,SI,prodotto
+L2500012,P1-A12,ESP025,2025-12-19 18:24,visitatore78279@example.org,25-34,NO,SI,prodotto
+L2500013,P1-A12,ESP025,2025-12-20 09:41,visitatore36105@example.org,18-24,MI,SI,lavoro/stage
+L2500014,P1-A12,ESP025,2025-12-21 16:38,visitatore31344@example.org,25-34,MI,SI,lavoro/stage
+L2500015,P1-A12,ESP025,2025-12-21 10:51,visitatore33661@example.org,25-34,MI,SI,evento
+L2500016,P1-A12,ESP025,2025-12-21 18:42,visitatore38627@example.org,45+,PC,SI,evento
+L2500017,P1-A12,ESP025,2025-12-19 14:24,visitatore45333@example.org,25-34,PC,SI,prodotto
+L2500018,P1-A12,ESP025,2025-12-21 12:30,visitatore41767@example.org,25-34,NO,SI,evento
+L2500019,P1-A12,ESP025,2025-12-19 13:20,visitatore86036@example.org,25-34,FI,SI,newsletter
+L2500020,P1-A12,ESP025,2025-12-19 15:58,visitatore80220@example.org,25-34,MI,SI,prodotto
+L2500021,P1-A12,ESP025,2025-12-21 17:31,visitatore78087@example.org,25-34,BG,SI,newsletter
+L2500022,P1-A12,ESP025,2025-12-21 13:37,visitatore36879@example.org,18-24,PV,SI,beta test
+L2500023,P1-A12,ESP025,2025-12-21 18:18,visitatore63428@example.org,45+,VA,SI,beta test
+L2500024,P1-A12,ESP025,2025-12-19 11:53,visitatore40206@example.org,25-34,MI,SI,newsletter
+L2500025,P1-A12,ESP025,2025-12-21 12:48,visitatore21802@example.org,18-24,MI,SI,newsletter
+L2500026,P1-A12,ESP025,2025-12-20 10:36,visitatore62950@example.org,25-34,GE,SI,newsletter
+L2500027,P1-A12,ESP025,2025-12-21 18:39,visitatore45172@example.org,18-24,PV,SI,beta test
+L2500028,P1-A12,ESP025,2025-12-19 13:12,visitatore71243@example.org,35-44,BG,SI,beta test
+L2500029,P1-A12,ESP025,2025-12-20 15:07,visitatore77513@example.org,18-24,MI,SI,beta test
+L2500030,P1-A12,ESP025,2025-12-21 18:08,visitatore92311@example.org,25-34,MI,SI,lavoro/stage
+L2500031,P1-A12,ESP025,2025-12-21 12:39,visitatore70912@example.org,25-34,MI,SI,lavoro/stage
+L2500032,P1-A12,ESP025,2025-12-21 13:57,visitatore27031@example.org,25-34,BO,SI,beta test
+L2500033,P1-A12,ESP025,2025-12-20 15:14,visitatore13624@example.org,25-34,BG,SI,prodotto
+L2500034,P1-A12,ESP025,2025-12-19 15:39,visitatore77531@example.org,18-24,BS,SI,lavoro/stage
+L2500035,P1-A12,ESP025,2025-12-19 10:08,visitatore50128@example.org,35-44,PV,SI,beta test
+L2500036,P1-A12,ESP025,2025-12-20 13:09,visitatore14871@example.org,25-34,MI,SI,evento
+L2500037,P1-A12,ESP025,2025-12-21 16:59,visitatore63463@example.org,14-17,MI,SI,prodotto
+L2500038,P1-A12,ESP025,2025-12-21 14:42,visitatore10994@example.org,18-24,VA,SI,evento
+L2500039,P1-A12,ESP025,2025-12-19 17:51,visitatore78843@example.org,25-34,RM,SI,prodotto
+L2500040,P1-A02,ESP060,2025-12-21 10:36,visitatore14892@example.org,45+,BG,SI,lavoro/stage
+L2500041,P1-A02,ESP060,2025-12-19 18:08,visitatore41305@example.org,25-34,VR,SI,beta test
+L2500042,P1-A02,ESP060,2025-12-21 13:21,visitatore23786@example.org,18-24,BS,SI,beta test
+L2500043,P1-A02,ESP060,2025-12-21 16:15,visitatore84794@example.org,25-34,LC,SI,lavoro/stage
+L2500044,P1-A02,ESP060,2025-12-20 13:49,visitatore57323@example.org,18-24,MI,SI,prodotto
+L2500045,P1-A02,ESP060,2025-12-20 11:08,visitatore13025@example.org,18-24,PR,SI,evento
+L2500046,P1-A02,ESP060,2025-12-20 18:43,visitatore51512@example.org,35-44,BG,SI,beta test
+L2500047,P1-A02,ESP060,2025-12-20 14:51,visitatore53828@example.org,18-24,VR,SI,prodotto
+L2500048,P1-A02,ESP060,2025-12-21 17:46,visitatore86655@example.org,18-24,TO,SI,prodotto
+L2500049,P1-A02,ESP060,2025-12-21 16:27,visitatore68979@example.org,25-34,VA,SI,lavoro/stage
+L2500050,P1-A02,ESP060,2025-12-19 10:29,visitatore49842@example.org,25-34,TO,SI,prodotto
+L2500051,P1-A02,ESP060,2025-12-21 13:44,visitatore66227@example.org,25-34,VR,SI,beta test
+L2500052,P1-A02,ESP060,2025-12-21 15:56,visitatore47191@example.org,25-34,FI,SI,newsletter
+L2500053,P1-A02,ESP060,2025-12-19 09:38,visitatore24606@example.org,35-44,BG,SI,beta test
+L2500054,P1-A02,ESP060,2025-12-21 10:32,visitatore68537@example.org,45+,MI,SI,evento
+L2500055,P1-A02,ESP060,2025-12-20 16:20,visitatore84474@example.org,18-24,NA,SI,evento
+L2500056,P1-A02,ESP060,2025-12-21 13:22,visitatore64591@example.org,25-34,PV,SI,lavoro/stage
+L2500057,P1-A02,ESP060,2025-12-20 11:35,visitatore29042@example.org,25-34,MI,SI,newsletter
+L2500058,P1-A02,ESP060,2025-12-19 09:43,visitatore68386@example.org,18-24,PD,SI,lavoro/stage
+L2500059,P1-A02,ESP060,2025-12-19 09:44,visitatore21322@example.org,18-24,PV,SI,evento
+L2500060,P1-A02,ESP060,2025-12-21 18:13,visitatore67395@example.org,18-24,MI,SI,beta test
+L2500061,P1-A02,ESP060,2025-12-21 10:02,visitatore31851@example.org,18-24,BS,SI,newsletter
+L2500062,P1-A02,ESP060,2025-12-21 17:36,visitatore87533@example.org,25-34,MI,SI,lavoro/stage
+L2500063,P1-A02,ESP060,2025-12-20 18:47,visitatore78616@example.org,45+,CO,SI,lavoro/stage
+L2500064,P1-A02,ESP060,2025-12-19 10:44,visitatore85266@example.org,45+,GE,SI,prodotto
+L2500065,P1-A02,ESP060,2025-12-19 15:06,visitatore46760@example.org,18-24,LC,SI,prodotto
+L2500066,P1-A02,ESP060,2025-12-20 18:06,visitatore97363@example.org,18-24,MB,SI,prodotto
+L2500067,P1-A02,ESP060,2025-12-21 15:57,visitatore66915@example.org,25-34,BO,SI,evento
+L2500068,P1-A02,ESP060,2025-12-20 14:19,visitatore88815@example.org,45+,CO,SI,newsletter
+L2500069,P1-A02,ESP060,2025-12-19 16:10,visitatore60787@example.org,18-24,PV,SI,prodotto
+L2500070,P1-A02,ESP060,2025-12-20 09:43,visitatore66465@example.org,18-24,MB,SI,prodotto
+L2500071,P1-A02,ESP060,2025-12-19 16:03,visitatore34940@example.org,18-24,VA,SI,lavoro/stage
+L2500072,P1-A02,ESP060,2025-12-21 16:34,visitatore63022@example.org,25-34,BS,SI,lavoro/stage
+L2500073,P1-A02,ESP060,2025-12-20 15:14,visitatore89454@example.org,25-34,LC,SI,newsletter
+L2500074,P1-A02,ESP060,2025-12-21 10:33,visitatore31734@example.org,45+,CO,SI,beta test
+L2500075,P1-A02,ESP060,2025-12-19 15:55,visitatore52552@example.org,25-34,MI,,evento
+L2500076,P1-A02,ESP060,2025-12-20 14:39,visitatore80898@example.org,18-24,LC,SI,newsletter
+L2500077,P1-A02,ESP060,2025-12-21 11:35,visitatore17655@example.org,35-44,MI,SI,beta test
+L2500078,P1-A02,ESP060,2025-12-19 14:54,visitatore56404@example.org,18-24,BG,SI,beta test
+L2500079,P1-A02,ESP060,2025-12-20 13:23,visitatore57639@example.org,18-24,MI,SI,beta test
+L2500080,P1-A02,ESP060,2025-12-21 12:39,visitatore41929@example.org,18-24,MI,SI,newsletter
+L2500081,P1-A02,ESP060,2025-12-20 15:05,visitatore70552@example.org,35-44,MB,SI,evento
+L2500082,P1-A02,ESP060,2025-12-19 18:28,visitatore14237@example.org,25-34,CO,SI,newsletter
+L2500083,P1-A02,ESP060,2025-12-19 16:13,visitatore63683@example.org,25-34,CR,SI,prodotto
+L2500084,P1-A02,ESP060,2025-12-21 18:13,visitatore66416@example.org,25-34,MI,SI,prodotto
+L2500085,P1-A02,ESP060,2025-12-20 10:53,visitatore61249@example.org,18-24,VR,SI,beta test
+L2500086,P1-A02,ESP060,2025-12-21 14:10,visitatore32693@example.org,18-24,VR,SI,prodotto
+L2500087,P1-A02,ESP060,2025-12-21 09:49,visitatore89188@example.org,25-34,RM,SI,prodotto
+L2500088,P1-A02,ESP060,2025-12-21 14:24,visitatore27531@example.org,45+,MI,SI,prodotto
+L2500089,P1-A02,ESP060,2025-12-20 17:36,visitatore67283@example.org,18-24,GE,SI,prodotto
+L2500090,P1-A02,ESP060,2025-12-21 09:38,visitatore31915@example.org,25-34,GE,SI,evento
+L2500091,P1-A02,ESP060,2025-12-19 13:33,visitatore55314@example.org,18-24,PC,SI,prodotto
+L2500092,P1-A02,ESP060,2025-12-20 17:09,visitatore46746@example.org,25-34,VA,SI,prodotto
+L2500093,P1-A02,ESP060,2025-12-20 09:47,visitatore68852@example.org,18-24,MB,SI,lavoro/stage
+L2500094,P1-A02,ESP060,2025-12-20 17:34,visitatore56993@example.org,18-24,MB,SI,lavoro/stage
+L2500095,P1-A02,ESP060,2025-12-19 16:44,visitatore53283@example.org,18-24,CR,SI,prodotto
+L2500096,P1-A02,ESP060,2025-12-19 13:57,visitatore79166@example.org,45+,CO,SI,beta test
+L2500097,P1-A02,ESP060,2025-12-21 12:07,visitatore77365@example.org,18-24,TO,SI,lavoro/stage
+L2500098,P1-A02,ESP060,2025-12-21 12:05,visitatore64585@example.org,18-24,NO,SI,prodotto
+L2500099,P1-A02,ESP060,2025-12-19 09:36,visitatore75206@example.org,35-44,MI,SI,evento
+L2500100,P1-A02,ESP060,2025-12-20 11:46,visitatore15536@example.org,18-24,MI,SI,prodotto
+L2500101,P1-A02,ESP060,2025-12-20 11:32,visitatore44100@example.org,14-17,GE,SI,evento
+L2500102,P1-A02,ESP060,2025-12-21 17:16,visitatore98546@example.org,35-44,BS,SI,evento
+L2500103,P1-A02,ESP060,2025-12-21 16:17,visitatore60073@example.org,18-24,GE,SI,evento
+L2500104,P1-A02,ESP060,2025-12-20 14:50,visitatore29862@example.org,18-24,TO,SI,beta test
+L2500105,P1-A02,ESP060,2025-12-21 16:47,visitatore64682@example.org,18-24,MI,SI,prodotto
+L2500106,P1-A02,ESP060,2025-12-21 10:07,visitatore16439@example.org,25-34,MI,SI,prodotto
+L2500107,P1-A02,ESP060,2025-12-20 10:51,visitatore17213@example.org,18-24,MI,SI,beta test
+L2500108,P1-A02,ESP060,2025-12-19 15:08,visitatore33381@example.org,45+,CR,SI,evento
+L2500109,P1-A02,ESP060,2025-12-19 14:34,visitatore17906@example.org,35-44,FI,SI,evento
+L2500110,P1-A02,ESP060,2025-12-20 11:47,visitatore71629@example.org,18-24,BS,SI,evento
+L2500111,P1-A02,ESP060,2025-12-21 10:45,visitatore95544@example.org,25-34,MI,SI,beta test
+L2500112,P1-A02,ESP060,2025-12-20 11:01,visitatore17883@example.org,18-24,RM,SI,newsletter
+L2500113,P1-A02,ESP060,2025-12-19 12:40,visitatore72954@example.org,25-34,MI,SI,lavoro/stage
+L2500114,P1-A02,ESP060,2025-12-20 15:31,visitatore83385@example.org,18-24,LO,SI,newsletter
+L2500115,P3-A07,ESP039,2025-12-21 11:57,visitatore87309@example.org,18-24,BO,SI,evento
+L2500116,P3-A07,ESP039,2025-12-21 13:30,visitatore94511@example.org,45+,MI,SI,beta test
+L2500117,P3-A07,ESP039,2025-12-20 09:55,visitatore54873@example.org,35-44,RM,SI,newsletter
+L2500118,P3-A07,ESP039,2025-12-19 13:08,visitatore36961@example.org,45+,TO,SI,evento
+L2500119,P3-A07,ESP039,2025-12-19 14:17,visitatore38606@example.org,25-34,MI,SI,newsletter
+L2500120,P3-A07,ESP039,2025-12-21 11:47,visitatore91996@example.org,18-24,MI,SI,newsletter
+L2500121,P3-A07,ESP039,2025-12-20 16:37,visitatore33687@example.org,45+,MI,SI,lavoro/stage
+L2500122,P3-A07,ESP039,2025-12-21 13:51,visitatore76364@example.org,18-24,BS,SI,evento
+L2500123,P3-A07,ESP039,2025-12-20 12:42,visitatore72429@example.org,25-34,CO,SI,beta test
+L2500124,P3-A07,ESP039,2025-12-20 18:29,visitatore91567@example.org,25-34,GE,SI,prodotto
+L2500125,P3-A07,ESP039,2025-12-19 14:13,visitatore41293@example.org,35-44,MI,SI,lavoro/stage
+L2500126,P3-A07,ESP039,2025-12-20 11:18,visitatore96751@example.org,25-34,MI,SI,prodotto
+L2500127,P3-A07,ESP039,2025-12-19 10:03,visitatore53065@example.org,35-44,MI,SI,newsletter
+L2500128,P3-B10,ESP006,2025-12-19 16:26,visitatore20246@example.org,25-34,MB,SI,evento
+L2500129,P3-B10,ESP006,2025-12-21 13:36,visitatore23490@example.org,25-34,TO,SI,lavoro/stage
+L2500130,P3-B10,ESP006,2025-12-21 17:00,visitatore50389@example.org,18-24,PC,SI,evento
+L2500131,P3-B10,ESP006,2025-12-21 14:50,visitatore48282@example.org,18-24,VA,SI,beta test
+L2500132,P3-B10,ESP006,2025-12-20 11:45,visitatore38773@example.org,45+,CR,SI,newsletter
+L2500133,P3-B10,ESP006,2025-12-19 11:52,visitatore14895@example.org,14-17,MI,SI,newsletter
+L2500134,P3-B10,ESP006,2025-12-21 10:18,visitatore32645@example.org,25-34,MI,SI,lavoro/stage
+L2500135,P3-B10,ESP006,2025-12-19 09:44,visitatore10993@example.org,25-34,GE,SI,newsletter
+L2500136,P3-B10,ESP006,2025-12-20 15:33,visitatore53184@example.org,35-44,MB,SI,newsletter
+L2500137,P1-B06,ESP112,2025-12-20 10:34,visitatore99186@example.org,35-44,VA,SI,beta test
+L2500138,P1-B06,ESP112,2025-12-21 17:23,visitatore78153@example.org,25-34,CO,SI,prodotto
+L2500139,P1-B06,ESP112,2025-12-20 15:17,visitatore81190@example.org,35-44,MI,SI,prodotto
+L2500140,P1-B06,ESP112,2025-12-20 12:58,visitatore58338@example.org,18-24,MB,SI,newsletter
+L2500141,P1-B06,ESP112,2025-12-20 15:11,visitatore43034@example.org,18-24,PD,SI,lavoro/stage
+L2500142,P1-B06,ESP112,2025-12-21 13:38,visitatore78106@example.org,35-44,BO,SI,prodotto
+L2500143,P1-B06,ESP112,2025-12-19 11:44,visitatore78627@example.org,35-44,PR,SI,beta test
+L2500144,P1-B06,ESP112,2025-12-20 13:58,visitatore54370@example.org,35-44,RM,SI,newsletter
+L2500145,P1-B06,ESP112,2025-12-21 09:48,visitatore39058@example.org,35-44,MB,SI,evento
+L2500146,P1-B06,ESP112,2025-12-20 16:05,visitatore32339@example.org,18-24,NA,SI,lavoro/stage
+L2500147,P1-B06,ESP112,2025-12-21 15:02,visitatore13175@example.org,18-24,VR,SI,evento
+L2500148,P1-B06,ESP112,2025-12-21 13:30,visitatore71372@example.org,25-34,MI,SI,prodotto
+L2500149,P1-B06,ESP112,2025-12-20 13:05,visitatore84115@example.org,18-24,VA,SI,lavoro/stage
+L2500150,P1-B06,ESP112,2025-12-19 16:04,visitatore65733@example.org,35-44,BO,SI,beta test
+L2500151,P1-B06,ESP112,2025-12-19 11:42,visitatore60953@example.org,35-44,VA,SI,evento
+L2500152,P1-B06,ESP112,2025-12-20 12:01,visitatore90866@example.org,18-24,MI,SI,beta test
+L2500153,P1-B06,ESP112,2025-12-19 13:55,visitatore73728@example.org,25-34,MI,SI,newsletter
+L2500154,P1-B06,ESP112,2025-12-20 16:20,visitatore57793@example.org,25-34,VA,,prodotto
+L2500155,P1-B06,ESP112,2025-12-20 17:38,visitatore87866@example.org,35-44,CO,SI,lavoro/stage
+L2500156,P1-B06,ESP112,2025-12-20 15:53,visitatore54108@example.org,18-24,MI,SI,evento
+L2500157,P1-B06,ESP112,2025-12-19 09:53,visitatore12839@example.org,18-24,FI,SI,prodotto
+L2500158,P1-B06,ESP112,2025-12-20 15:22,visitatore40539@example.org,18-24,MI,SI,newsletter
+L2500159,P1-B06,ESP112,2025-12-19 17:28,visitatore25679@example.org,18-24,BG,SI,prodotto
+L2500160,P1-B06,ESP112,2025-12-21 12:22,visitatore95602@example.org,25-34,RM,SI,evento
+L2500161,P1-B06,ESP112,2025-12-21 13:17,visitatore42282@example.org,25-34,GE,SI,beta test
+L2500162,P1-B06,ESP112,2025-12-20 17:28,visitatore36270@example.org,18-24,MI,SI,beta test
+L2500163,P1-B06,ESP112,2025-12-19 10:40,visitatore54260@example.org,25-34,TO,SI,lavoro/stage
+L2500164,P1-B06,ESP112,2025-12-19 15:40,visitatore69476@example.org,18-24,FI,SI,prodotto
+L2500165,P1-B06,ESP112,2025-12-19 10:36,visitatore19992@example.org,25-34,CO,SI,prodotto
+L2500166,P1-B06,ESP112,2025-12-19 11:51,visitatore22112@example.org,25-34,LO,SI,prodotto
+L2500167,P1-B06,ESP112,2025-12-19 15:30,visitatore77684@example.org,18-24,MI,SI,prodotto
+L2500168,P1-B06,ESP112,2025-12-21 14:03,visitatore74216@example.org,25-34,BG,SI,newsletter
+L2500169,P1-B06,ESP112,2025-12-19 16:00,visitatore93178@example.org,18-24,MB,SI,lavoro/stage
+L2500170,P1-B06,ESP112,2025-12-20 17:49,visitatore68775@example.org,25-34,CO,SI,prodotto
+L2500171,P1-B06,ESP112,2025-12-21 11:36,visitatore67520@example.org,18-24,NO,SI,beta test
+L2500172,P1-B06,ESP112,2025-12-19 17:35,visitatore83551@example.org,18-24,MI,SI,beta test
+L2500173,P1-B06,ESP112,2025-12-19 11:42,visitatore94695@example.org,35-44,MI,SI,beta test
+L2500174,P1-B06,ESP112,2025-12-21 16:23,visitatore47893@example.org,35-44,MI,SI,beta test
+L2500175,P1-B06,ESP112,2025-12-19 13:37,visitatore82018@example.org,18-24,MI,SI,beta test
+L2500176,P1-C09,ESP018,2025-12-19 14:15,visitatore85574@example.org,18-24,CR,SI,evento
+L2500177,P1-C09,ESP018,2025-12-19 10:54,visitatore69232@example.org,25-34,BO,SI,newsletter
+L2500178,P1-C09,ESP018,2025-12-20 13:43,visitatore25958@example.org,35-44,BG,SI,lavoro/stage
+L2500179,P1-C09,ESP018,2025-12-21 09:46,visitatore25013@example.org,18-24,MI,SI,lavoro/stage
+L2500180,P1-C09,ESP018,2025-12-21 13:31,visitatore24978@example.org,35-44,PV,SI,prodotto
+L2500181,P1-C09,ESP018,2025-12-21 16:20,visitatore81644@example.org,25-34,MI,SI,beta test
+L2500182,P1-C09,ESP018,2025-12-20 13:18,visitatore68788@example.org,25-34,NA,SI,prodotto
+L2500183,P1-C09,ESP018,2025-12-20 10:00,visitatore58892@example.org,25-34,PR,SI,newsletter
+L2500184,P1-C09,ESP018,2025-12-19 13:13,visitatore32825@example.org,35-44,LO,SI,lavoro/stage
+L2500185,P1-C09,ESP018,2025-12-21 15:30,visitatore51498@example.org,18-24,MI,SI,lavoro/stage
+L2500186,P1-C09,ESP018,2025-12-20 11:46,visitatore69702@example.org,25-34,TO,SI,evento
+L2500187,P1-C09,ESP018,2025-12-20 18:40,visitatore33491@example.org,18-24,NA,SI,lavoro/stage
+L2500188,P1-C09,ESP018,2025-12-19 12:48,visitatore41226@example.org,25-34,PD,SI,lavoro/stage
+L2500189,P1-C09,ESP018,2025-12-19 11:12,visitatore43299@example.org,25-34,MI,SI,evento
+L2500190,P1-C09,ESP018,2025-12-20 15:39,visitatore21468@example.org,18-24,MI,SI,lavoro/stage
+L2500191,P1-C09,ESP018,2025-12-19 12:40,visitatore93726@example.org,45+,LC,SI,newsletter
+L2500192,P1-C09,ESP018,2025-12-21 18:24,visitatore26868@example.org,25-34,MI,SI,beta test
+L2500193,P1-B04,ESP004,2025-12-20 13:06,visitatore40612@example.org,25-34,MI,SI,newsletter
+L2500194,P1-B04,ESP004,2025-12-20 10:38,visitatore57130@example.org,25-34,LC,SI,prodotto
+L2500195,P1-B04,ESP004,2025-12-20 13:55,visitatore63342@example.org,25-34,BG,SI,lavoro/stage
+L2500196,P1-B04,ESP004,2025-12-19 15:24,visitatore18099@example.org,35-44,VA,SI,prodotto
+L2500197,P1-B04,ESP004,2025-12-19 11:22,visitatore54371@example.org,25-34,MI,SI,prodotto
+L2500198,P1-B04,ESP004,2025-12-19 14:59,visitatore27413@example.org,18-24,MB,SI,evento
+L2500199,P1-B04,ESP004,2025-12-21 13:56,visitatore88367@example.org,25-34,CO,SI,beta test
+L2500200,P1-B04,ESP004,2025-12-21 11:55,visitatore71185@example.org,45+,FI,SI,beta test
+L2500201,P1-B04,ESP004,2025-12-20 10:15,visitatore35750@example.org,18-24,CO,SI,newsletter
+L2500202,P1-B04,ESP004,2025-12-21 13:18,visitatore72394@example.org,45+,MI,SI,newsletter
+L2500203,P1-B04,ESP004,2025-12-19 16:46,visitatore30925@example.org,25-34,PD,SI,lavoro/stage
+L2500204,P1-B04,ESP004,2025-12-21 12:48,visitatore64463@example.org,18-24,LC,SI,beta test
+L2500205,P1-B04,ESP004,2025-12-21 10:51,visitatore36971@example.org,35-44,MI,SI,newsletter
+L2500206,P1-B04,ESP004,2025-12-20 10:11,visitatore87733@example.org,25-34,LO,SI,beta test
+L2500207,P1-B04,ESP004,2025-12-20 10:50,visitatore93175@example.org,25-34,CO,SI,prodotto
+L2500208,P1-B04,ESP004,2025-12-20 13:00,visitatore10016@example.org,25-34,VA,SI,lavoro/stage
+L2500209,P1-B04,ESP004,2025-12-21 12:28,visitatore67438@example.org,25-34,NA,SI,evento
+L2500210,P1-B04,ESP004,2025-12-21 16:28,visitatore63970@example.org,18-24,PV,SI,newsletter
+L2500211,P1-B04,ESP004,2025-12-20 12:03,visitatore32689@example.org,25-34,MI,SI,prodotto
+L2500212,P1-B04,ESP004,2025-12-19 17:37,visitatore53513@example.org,25-34,MI,SI,evento
+L2500213,P1-B04,ESP004,2025-12-19 11:42,visitatore28057@example.org,35-44,MB,SI,evento
+L2500214,P1-B04,ESP004,2025-12-20 16:43,visitatore57897@example.org,25-34,MI,SI,evento
+L2500215,P1-B04,ESP004,2025-12-20 14:57,visitatore43518@example.org,18-24,MI,SI,beta test
+L2500216,P1-B04,ESP004,2025-12-19 15:33,visitatore34900@example.org,35-44,MI,SI,lavoro/stage
+L2500217,P1-B04,ESP004,2025-12-19 13:33,visitatore33698@example.org,25-34,LO,SI,evento
+L2500218,P1-B04,ESP004,2025-12-21 14:30,visitatore79804@example.org,35-44,MI,SI,prodotto
+L2500219,P1-B04,ESP004,2025-12-21 14:22,visitatore17942@example.org,18-24,MB,SI,evento
+L2500220,P1-B04,ESP004,2025-12-19 15:29,visitatore98726@example.org,25-34,MI,SI,newsletter
+L2500221,P1-B04,ESP004,2025-12-19 12:36,visitatore65106@example.org,18-24,MI,SI,lavoro/stage
+L2500222,P1-B04,ESP004,2025-12-20 13:47,visitatore63955@example.org,25-34,MI,SI,newsletter
+L2500223,P1-B04,ESP004,2025-12-19 11:05,visitatore94483@example.org,18-24,MB,SI,prodotto
+L2500224,P1-B04,ESP004,2025-12-21 16:10,visitatore46760@example.org,14-17,MI,SI,beta test
+L2500225,P1-B04,ESP004,2025-12-20 09:57,visitatore66480@example.org,18-24,MB,SI,newsletter
+L2500226,P1-B04,ESP004,2025-12-19 18:12,visitatore26006@example.org,18-24,NA,SI,evento
+L2500227,P1-B04,ESP004,2025-12-21 17:03,visitatore52605@example.org,45+,VR,SI,beta test
+L2500228,P1-B04,ESP004,2025-12-19 10:33,visitatore84159@example.org,35-44,CO,SI,prodotto
+L2500229,P1-B04,ESP004,2025-12-21 12:56,visitatore79434@example.org,25-34,VA,SI,lavoro/stage
+L2500230,P3-B04,ESP061,2025-12-19 16:15,visitatore36803@example.org,25-34,CR,SI,beta test
+L2500231,P3-B04,ESP061,2025-12-20 18:13,visitatore91379@example.org,25-34,CO,SI,prodotto
+L2500232,P3-B04,ESP061,2025-12-19 14:16,visitatore36229@example.org,25-34,MI,SI,newsletter
+L2500233,P3-B04,ESP061,2025-12-21 16:27,visitatore96290@example.org,25-34,NO,SI,lavoro/stage
+L2500234,P3-B04,ESP061,2025-12-21 11:40,visitatore62728@example.org,45+,LO,SI,beta test
+L2500235,P3-B04,ESP061,2025-12-19 15:12,visitatore94792@example.org,35-44,GE,SI,beta test
+L2500236,P3-B04,ESP061,2025-12-21 10:59,visitatore70874@example.org,35-44,CO,SI,newsletter
+L2500237,P3-C03,ESP068,2025-12-20 14:23,visitatore53750@example.org,25-34,NA,SI,newsletter
+L2500238,P3-C03,ESP068,2025-12-21 14:44,visitatore54710@example.org,35-44,PR,SI,beta test
+L2500239,P3-C03,ESP068,2025-12-21 15:54,visitatore10622@example.org,18-24,GE,SI,evento
+L2500240,P3-C03,ESP068,2025-12-20 17:07,visitatore47519@example.org,35-44,CR,SI,beta test
+L2500241,P3-C03,ESP068,2025-12-21 10:56,visitatore15123@example.org,18-24,TO,SI,beta test
+L2500242,P3-C03,ESP068,2025-12-20 14:39,visitatore57176@example.org,18-24,BS,SI,beta test
+L2500243,P3-C03,ESP068,2025-12-19 14:46,visitatore71812@example.org,18-24,MI,SI,newsletter
+L2500244,P3-C03,ESP068,2025-12-21 10:39,visitatore98923@example.org,18-24,FI,SI,evento
+L2500245,P3-C03,ESP068,2025-12-20 11:12,visitatore31026@example.org,35-44,MI,SI,newsletter
+L2500246,P1-A08,ESP116,2025-12-20 09:48,visitatore55864@example.org,25-34,BS,SI,lavoro/stage
+L2500247,P1-A08,ESP116,2025-12-21 17:05,visitatore54993@example.org,25-34,BS,SI,lavoro/stage
+L2500248,P1-A08,ESP116,2025-12-20 17:01,visitatore87061@example.org,18-24,PV,SI,beta test
+L2500249,P1-A08,ESP116,2025-12-20 17:22,visitatore83901@example.org,35-44,CR,SI,beta test
+L2500250,P1-A08,ESP116,2025-12-19 18:19,visitatore57938@example.org,25-34,MI,SI,newsletter
+L2500251,P1-A08,ESP116,2025-12-20 15:32,visitatore38405@example.org,25-34,VR,SI,prodotto
+L2500252,P1-A08,ESP116,2025-12-21 15:59,visitatore94262@example.org,25-34,MI,SI,newsletter
+L2500253,P1-A08,ESP116,2025-12-20 13:33,visitatore22425@example.org,18-24,NO,SI,evento
+L2500254,P1-A08,ESP116,2025-12-20 11:32,visitatore71908@example.org,25-34,VA,SI,prodotto
+L2500255,P1-A08,ESP116,2025-12-20 14:45,visitatore92257@example.org,25-34,MI,SI,prodotto
+L2500256,P1-A08,ESP116,2025-12-19 14:14,visitatore82518@example.org,35-44,TO,SI,evento
+L2500257,P1-A08,ESP116,2025-12-21 10:11,visitatore96078@example.org,18-24,VA,SI,beta test
+L2500258,P1-A08,ESP116,2025-12-20 17:17,visitatore21917@example.org,18-24,MI,SI,evento
+L2500259,P1-A08,ESP116,2025-12-21 11:01,visitatore23298@example.org,18-24,MI,SI,lavoro/stage
+L2500260,P1-A08,ESP116,2025-12-19 18:14,visitatore48130@example.org,25-34,TO,SI,prodotto
+L2500261,P1-A08,ESP116,2025-12-21 17:17,visitatore40639@example.org,35-44,TO,SI,evento
+L2500262,P1-A08,ESP116,2025-12-20 17:57,visitatore21242@example.org,35-44,MI,SI,evento
+L2500263,P1-A08,ESP116,2025-12-19 17:36,visitatore23331@example.org,25-34,RM,SI,newsletter
+L2500264,P1-A08,ESP116,2025-12-19 15:11,visitatore72492@example.org,25-34,MI,SI,prodotto
+L2500265,P1-A08,ESP116,2025-12-20 15:02,visitatore27811@example.org,18-24,VR,SI,newsletter
+L2500266,P1-A08,ESP116,2025-12-19 17:48,visitatore70743@example.org,35-44,RM,SI,prodotto
+L2500267,P1-A08,ESP116,2025-12-19 11:55,visitatore88212@example.org,45+,MB,SI,prodotto
+L2500268,P1-A08,ESP116,2025-12-20 10:30,visitatore63706@example.org,18-24,BG,SI,evento
+L2500269,P1-A08,ESP116,2025-12-20 09:33,visitatore88069@example.org,25-34,BG,SI,lavoro/stage
+L2500270,P1-A08,ESP116,2025-12-21 14:10,visitatore32709@example.org,35-44,BG,SI,evento
+L2500271,P1-A08,ESP116,2025-12-19 12:21,visitatore81091@example.org,18-24,MB,SI,beta test
+L2500272,P1-A08,ESP116,2025-12-19 11:52,visitatore14642@example.org,18-24,VA,SI,lavoro/stage
+L2500273,P1-A08,ESP116,2025-12-19 17:59,visitatore25733@example.org,25-34,CR,SI,beta test
+L2500274,P1-A08,ESP116,2025-12-20 18:33,visitatore72778@example.org,25-34,MB,SI,newsletter
+L2500275,P1-A08,ESP116,2025-12-19 12:33,visitatore91271@example.org,25-34,CO,SI,prodotto
+L2500276,P1-A08,ESP116,2025-12-19 13:18,visitatore91527@example.org,18-24,GE,SI,lavoro/stage
+L2500277,P1-A08,ESP116,2025-12-19 15:13,visitatore99222@example.org,35-44,PC,SI,prodotto
+L2500278,P1-A08,ESP116,2025-12-19 13:36,visitatore64186@example.org,25-34,MB,SI,prodotto
+L2500279,P1-A08,ESP116,2025-12-20 17:08,visitatore68315@example.org,18-24,CO,SI,beta test
+L2500280,P1-A08,ESP116,2025-12-20 11:46,visitatore42023@example.org,18-24,GE,SI,prodotto
+L2500281,P1-A08,ESP116,2025-12-19 14:36,visitatore53021@example.org,35-44,MI,SI,beta test
+L2500282,P1-A08,ESP116,2025-12-20 17:50,visitatore47996@example.org,25-34,CO,SI,prodotto
+L2500283,P1-A08,ESP116,2025-12-20 18:50,visitatore66022@example.org,35-44,MB,SI,lavoro/stage
+L2500284,P1-A08,ESP116,2025-12-21 11:46,visitatore77115@example.org,25-34,MI,SI,evento
+L2500285,P1-A08,ESP116,2025-12-20 14:52,visitatore19074@example.org,35-44,MI,SI,lavoro/stage
+L2500286,P1-A08,ESP116,2025-12-21 11:02,visitatore11172@example.org,25-34,MI,SI,prodotto
+L2500287,P1-A08,ESP116,2025-12-20 18:27,visitatore24037@example.org,45+,VA,SI,beta test
+L2500288,P1-A08,ESP116,2025-12-20 11:35,visitatore24931@example.org,18-24,MB,SI,lavoro/stage
+L2500289,P1-A08,ESP116,2025-12-20 13:33,visitatore31972@example.org,18-24,BO,SI,newsletter
+L2500290,P1-A08,ESP116,2025-12-21 15:28,visitatore93452@example.org,18-24,LO,SI,evento
+L2500291,P1-A08,ESP116,2025-12-20 18:41,visitatore96268@example.org,25-34,PC,SI,lavoro/stage
+L2500292,P1-A08,ESP116,2025-12-20 15:55,visitatore52900@example.org,25-34,MI,SI,prodotto
+L2500293,P1-A08,ESP116,2025-12-21 10:37,visitatore99199@example.org,18-24,MI,SI,prodotto
+L2500294,P1-A08,ESP116,2025-12-21 15:58,visitatore17936@example.org,25-34,MB,SI,prodotto
+L2500295,P1-A08,ESP116,2025-12-20 12:18,visitatore36610@example.org,18-24,CO,SI,prodotto
+L2500296,P1-A08,ESP116,2025-12-20 11:52,visitatore17707@example.org,18-24,TO,SI,newsletter
+L2500297,P1-A08,ESP116,2025-12-19 09:31,visitatore36664@example.org,25-34,VR,SI,lavoro/stage
+L2500298,P1-A08,ESP116,2025-12-20 13:19,visitatore70759@example.org,18-24,MI,SI,beta test
+L2500299,P3-B01,ESP076,2025-12-21 11:12,visitatore60027@example.org,25-34,VA,SI,lavoro/stage
+L2500300,P3-B01,ESP076,2025-12-19 13:42,visitatore50156@example.org,25-34,MI,SI,lavoro/stage
+L2500301,P3-B01,ESP076,2025-12-20 15:12,visitatore94808@example.org,18-24,MI,SI,lavoro/stage
+L2500302,P3-B01,ESP076,2025-12-20 11:13,visitatore38540@example.org,35-44,MI,SI,lavoro/stage
+L2500303,P1-A05,ESP057,2025-12-21 12:46,visitatore70789@example.org,18-24,MI,SI,beta test
+L2500304,P1-A05,ESP057,2025-12-20 18:03,visitatore89252@example.org,25-34,FI,SI,newsletter
+L2500305,P1-A05,ESP057,2025-12-21 14:51,visitatore89380@example.org,18-24,MI,SI,evento
+L2500306,P1-A05,ESP057,2025-12-19 11:59,visitatore32445@example.org,25-34,GE,SI,beta test
+L2500307,P1-A05,ESP057,2025-12-20 17:39,visitatore14257@example.org,18-24,MI,SI,prodotto
+L2500308,P1-A05,ESP057,2025-12-20 12:14,visitatore28141@example.org,35-44,MI,SI,evento
+L2500309,P1-A05,ESP057,2025-12-20 09:44,visitatore41595@example.org,18-24,MI,SI,evento
+L2500310,P1-A05,ESP057,2025-12-20 12:59,visitatore95244@example.org,25-34,MB,SI,beta test
+L2500311,P1-A05,ESP057,2025-12-20 14:44,visitatore64031@example.org,35-44,VA,SI,evento
+L2500312,P1-A05,ESP057,2025-12-20 12:06,visitatore18807@example.org,18-24,TO,SI,prodotto
+L2500313,P1-A05,ESP057,2025-12-20 10:25,visitatore12076@example.org,25-34,PV,SI,evento
+L2500314,P1-A05,ESP057,2025-12-20 10:24,visitatore13994@example.org,18-24,PC,SI,lavoro/stage
+L2500315,P1-A05,ESP057,2025-12-21 12:29,visitatore80570@example.org,25-34,VA,SI,evento
+L2500316,P1-A05,ESP057,2025-12-20 11:46,visitatore68401@example.org,18-24,MB,SI,evento
+L2500317,P1-A05,ESP057,2025-12-20 10:14,visitatore80450@example.org,25-34,PR,SI,beta test
+L2500318,P1-A05,ESP057,2025-12-19 14:08,visitatore88571@example.org,18-24,MI,SI,prodotto
+L2500319,P1-A05,ESP057,2025-12-19 11:25,visitatore70328@example.org,18-24,MI,SI,evento
+L2500320,P1-A05,ESP057,2025-12-21 14:40,visitatore20250@example.org,35-44,CR,SI,lavoro/stage
+L2500321,P1-A05,ESP057,2025-12-19 15:52,visitatore19428@example.org,18-24,BO,SI,lavoro/stage
+L2500322,P1-A05,ESP057,2025-12-20 11:45,visitatore16291@example.org,25-34,NO,SI,beta test
+L2500323,P1-A05,ESP057,2025-12-19 15:09,visitatore78428@example.org,25-34,LO,SI,prodotto
+L2500324,P1-A05,ESP057,2025-12-20 09:34,visitatore18984@example.org,25-34,BO,SI,lavoro/stage
+L2500325,P1-A05,ESP057,2025-12-19 14:50,visitatore39670@example.org,18-24,GE,SI,prodotto
+L2500326,P1-A05,ESP057,2025-12-21 17:01,visitatore97672@example.org,18-24,BS,SI,newsletter
+L2500327,P1-A05,ESP057,2025-12-21 13:24,visitatore64439@example.org,18-24,BG,SI,beta test
+L2500328,P1-A05,ESP057,2025-12-21 11:24,visitatore37771@example.org,25-34,NA,SI,beta test
+L2500329,P1-A05,ESP057,2025-12-19 12:23,visitatore42978@example.org,25-34,PC,SI,lavoro/stage
+L2500330,P1-A05,ESP057,2025-12-20 16:19,visitatore42015@example.org,25-34,PR,SI,evento
+L2500331,P1-A05,ESP057,2025-12-21 13:13,visitatore66279@example.org,18-24,MI,SI,beta test
+L2500332,P1-A05,ESP057,2025-12-20 15:57,visitatore38917@example.org,25-34,MB,SI,beta test
+L2500333,P1-A05,ESP057,2025-12-21 14:43,visitatore18088@example.org,25-34,BS,SI,lavoro/stage
+L2500334,P1-A05,ESP057,2025-12-20 10:19,visitatore63667@example.org,18-24,MI,SI,lavoro/stage
+L2500335,P1-A05,ESP057,2025-12-19 16:13,visitatore45819@example.org,25-34,CR,SI,evento
+L2500336,P1-A05,ESP057,2025-12-20 11:59,visitatore10243@example.org,18-24,BS,SI,beta test
+L2500337,P1-A05,ESP057,2025-12-20 12:36,visitatore64669@example.org,25-34,GE,SI,evento
+L2500338,P1-A05,ESP057,2025-12-20 10:50,visitatore51927@example.org,25-34,BG,SI,newsletter
+L2500339,P1-A05,ESP057,2025-12-20 17:12,visitatore16131@example.org,14-17,MI,SI,lavoro/stage
+L2500340,P1-A05,ESP057,2025-12-20 17:19,visitatore11869@example.org,25-34,LC,SI,newsletter
+L2500341,P1-A05,ESP057,2025-12-20 16:46,visitatore29521@example.org,45+,MB,SI,newsletter
+L2500342,P1-A05,ESP057,2025-12-20 11:20,visitatore55498@example.org,25-34,MI,SI,prodotto
+L2500343,P1-A05,ESP057,2025-12-19 16:06,visitatore62223@example.org,35-44,PV,SI,lavoro/stage
+L2500344,P1-A05,ESP057,2025-12-19 15:33,visitatore50206@example.org,18-24,NO,SI,lavoro/stage
+L2500345,P1-A05,ESP057,2025-12-21 10:09,visitatore32983@example.org,25-34,TO,SI,evento
+L2500346,P1-A05,ESP057,2025-12-21 11:58,visitatore79698@example.org,25-34,PV,SI,beta test
+L2500347,P1-A05,ESP057,2025-12-21 11:47,visitatore66885@example.org,18-24,MB,SI,prodotto
+L2500348,P1-A05,ESP057,2025-12-21 15:03,visitatore59090@example.org,25-34,NO,SI,evento
+L2500349,P1-A05,ESP057,2025-12-20 11:41,visitatore32614@example.org,18-24,MI,SI,newsletter
+L2500350,P1-A05,ESP057,2025-12-19 09:49,visitatore76416@example.org,35-44,MI,SI,beta test
+L2500351,P1-A05,ESP057,2025-12-19 18:01,visitatore65816@example.org,18-24,MI,SI,lavoro/stage
+L2500352,P1-A05,ESP057,2025-12-21 17:55,visitatore81968@example.org,18-24,PC,SI,prodotto
+L2500353,P1-A05,ESP057,2025-12-21 13:15,visitatore86231@example.org,25-34,NA,SI,evento
+L2500354,P1-A05,ESP057,2025-12-21 11:17,visitatore91867@example.org,25-34,MI,SI,newsletter
+L2500355,P1-A05,ESP057,2025-12-21 13:43,visitatore66937@example.org,35-44,MI,SI,lavoro/stage
+L2500356,P1-A05,ESP057,2025-12-21 13:12,visitatore56288@example.org,18-24,MB,SI,lavoro/stage
+L2500357,P1-A05,ESP057,2025-12-19 11:58,visitatore49938@example.org,25-34,MI,SI,newsletter
+L2500358,P1-A05,ESP057,2025-12-20 14:03,visitatore99583@example.org,45+,FI,SI,newsletter
+L2500359,P1-A05,ESP057,2025-12-20 13:41,visitatore32994@example.org,35-44,VR,SI,beta test
+L2500360,P1-A05,ESP057,2025-12-21 14:17,visitatore44597@example.org,25-34,VA,SI,evento
+L2500361,P1-A05,ESP057,2025-12-20 11:44,visitatore23471@example.org,35-44,MI,SI,newsletter
+L2500362,P1-A05,ESP057,2025-12-19 17:11,visitatore65000@example.org,35-44,MI,SI,prodotto
+L2500363,P1-A05,ESP057,2025-12-19 14:56,visitatore15045@example.org,18-24,MI,SI,prodotto
+L2500364,P1-A05,ESP057,2025-12-21 15:41,visitatore39211@example.org,25-34,MI,SI,beta test
+L2500365,P1-A05,ESP057,2025-12-19 16:08,visitatore71786@example.org,25-34,BO,SI,evento
+L2500366,P1-A05,ESP057,2025-12-21 17:45,visitatore25960@example.org,25-34,MB,SI,prodotto
+L2500367,P1-A05,ESP057,2025-12-19 13:24,visitatore37208@example.org,18-24,BS,SI,lavoro/stage
+L2500368,P1-A05,ESP057,2025-12-21 11:34,visitatore86269@example.org,25-34,MI,SI,lavoro/stage
+L2500369,P1-A05,ESP057,2025-12-21 17:47,visitatore56228@example.org,18-24,BS,SI,evento
+L2500370,P1-A15,ESP099,2025-12-20 11:39,visitatore91803@example.org,18-24,LC,SI,beta test
+L2500371,P1-A15,ESP099,2025-12-19 12:33,visitatore82301@example.org,25-34,MI,SI,lavoro/stage
+L2500372,P1-A15,ESP099,2025-12-21 12:11,visitatore49928@example.org,25-34,TO,SI,lavoro/stage
+L2500373,P1-A15,ESP099,2025-12-20 14:38,visitatore42557@example.org,25-34,GE,SI,beta test
+L2500374,P1-A15,ESP099,2025-12-20 10:25,visitatore74428@example.org,18-24,MB,SI,beta test
+L2500375,P1-A15,ESP099,2025-12-21 16:45,visitatore70757@example.org,45+,MI,SI,newsletter
+L2500376,P1-A15,ESP099,2025-12-20 18:42,visitatore42133@example.org,45+,MI,SI,lavoro/stage
+L2500377,P1-A15,ESP099,2025-12-19 16:15,visitatore24384@example.org,35-44,PD,SI,evento
+L2500378,P1-A15,ESP099,2025-12-20 18:11,visitatore65975@example.org,18-24,NA,SI,prodotto
+L2500379,P1-A15,ESP099,2025-12-21 11:11,visitatore63138@example.org,18-24,MI,SI,newsletter
+L2500380,P1-A15,ESP099,2025-12-19 15:03,visitatore75485@example.org,18-24,BS,SI,evento
+L2500381,P1-A15,ESP099,2025-12-19 14:02,visitatore58802@example.org,18-24,GE,SI,evento
+L2500382,P1-A15,ESP099,2025-12-19 10:46,visitatore69759@example.org,45+,BO,SI,lavoro/stage
+L2500383,P1-A15,ESP099,2025-12-19 12:11,visitatore86748@example.org,25-34,RM,SI,prodotto
+L2500384,P1-A15,ESP099,2025-12-20 18:16,visitatore77490@example.org,25-34,PD,SI,beta test
+L2500385,P1-A15,ESP099,2025-12-21 18:14,visitatore98941@example.org,35-44,BG,SI,prodotto
+L2500386,P1-A15,ESP099,2025-12-20 12:46,visitatore36590@example.org,25-34,MI,SI,evento
+L2500387,P1-A15,ESP099,2025-12-20 10:36,visitatore76586@example.org,25-34,TO,SI,beta test
+L2500388,P1-A15,ESP099,2025-12-20 14:01,visitatore81284@example.org,35-44,MI,SI,lavoro/stage
+L2500389,P1-A15,ESP099,2025-12-21 16:35,visitatore57873@example.org,18-24,MI,SI,beta test
+L2500390,P1-A15,ESP099,2025-12-21 09:52,visitatore18311@example.org,18-24,MI,SI,beta test
+L2500391,P1-A15,ESP099,2025-12-19 12:19,visitatore16374@example.org,18-24,MI,SI,evento
+L2500392,P1-A15,ESP099,2025-12-21 17:37,visitatore31829@example.org,45+,PC,SI,newsletter
+L2500393,P1-A15,ESP099,2025-12-21 12:42,visitatore55556@example.org,35-44,CO,SI,prodotto
+L2500394,P1-A15,ESP099,2025-12-20 15:58,visitatore59074@example.org,25-34,RM,SI,prodotto
+L2500395,P1-A15,ESP099,2025-12-21 16:52,visitatore85769@example.org,25-34,MI,SI,prodotto
+L2500396,P1-A15,ESP099,2025-12-19 11:14,visitatore64216@example.org,25-34,MB,SI,lavoro/stage
+L2500397,P1-A15,ESP099,2025-12-19 12:41,visitatore76844@example.org,35-44,MI,SI,lavoro/stage
+L2500398,P1-A15,ESP099,2025-12-21 10:16,visitatore64309@example.org,35-44,BO,SI,newsletter
+L2500399,P1-A15,ESP099,2025-12-21 10:28,visitatore73617@example.org,18-24,GE,SI,beta test
+L2500400,P1-A15,ESP099,2025-12-19 18:19,visitatore81179@example.org,18-24,MB,,beta test
+L2500401,P1-A15,ESP099,2025-12-19 16:08,visitatore83656@example.org,35-44,MI,SI,lavoro/stage
+L2500402,P2-B03,ESP118,2025-12-20 13:13,visitatore37566@example.org,18-24,RM,SI,prodotto
+L2500403,P2-B03,ESP118,2025-12-19 10:30,visitatore49499@example.org,18-24,MI,SI,lavoro/stage
+L2500404,P2-B03,ESP118,2025-12-19 13:32,visitatore28317@example.org,45+,MI,SI,evento
+L2500405,P2-B03,ESP118,2025-12-20 13:53,visitatore74137@example.org,25-34,VR,SI,prodotto
+L2500406,P2-B03,ESP118,2025-12-20 15:18,visitatore12565@example.org,18-24,PC,SI,newsletter
+L2500407,P2-B03,ESP118,2025-12-20 11:52,visitatore46581@example.org,18-24,BO,SI,lavoro/stage
+L2500408,P2-B03,ESP118,2025-12-19 15:40,visitatore69731@example.org,45+,MI,SI,newsletter
+L2500409,P2-B03,ESP118,2025-12-21 10:58,visitatore20807@example.org,18-24,MI,SI,lavoro/stage
+L2500410,P2-B03,ESP118,2025-12-21 12:38,visitatore56280@example.org,25-34,MB,SI,newsletter
+L2500411,P2-B03,ESP118,2025-12-21 10:11,visitatore45071@example.org,18-24,VA,SI,newsletter
+L2500412,P2-B03,ESP118,2025-12-20 12:02,visitatore74990@example.org,25-34,MI,SI,evento
+L2500413,P2-B03,ESP118,2025-12-19 17:34,visitatore52688@example.org,35-44,VR,SI,prodotto
+L2500414,P2-B03,ESP118,2025-12-21 16:58,visitatore41034@example.org,18-24,MI,SI,newsletter
+L2500415,P2-B03,ESP118,2025-12-20 13:32,visitatore61472@example.org,18-24,TO,SI,lavoro/stage
+L2500416,P2-B03,ESP118,2025-12-21 12:39,visitatore24603@example.org,35-44,CO,SI,lavoro/stage
+L2500417,P2-B03,ESP118,2025-12-19 15:04,visitatore47482@example.org,18-24,MI,SI,prodotto
+L2500418,P3-C04,ESP111,2025-12-19 11:20,visitatore35568@example.org,25-34,PD,SI,beta test
+L2500419,P3-C04,ESP111,2025-12-20 16:43,visitatore88065@example.org,25-34,MI,SI,newsletter
+L2500420,P3-C04,ESP111,2025-12-19 14:49,visitatore12874@example.org,18-24,BO,SI,lavoro/stage
+L2500421,P3-C04,ESP111,2025-12-19 13:22,visitatore38939@example.org,18-24,CO,SI,evento
+L2500422,P3-C04,ESP111,2025-12-21 11:04,visitatore84457@example.org,18-24,MI,SI,lavoro/stage
+L2500423,P3-C04,ESP111,2025-12-19 18:21,visitatore70139@example.org,14-17,MB,SI,evento
+L2500424,P3-B08,ESP110,2025-12-21 10:04,visitatore75509@example.org,25-34,TO,SI,evento
+L2500425,P3-B08,ESP110,2025-12-19 15:24,visitatore86395@example.org,25-34,CO,SI,prodotto
+L2500426,P3-B08,ESP110,2025-12-19 10:04,visitatore80289@example.org,25-34,GE,SI,prodotto
+L2500427,P3-B08,ESP110,2025-12-21 13:25,visitatore45572@example.org,25-34,BG,SI,newsletter
+L2500428,P3-B08,ESP110,2025-12-20 17:35,visitatore21709@example.org,25-34,TO,SI,evento
+L2500429,P3-B08,ESP110,2025-12-21 12:05,visitatore74027@example.org,35-44,VA,SI,evento
+L2500430,P3-B08,ESP110,2025-12-19 18:04,visitatore15479@example.org,25-34,MB,SI,evento
+L2500431,P2-B14,ESP064,2025-12-21 18:04,visitatore72240@example.org,18-24,MI,SI,newsletter
+L2500432,P2-B14,ESP064,2025-12-20 13:27,visitatore50499@example.org,45+,PD,SI,beta test
+L2500433,P2-B14,ESP064,2025-12-20 15:17,visitatore32576@example.org,25-34,BO,SI,lavoro/stage
+L2500434,P2-B14,ESP064,2025-12-19 16:25,visitatore57285@example.org,18-24,MI,SI,beta test
+L2500435,P2-B14,ESP064,2025-12-21 11:59,visitatore17796@example.org,25-34,BO,SI,evento
+L2500436,P2-B14,ESP064,2025-12-21 17:42,visitatore69766@example.org,18-24,PD,SI,prodotto
+L2500437,P2-B14,ESP064,2025-12-20 16:09,visitatore96335@example.org,25-34,MI,SI,newsletter
+L2500438,P2-B14,ESP064,2025-12-20 12:09,visitatore22069@example.org,45+,PV,SI,beta test
+L2500439,P2-B14,ESP064,2025-12-20 11:00,visitatore12663@example.org,25-34,VA,SI,beta test
+L2500440,P2-B14,ESP064,2025-12-19 10:55,visitatore99271@example.org,35-44,NO,SI,prodotto
+L2500441,P3-C05,ESP083,2025-12-21 18:06,visitatore38986@example.org,18-24,PR,SI,beta test
+L2500442,P3-C05,ESP083,2025-12-21 16:22,visitatore61133@example.org,25-34,PC,SI,beta test
+L2500443,P3-C05,ESP083,2025-12-20 10:10,visitatore95115@example.org,35-44,LC,SI,evento
+L2500444,P3-C05,ESP083,2025-12-19 18:32,visitatore17116@example.org,18-24,MI,SI,lavoro/stage
+L2500445,P3-C05,ESP083,2025-12-20 13:58,visitatore52508@example.org,18-24,NA,SI,newsletter
+L2500446,P1-B07,ESP021,2025-12-19 15:09,visitatore89142@example.org,45+,RM,SI,evento
+L2500447,P1-B07,ESP021,2025-12-20 12:29,visitatore75603@example.org,25-34,MI,SI,prodotto
+L2500448,P1-B07,ESP021,2025-12-19 12:00,visitatore20250@example.org,25-34,MI,SI,evento
+L2500449,P1-B07,ESP021,2025-12-21 10:41,visitatore35813@example.org,25-34,TO,SI,lavoro/stage
+L2500450,P1-B07,ESP021,2025-12-19 11:59,visitatore19894@example.org,25-34,LC,SI,newsletter
+L2500451,P1-B07,ESP021,2025-12-20 14:57,visitatore44541@example.org,25-34,GE,SI,newsletter
+L2500452,P1-B07,ESP021,2025-12-19 16:40,visitatore28247@example.org,35-44,MI,SI,beta test
+L2500453,P1-B07,ESP021,2025-12-20 16:30,visitatore59598@example.org,18-24,MI,SI,newsletter
+L2500454,P1-B07,ESP021,2025-12-20 12:03,visitatore36059@example.org,35-44,BO,SI,newsletter
+L2500455,P1-B07,ESP021,2025-12-21 15:47,visitatore39172@example.org,25-34,LO,SI,newsletter
+L2500456,P1-B07,ESP021,2025-12-21 16:19,visitatore91903@example.org,18-24,PD,SI,evento
+L2500457,P1-B07,ESP021,2025-12-19 13:39,visitatore96788@example.org,25-34,MI,SI,lavoro/stage
+L2500458,P1-B07,ESP021,2025-12-19 13:52,visitatore51299@example.org,25-34,NA,SI,beta test
+L2500459,P1-B07,ESP021,2025-12-21 13:50,visitatore50452@example.org,25-34,MI,SI,newsletter
+L2500460,P1-B07,ESP021,2025-12-21 14:59,visitatore43566@example.org,25-34,NO,SI,prodotto
+L2500461,P1-B07,ESP021,2025-12-21 16:05,visitatore35827@example.org,25-34,GE,SI,beta test
+L2500462,P1-B07,ESP021,2025-12-21 18:36,visitatore41180@example.org,18-24,MB,SI,evento
+L2500463,P1-B07,ESP021,2025-12-20 15:57,visitatore29443@example.org,18-24,MI,SI,lavoro/stage
+L2500464,P1-B07,ESP021,2025-12-21 13:42,visitatore81760@example.org,25-34,BO,SI,lavoro/stage
+L2500465,P1-B07,ESP021,2025-12-20 11:11,visitatore22004@example.org,25-34,TO,SI,newsletter
+L2500466,P1-B07,ESP021,2025-12-20 13:50,visitatore54935@example.org,25-34,MB,SI,prodotto
+L2500467,P1-B07,ESP021,2025-12-20 17:48,visitatore68729@example.org,18-24,LC,SI,evento
+L2500468,P1-B07,ESP021,2025-12-20 11:36,visitatore49655@example.org,18-24,MI,SI,lavoro/stage
+L2500469,P1-B07,ESP021,2025-12-19 18:32,visitatore95305@example.org,25-34,GE,SI,lavoro/stage
+L2500470,P1-B07,ESP021,2025-12-19 16:31,visitatore16083@example.org,18-24,TO,SI,prodotto
+L2500471,P1-B07,ESP021,2025-12-21 10:19,visitatore65923@example.org,45+,MI,SI,prodotto
+L2500472,P1-B07,ESP021,2025-12-20 16:39,visitatore15582@example.org,25-34,MI,SI,lavoro/stage
+L2500473,P1-B07,ESP021,2025-12-20 09:48,visitatore43913@example.org,25-34,CR,SI,lavoro/stage
+L2500474,P1-B07,ESP021,2025-12-21 18:07,visitatore35868@example.org,45+,MI,SI,prodotto
+L2500475,P1-B07,ESP021,2025-12-21 13:08,visitatore17126@example.org,35-44,PC,SI,lavoro/stage
+L2500476,P1-B07,ESP021,2025-12-21 18:29,visitatore75095@example.org,45+,TO,SI,prodotto
+L2500477,P1-B07,ESP021,2025-12-21 18:31,visitatore53050@example.org,35-44,MI,SI,prodotto
+L2500478,P1-B07,ESP021,2025-12-21 12:18,visitatore27093@example.org,25-34,MB,SI,newsletter
+L2500479,P1-B07,ESP021,2025-12-20 12:20,visitatore67647@example.org,45+,CO,SI,beta test
+L2500480,P1-B07,ESP021,2025-12-21 15:57,visitatore79628@example.org,35-44,MI,SI,beta test
+L2500481,P1-A11,ESP005,2025-12-21 14:02,visitatore24901@example.org,18-24,BO,SI,beta test
+L2500482,P1-A11,ESP005,2025-12-20 17:17,visitatore38724@example.org,18-24,MI,SI,prodotto
+L2500483,P1-A11,ESP005,2025-12-20 16:10,visitatore89154@example.org,18-24,CO,SI,lavoro/stage
+L2500484,P1-A11,ESP005,2025-12-20 14:15,visitatore28470@example.org,25-34,BG,SI,evento
+L2500485,P1-A11,ESP005,2025-12-19 16:47,visitatore92115@example.org,18-24,TO,SI,prodotto
+L2500486,P1-A11,ESP005,2025-12-21 14:00,visitatore79770@example.org,45+,TO,SI,beta test
+L2500487,P1-A11,ESP005,2025-12-21 18:18,visitatore81440@example.org,25-34,MI,SI,prodotto
+L2500488,P1-A11,ESP005,2025-12-21 16:40,visitatore75515@example.org,25-34,MB,SI,newsletter
+L2500489,P1-A11,ESP005,2025-12-19 17:02,visitatore30921@example.org,45+,PR,SI,evento
+L2500490,P1-A11,ESP005,2025-12-19 18:15,visitatore37779@example.org,18-24,MB,SI,prodotto
+L2500491,P1-A11,ESP005,2025-12-19 16:15,visitatore34099@example.org,18-24,MB,SI,prodotto
+L2500492,P1-A11,ESP005,2025-12-20 10:27,visitatore31274@example.org,18-24,TO,SI,evento
+L2500493,P1-A11,ESP005,2025-12-20 11:40,visitatore93576@example.org,25-34,MI,SI,newsletter
+L2500494,P1-A11,ESP005,2025-12-19 10:05,visitatore86637@example.org,35-44,MB,SI,lavoro/stage
+L2500495,P1-A11,ESP005,2025-12-20 15:33,visitatore81655@example.org,25-34,VA,SI,evento
+L2500496,P1-A11,ESP005,2025-12-20 10:25,visitatore51332@example.org,18-24,CR,SI,evento
+L2500497,P1-A11,ESP005,2025-12-20 13:39,visitatore80317@example.org,25-34,MI,SI,lavoro/stage
+L2500498,P1-A11,ESP005,2025-12-21 10:16,visitatore49157@example.org,25-34,FI,SI,beta test
+L2500499,P3-C08,ESP102,2025-12-21 13:01,visitatore29429@example.org,18-24,MI,SI,prodotto
+L2500500,P3-C08,ESP102,2025-12-21 10:15,visitatore56680@example.org,35-44,MI,SI,lavoro/stage
+L2500501,P3-C08,ESP102,2025-12-21 13:17,visitatore23298@example.org,25-34,MI,SI,prodotto
+L2500502,P3-C08,ESP102,2025-12-21 17:48,visitatore46523@example.org,18-24,VA,SI,newsletter
+L2500503,P3-C08,ESP102,2025-12-20 15:25,visitatore36485@example.org,35-44,NA,SI,prodotto
+L2500504,P3-C08,ESP102,2025-12-20 10:08,visitatore65840@example.org,18-24,VA,SI,prodotto
+L2500505,P3-C08,ESP102,2025-12-20 18:23,visitatore27442@example.org,25-34,BS,SI,prodotto
+L2500506,P3-C08,ESP102,2025-12-20 09:38,visitatore70030@example.org,45+,LO,SI,prodotto
+L2500507,P3-C08,ESP102,2025-12-19 18:30,visitatore91768@example.org,18-24,PC,SI,newsletter
+L2500508,P3-A04,ESP043,2025-12-20 17:09,visitatore46644@example.org,45+,MI,SI,lavoro/stage
+L2500509,P3-A04,ESP043,2025-12-21 14:06,visitatore27452@example.org,18-24,MI,SI,evento
+L2500510,P3-A04,ESP043,2025-12-21 09:48,visitatore19991@example.org,25-34,BO,SI,evento
+L2500511,P3-A04,ESP043,2025-12-20 13:32,visitatore65086@example.org,25-34,MB,SI,lavoro/stage
+L2500512,P3-A04,ESP043,2025-12-19 12:50,visitatore78814@example.org,18-24,VR,SI,evento
+L2500513,P3-A04,ESP043,2025-12-20 15:07,visitatore31153@example.org,25-34,BG,SI,beta test
+L2500514,P3-A04,ESP043,2025-12-19 12:01,visitatore15624@example.org,18-24,BO,SI,prodotto
+L2500515,P1-B15,ESP024,2025-12-19 11:51,visitatore35687@example.org,18-24,BS,SI,evento
+L2500516,P1-B15,ESP024,2025-12-20 10:28,visitatore54076@example.org,25-34,GE,SI,prodotto
+L2500517,P1-B15,ESP024,2025-12-20 17:59,visitatore44442@example.org,35-44,BG,SI,evento
+L2500518,P1-B15,ESP024,2025-12-20 09:59,visitatore12093@example.org,25-34,VA,SI,prodotto
+L2500519,P1-B15,ESP024,2025-12-20 12:23,visitatore49784@example.org,35-44,BG,SI,beta test
+L2500520,P1-B15,ESP024,2025-12-21 14:34,visitatore71294@example.org,35-44,GE,SI,prodotto
+L2500521,P1-B15,ESP024,2025-12-21 17:59,visitatore20217@example.org,18-24,GE,SI,evento
+L2500522,P1-B15,ESP024,2025-12-19 13:57,visitatore49001@example.org,18-24,BS,SI,newsletter
+L2500523,P1-B15,ESP024,2025-12-21 10:46,visitatore17992@example.org,18-24,LO,SI,beta test
+L2500524,P1-B15,ESP024,2025-12-21 10:00,visitatore77949@example.org,25-34,NA,SI,newsletter
+L2500525,P1-B15,ESP024,2025-12-20 16:53,visitatore48872@example.org,35-44,MI,SI,prodotto
+L2500526,P1-B15,ESP024,2025-12-21 13:16,visitatore52727@example.org,18-24,MI,SI,prodotto
+L2500527,P1-B15,ESP024,2025-12-21 12:07,visitatore32176@example.org,18-24,MB,SI,prodotto
+L2500528,P1-B15,ESP024,2025-12-19 12:48,visitatore53077@example.org,25-34,MI,SI,newsletter
+L2500529,P1-B15,ESP024,2025-12-19 13:08,visitatore17203@example.org,25-34,RM,SI,prodotto
+L2500530,P1-B15,ESP024,2025-12-21 18:17,visitatore34399@example.org,25-34,BS,SI,beta test
+L2500531,P1-B15,ESP024,2025-12-20 16:47,visitatore20610@example.org,35-44,PR,SI,evento
+L2500532,P1-B15,ESP024,2025-12-20 15:51,visitatore22449@example.org,25-34,MI,SI,lavoro/stage
+L2500533,P1-B15,ESP024,2025-12-20 15:51,visitatore82298@example.org,35-44,NA,SI,prodotto
+L2500534,P1-B15,ESP024,2025-12-21 11:02,visitatore89239@example.org,18-24,TO,SI,lavoro/stage
+L2500535,P1-B15,ESP024,2025-12-21 10:01,visitatore72183@example.org,25-34,MI,SI,prodotto
+L2500536,P1-B15,ESP024,2025-12-20 17:29,visitatore13439@example.org,25-34,RM,SI,newsletter
+L2500537,P1-B15,ESP024,2025-12-21 14:24,visitatore24688@example.org,25-34,BO,SI,evento
+L2500538,P1-A07,ESP113,2025-12-20 12:13,visitatore22180@example.org,25-34,MI,SI,prodotto
+L2500539,P1-A07,ESP113,2025-12-21 11:24,visitatore76458@example.org,45+,BS,SI,prodotto
+L2500540,P1-A07,ESP113,2025-12-20 12:29,visitatore69567@example.org,45+,BG,SI,beta test
+L2500541,P1-A07,ESP113,2025-12-19 13:44,visitatore80693@example.org,25-34,TO,SI,evento
+L2500542,P1-A07,ESP113,2025-12-21 15:48,visitatore75587@example.org,35-44,NA,SI,lavoro/stage
+L2500543,P1-A07,ESP113,2025-12-21 17:30,visitatore44563@example.org,25-34,NO,SI,prodotto
+L2500544,P1-A07,ESP113,2025-12-19 13:15,visitatore47246@example.org,25-34,BS,SI,lavoro/stage
+L2500545,P1-A07,ESP113,2025-12-19 09:52,visitatore78064@example.org,25-34,CO,SI,beta test
+L2500546,P1-A07,ESP113,2025-12-19 17:44,visitatore65488@example.org,45+,RM,SI,lavoro/stage
+L2500547,P1-A07,ESP113,2025-12-20 18:29,visitatore50961@example.org,25-34,MI,SI,prodotto
+L2500548,P1-A07,ESP113,2025-12-20 15:47,visitatore19497@example.org,18-24,VA,SI,evento
+L2500549,P1-A07,ESP113,2025-12-21 17:47,visitatore79190@example.org,25-34,BG,SI,newsletter
+L2500550,P1-A07,ESP113,2025-12-19 12:15,visitatore25914@example.org,25-34,BG,SI,newsletter
+L2500551,P1-A07,ESP113,2025-12-20 10:26,visitatore12708@example.org,25-34,MI,SI,beta test
+L2500552,P1-A07,ESP113,2025-12-19 11:11,visitatore92384@example.org,18-24,MB,SI,lavoro/stage
+L2500553,P1-A07,ESP113,2025-12-21 16:09,visitatore80947@example.org,18-24,BS,SI,beta test
+L2500554,P1-A07,ESP113,2025-12-19 13:58,visitatore19994@example.org,18-24,MB,SI,lavoro/stage
+L2500555,P1-A07,ESP113,2025-12-20 14:08,visitatore90646@example.org,18-24,MI,SI,evento
+L2500556,P1-A07,ESP113,2025-12-20 09:30,visitatore34950@example.org,25-34,TO,SI,prodotto
+L2500557,P1-A07,ESP113,2025-12-21 09:32,visitatore28919@example.org,18-24,PR,SI,lavoro/stage
+L2500558,P1-A07,ESP113,2025-12-19 13:08,visitatore49591@example.org,18-24,MI,SI,beta test
+L2500559,P1-A07,ESP113,2025-12-19 11:17,visitatore42067@example.org,18-24,LO,SI,beta test
+L2500560,P1-A07,ESP113,2025-12-20 16:09,visitatore25233@example.org,18-24,MB,SI,lavoro/stage
+L2500561,P1-A07,ESP113,2025-12-21 17:41,visitatore87625@example.org,18-24,RM,SI,beta test
+L2500562,P1-A07,ESP113,2025-12-20 13:08,visitatore28175@example.org,18-24,MI,SI,lavoro/stage
+L2500563,P1-A07,ESP113,2025-12-20 16:44,visitatore39481@example.org,25-34,BG,SI,beta test
+L2500564,P1-A07,ESP113,2025-12-21 18:12,visitatore17791@example.org,18-24,PV,SI,newsletter
+L2500565,P1-A07,ESP113,2025-12-20 10:05,visitatore22898@example.org,45+,MI,SI,evento
+L2500566,P1-A07,ESP113,2025-12-21 17:04,visitatore87850@example.org,25-34,CO,SI,prodotto
+L2500567,P1-A07,ESP113,2025-12-19 18:11,visitatore97224@example.org,35-44,LO,SI,evento
+L2500568,P1-A07,ESP113,2025-12-21 14:23,visitatore63620@example.org,18-24,MI,SI,lavoro/stage
+L2500569,P1-A07,ESP113,2025-12-20 16:59,visitatore96629@example.org,18-24,MI,SI,prodotto
+L2500570,P1-A07,ESP113,2025-12-19 16:51,visitatore98211@example.org,18-24,BS,SI,evento
+L2500571,P1-A07,ESP113,2025-12-21 14:31,visitatore53432@example.org,18-24,MI,SI,beta test
+L2500572,P1-A07,ESP113,2025-12-21 09:57,visitatore77696@example.org,18-24,VA,SI,evento
+L2500573,P1-A07,ESP113,2025-12-19 14:02,visitatore95375@example.org,25-34,MB,SI,lavoro/stage
+L2500574,P1-A07,ESP113,2025-12-20 10:24,visitatore66540@example.org,25-34,BG,SI,evento
+L2500575,P1-A07,ESP113,2025-12-21 10:04,visitatore13633@example.org,18-24,PD,SI,beta test
+L2500576,P1-A07,ESP113,2025-12-21 15:40,visitatore10048@example.org,18-24,PD,SI,prodotto
+L2500577,P1-A07,ESP113,2025-12-21 15:34,visitatore32247@example.org,18-24,CO,SI,beta test
+L2500578,P1-A07,ESP113,2025-12-19 13:52,visitatore76625@example.org,25-34,BS,SI,lavoro/stage
+L2500579,P1-A07,ESP113,2025-12-19 15:24,visitatore19186@example.org,25-34,MI,SI,lavoro/stage
+L2500580,P1-A07,ESP113,2025-12-21 17:32,visitatore31645@example.org,25-34,MB,SI,beta test
+L2500581,P1-A07,ESP113,2025-12-21 17:09,visitatore89926@example.org,18-24,MB,SI,beta test
+L2500582,P1-A07,ESP113,2025-12-20 16:54,visitatore28734@example.org,25-34,MI,SI,lavoro/stage
+L2500583,P1-A07,ESP113,2025-12-20 11:19,visitatore80445@example.org,35-44,MI,SI,evento
+L2500584,P1-A07,ESP113,2025-12-19 09:57,visitatore31696@example.org,25-34,CR,SI,prodotto
+L2500585,P1-A07,ESP113,2025-12-19 12:55,visitatore21802@example.org,25-34,MI,SI,evento
+L2500586,P1-A07,ESP113,2025-12-21 16:34,visitatore51114@example.org,18-24,PV,SI,newsletter
+L2500587,P1-A07,ESP113,2025-12-19 13:53,visitatore72864@example.org,18-24,BG,SI,newsletter
+L2500588,P1-A07,ESP113,2025-12-20 14:59,visitatore60257@example.org,35-44,CR,SI,beta test
+L2500589,P1-A07,ESP113,2025-12-20 10:01,visitatore77527@example.org,18-24,BG,SI,prodotto
+L2500590,P1-A07,ESP113,2025-12-19 15:22,visitatore26550@example.org,35-44,MB,SI,newsletter
+L2500591,P1-A07,ESP113,2025-12-20 15:24,visitatore49917@example.org,25-34,CO,SI,beta test
+L2500592,P1-A07,ESP113,2025-12-20 14:37,visitatore21431@example.org,25-34,MI,SI,lavoro/stage
+L2500593,P1-A07,ESP113,2025-12-20 15:53,visitatore18378@example.org,25-34,PV,SI,prodotto
+L2500594,P1-A07,ESP113,2025-12-20 18:34,visitatore70571@example.org,18-24,BG,SI,lavoro/stage
+L2500595,P1-A07,ESP113,2025-12-19 10:19,visitatore45150@example.org,25-34,MI,SI,newsletter
+L2500596,P1-A07,ESP113,2025-12-21 15:12,visitatore32174@example.org,18-24,BO,SI,prodotto
+L2500597,P1-A07,ESP113,2025-12-20 16:29,visitatore18552@example.org,25-34,MB,SI,evento
+L2500598,P1-A07,ESP113,2025-12-21 10:09,visitatore36304@example.org,35-44,LO,SI,prodotto
+L2500599,P1-A07,ESP113,2025-12-19 13:38,visitatore23861@example.org,25-34,PR,SI,evento
+L2500600,P1-A07,ESP113,2025-12-20 10:31,visitatore38450@example.org,25-34,MI,SI,newsletter
+L2500601,P1-A07,ESP113,2025-12-20 18:00,visitatore41165@example.org,25-34,MB,SI,beta test
+L2500602,P1-A07,ESP113,2025-12-20 17:45,visitatore52071@example.org,18-24,MI,SI,prodotto
+L2500603,P1-A07,ESP113,2025-12-20 13:35,visitatore21984@example.org,45+,BS,SI,prodotto
+L2500604,P1-A07,ESP113,2025-12-19 11:31,visitatore12345@example.org,25-34,VA,SI,newsletter
+L2500605,P2-B11,ESP037,2025-12-21 10:42,visitatore50723@example.org,25-34,GE,SI,beta test
+L2500606,P2-B11,ESP037,2025-12-19 17:51,visitatore64106@example.org,25-34,MI,SI,lavoro/stage
+L2500607,P2-B11,ESP037,2025-12-19 17:33,visitatore69864@example.org,18-24,TO,SI,beta test
+L2500608,P2-B11,ESP037,2025-12-21 12:37,visitatore55200@example.org,18-24,MI,SI,prodotto
+L2500609,P2-B11,ESP037,2025-12-20 12:19,visitatore12497@example.org,18-24,MI,SI,lavoro/stage
+L2500610,P2-B11,ESP037,2025-12-20 13:50,visitatore85242@example.org,18-24,MI,SI,beta test
+L2500611,P1-B09,ESP108,2025-12-19 18:29,visitatore28645@example.org,18-24,MI,SI,lavoro/stage
+L2500612,P1-B09,ESP108,2025-12-21 13:50,visitatore73920@example.org,18-24,MI,SI,beta test
+L2500613,P1-B09,ESP108,2025-12-19 18:12,visitatore20427@example.org,25-34,MI,SI,prodotto
+L2500614,P1-B09,ESP108,2025-12-21 17:06,visitatore23826@example.org,25-34,CO,SI,newsletter
+L2500615,P1-B09,ESP108,2025-12-21 12:27,visitatore85263@example.org,18-24,BO,SI,evento
+L2500616,P1-B09,ESP108,2025-12-20 10:02,visitatore31033@example.org,18-24,CO,SI,prodotto
+L2500617,P1-B09,ESP108,2025-12-19 13:23,visitatore86201@example.org,35-44,LC,SI,beta test
+L2500618,P1-B09,ESP108,2025-12-19 10:33,visitatore20945@example.org,18-24,MI,SI,prodotto
+L2500619,P1-B09,ESP108,2025-12-20 12:09,visitatore11865@example.org,25-34,MI,SI,evento
+L2500620,P1-B09,ESP108,2025-12-20 14:21,visitatore66530@example.org,25-34,CO,SI,beta test
+L2500621,P1-B09,ESP108,2025-12-19 10:16,visitatore63780@example.org,25-34,TO,SI,newsletter
+L2500622,P1-B09,ESP108,2025-12-20 16:11,visitatore86173@example.org,18-24,MB,SI,newsletter
+L2500623,P1-B09,ESP108,2025-12-19 13:42,visitatore11191@example.org,18-24,BG,SI,evento
+L2500624,P1-B09,ESP108,2025-12-19 14:37,visitatore29435@example.org,18-24,MI,SI,lavoro/stage
+L2500625,P1-B09,ESP108,2025-12-20 18:24,visitatore31021@example.org,18-24,RM,SI,newsletter
+L2500626,P1-B09,ESP108,2025-12-19 17:47,visitatore49710@example.org,18-24,PD,SI,evento
+L2500627,P1-B09,ESP108,2025-12-21 17:31,visitatore56123@example.org,25-34,MI,SI,beta test
+L2500628,P1-B09,ESP108,2025-12-20 15:18,visitatore59531@example.org,18-24,MI,SI,newsletter
+L2500629,P1-B09,ESP108,2025-12-19 10:07,visitatore60454@example.org,25-34,MI,SI,beta test
+L2500630,P1-B09,ESP108,2025-12-21 15:20,visitatore60872@example.org,25-34,BS,SI,prodotto
+L2500631,P1-B09,ESP108,2025-12-21 17:32,visitatore96592@example.org,35-44,MI,SI,evento
+L2500632,P1-B09,ESP108,2025-12-21 11:29,visitatore83399@example.org,25-34,CO,SI,evento
+L2500633,P1-B09,ESP108,2025-12-20 12:57,visitatore75081@example.org,18-24,VA,SI,lavoro/stage
+L2500634,P1-B09,ESP108,2025-12-21 14:53,visitatore71479@example.org,25-34,MB,SI,beta test
+L2500635,P3-A14,ESP089,2025-12-19 13:36,visitatore78952@example.org,45+,TO,SI,evento
+L2500636,P3-A14,ESP089,2025-12-19 12:21,visitatore34250@example.org,25-34,VR,SI,evento
+L2500637,P3-A14,ESP089,2025-12-20 10:46,visitatore28601@example.org,45+,CR,SI,beta test
+L2500638,P3-A14,ESP089,2025-12-21 14:05,visitatore82272@example.org,35-44,FI,SI,evento
+L2500639,P3-A14,ESP089,2025-12-19 15:57,visitatore88110@example.org,18-24,CO,SI,lavoro/stage
+L2500640,P3-A14,ESP089,2025-12-20 13:07,visitatore32314@example.org,25-34,BS,SI,beta test
+L2500641,P3-A14,ESP089,2025-12-19 14:39,visitatore44694@example.org,18-24,BS,SI,evento
+L2500642,P3-A09,ESP058,2025-12-21 18:49,visitatore14869@example.org,18-24,PR,SI,newsletter
+L2500643,P3-A09,ESP058,2025-12-19 09:59,visitatore52839@example.org,25-34,BG,SI,prodotto
+L2500644,P3-A09,ESP058,2025-12-21 11:45,visitatore83500@example.org,18-24,MI,SI,newsletter
+L2500645,P3-A09,ESP058,2025-12-21 15:40,visitatore38956@example.org,25-34,MI,SI,beta test
+L2500646,P3-A09,ESP058,2025-12-19 12:54,visitatore60853@example.org,45+,TO,SI,evento
+L2500647,P2-C01,ESP020,2025-12-20 14:23,visitatore88572@example.org,18-24,RM,SI,lavoro/stage
+L2500648,P2-C01,ESP020,2025-12-21 14:16,visitatore92173@example.org,18-24,NA,SI,lavoro/stage
+L2500649,P2-C01,ESP020,2025-12-20 12:54,visitatore68739@example.org,45+,MI,SI,prodotto
+L2500650,P2-C01,ESP020,2025-12-21 12:45,visitatore49235@example.org,25-34,CR,SI,evento
+L2500651,P2-C01,ESP020,2025-12-21 13:52,visitatore19116@example.org,18-24,CR,SI,lavoro/stage
+L2500652,P2-C01,ESP020,2025-12-20 16:06,visitatore99144@example.org,35-44,TO,SI,beta test
+L2500653,P2-C01,ESP020,2025-12-20 16:29,visitatore23245@example.org,18-24,MB,SI,prodotto
+L2500654,P2-C01,ESP020,2025-12-19 14:46,visitatore31242@example.org,18-24,PV,SI,prodotto
+L2500655,P2-C01,ESP020,2025-12-21 15:19,visitatore26352@example.org,18-24,MB,SI,newsletter
+L2500656,P2-C01,ESP020,2025-12-19 13:59,visitatore87989@example.org,25-34,MI,SI,beta test
+L2500657,P2-C01,ESP020,2025-12-20 14:16,visitatore19773@example.org,25-34,MI,SI,prodotto
+L2500658,P2-C01,ESP020,2025-12-19 12:47,visitatore86254@example.org,25-34,MI,SI,newsletter
+L2500659,P1-B05,ESP015,2025-12-19 16:26,visitatore59998@example.org,18-24,MI,SI,evento
+L2500660,P1-B05,ESP015,2025-12-19 11:15,visitatore84774@example.org,25-34,MI,SI,prodotto
+L2500661,P1-B05,ESP015,2025-12-20 17:22,visitatore30035@example.org,18-24,VA,SI,newsletter
+L2500662,P1-B05,ESP015,2025-12-20 16:24,visitatore46547@example.org,35-44,CO,SI,beta test
+L2500663,P1-B05,ESP015,2025-12-20 14:59,visitatore19437@example.org,18-24,MB,SI,newsletter
+L2500664,P1-B05,ESP015,2025-12-20 16:14,visitatore66620@example.org,18-24,BG,SI,evento
+L2500665,P1-B05,ESP015,2025-12-19 12:41,visitatore40681@example.org,18-24,GE,SI,beta test
+L2500666,P1-B05,ESP015,2025-12-21 11:16,visitatore12964@example.org,25-34,CO,SI,evento
+L2500667,P1-B05,ESP015,2025-12-20 11:12,visitatore58188@example.org,25-34,TO,SI,lavoro/stage
+L2500668,P1-B05,ESP015,2025-12-20 12:13,visitatore77282@example.org,25-34,LO,SI,beta test
+L2500669,P1-B05,ESP015,2025-12-21 18:19,visitatore79858@example.org,35-44,CR,SI,beta test
+L2500670,P1-B05,ESP015,2025-12-21 13:24,visitatore69001@example.org,18-24,NO,SI,newsletter
+L2500671,P1-B05,ESP015,2025-12-19 11:05,visitatore95341@example.org,25-34,VA,SI,newsletter
+L2500672,P1-B05,ESP015,2025-12-19 17:28,visitatore91971@example.org,18-24,BG,SI,lavoro/stage
+L2500673,P1-B05,ESP015,2025-12-21 11:24,visitatore21623@example.org,25-34,MI,SI,prodotto
+L2500674,P1-B05,ESP015,2025-12-21 14:44,visitatore22495@example.org,25-34,GE,SI,lavoro/stage
+L2500675,P1-B05,ESP015,2025-12-19 13:47,visitatore56700@example.org,45+,MI,SI,lavoro/stage
+L2500676,P1-B05,ESP015,2025-12-21 15:45,visitatore45017@example.org,25-34,MI,SI,newsletter
+L2500677,P1-B05,ESP015,2025-12-21 13:08,visitatore34202@example.org,18-24,NA,SI,evento
+L2500678,P1-B05,ESP015,2025-12-21 13:40,visitatore64691@example.org,25-34,MB,SI,beta test
+L2500679,P1-B05,ESP015,2025-12-21 12:00,visitatore25124@example.org,45+,BO,SI,prodotto
+L2500680,P1-B05,ESP015,2025-12-19 18:50,visitatore97005@example.org,25-34,MI,SI,beta test
+L2500681,P1-B05,ESP015,2025-12-21 11:00,visitatore67884@example.org,18-24,MI,SI,lavoro/stage
+L2500682,P1-A03,ESP066,2025-12-19 18:45,visitatore49636@example.org,18-24,BO,SI,beta test
+L2500683,P1-A03,ESP066,2025-12-21 16:13,visitatore78064@example.org,18-24,MI,SI,evento
+L2500684,P1-A03,ESP066,2025-12-20 09:37,visitatore48108@example.org,18-24,MI,SI,prodotto
+L2500685,P1-A03,ESP066,2025-12-21 11:40,visitatore11153@example.org,25-34,MB,SI,newsletter
+L2500686,P1-A03,ESP066,2025-12-20 15:54,visitatore52935@example.org,45+,VA,SI,evento
+L2500687,P1-A03,ESP066,2025-12-21 15:45,visitatore81527@example.org,35-44,BG,SI,prodotto
+L2500688,P1-A03,ESP066,2025-12-20 11:58,visitatore46461@example.org,18-24,MI,SI,prodotto
+L2500689,P1-A03,ESP066,2025-12-21 17:14,visitatore64849@example.org,18-24,VA,SI,evento
+L2500690,P1-A03,ESP066,2025-12-20 09:33,visitatore17612@example.org,25-34,TO,SI,beta test
+L2500691,P1-A03,ESP066,2025-12-19 13:10,visitatore46007@example.org,45+,PR,SI,lavoro/stage
+L2500692,P1-A03,ESP066,2025-12-20 14:46,visitatore48085@example.org,25-34,BO,SI,beta test
+L2500693,P1-A03,ESP066,2025-12-21 17:36,visitatore37242@example.org,35-44,MI,SI,evento
+L2500694,P1-A03,ESP066,2025-12-21 11:43,visitatore18004@example.org,18-24,BG,SI,evento
+L2500695,P1-A03,ESP066,2025-12-21 11:25,visitatore13952@example.org,18-24,BG,SI,beta test
+L2500696,P1-A03,ESP066,2025-12-21 15:40,visitatore17121@example.org,25-34,MI,SI,lavoro/stage
+L2500697,P1-A03,ESP066,2025-12-20 16:06,visitatore71279@example.org,35-44,MI,SI,evento
+L2500698,P1-A03,ESP066,2025-12-19 09:33,visitatore61267@example.org,18-24,MI,SI,newsletter
+L2500699,P1-A03,ESP066,2025-12-20 16:32,visitatore89618@example.org,45+,TO,SI,lavoro/stage
+L2500700,P1-A03,ESP066,2025-12-20 18:17,visitatore74360@example.org,35-44,BG,SI,beta test
+L2500701,P1-A03,ESP066,2025-12-19 09:39,visitatore71165@example.org,18-24,PD,SI,prodotto
+L2500702,P1-C10,ESP056,2025-12-19 12:17,visitatore43873@example.org,18-24,RM,SI,newsletter
+L2500703,P1-C10,ESP056,2025-12-19 11:40,visitatore71791@example.org,18-24,BO,SI,evento
+L2500704,P1-C10,ESP056,2025-12-19 16:07,visitatore98853@example.org,25-34,BG,SI,evento
+L2500705,P1-C10,ESP056,2025-12-21 14:09,visitatore80858@example.org,25-34,LC,SI,prodotto
+L2500706,P1-C10,ESP056,2025-12-19 17:12,visitatore90449@example.org,35-44,PV,SI,prodotto
+L2500707,P1-C10,ESP056,2025-12-20 16:31,visitatore15803@example.org,25-34,NO,SI,prodotto
+L2500708,P1-C10,ESP056,2025-12-19 11:44,visitatore73628@example.org,18-24,FI,SI,prodotto
+L2500709,P1-C10,ESP056,2025-12-19 18:34,visitatore35771@example.org,25-34,TO,SI,newsletter
+L2500710,P1-C10,ESP056,2025-12-20 12:46,visitatore65953@example.org,18-24,MI,SI,evento
+L2500711,P1-C10,ESP056,2025-12-20 11:54,visitatore25128@example.org,25-34,VA,SI,evento
+L2500712,P1-C10,ESP056,2025-12-21 18:26,visitatore32458@example.org,35-44,NA,SI,beta test
+L2500713,P1-C10,ESP056,2025-12-20 14:19,visitatore68817@example.org,18-24,TO,SI,newsletter
+L2500714,P1-C10,ESP056,2025-12-19 11:19,visitatore15981@example.org,18-24,BS,SI,newsletter
+L2500715,P1-C10,ESP056,2025-12-20 18:17,visitatore45157@example.org,18-24,LO,SI,newsletter
+L2500716,P1-C10,ESP056,2025-12-20 18:22,visitatore69998@example.org,25-34,MI,SI,prodotto
+L2500717,P1-C10,ESP056,2025-12-21 11:38,visitatore39922@example.org,18-24,MB,SI,lavoro/stage
+L2500718,P1-C10,ESP056,2025-12-19 12:05,visitatore24731@example.org,25-34,BS,SI,lavoro/stage
+L2500719,P1-B10,ESP013,2025-12-19 16:47,visitatore78232@example.org,18-24,CO,SI,beta test
+L2500720,P1-B10,ESP013,2025-12-20 17:12,visitatore55782@example.org,18-24,BS,SI,prodotto
+L2500721,P1-B10,ESP013,2025-12-19 13:31,visitatore82114@example.org,45+,MI,SI,evento
+L2500722,P1-B10,ESP013,2025-12-21 10:56,visitatore98442@example.org,25-34,MI,SI,newsletter
+L2500723,P1-B10,ESP013,2025-12-21 18:04,visitatore61944@example.org,18-24,GE,SI,newsletter
+L2500724,P1-B10,ESP013,2025-12-19 11:06,visitatore46984@example.org,45+,MI,SI,evento
+L2500725,P1-B10,ESP013,2025-12-19 18:20,visitatore47717@example.org,45+,MI,SI,newsletter
+L2500726,P1-B10,ESP013,2025-12-19 14:31,visitatore66006@example.org,18-24,MB,SI,lavoro/stage
+L2500727,P1-B10,ESP013,2025-12-21 10:51,visitatore71344@example.org,25-34,BS,SI,newsletter
+L2500728,P1-B10,ESP013,2025-12-21 11:12,visitatore46416@example.org,25-34,BS,SI,prodotto
+L2500729,P1-B10,ESP013,2025-12-20 11:56,visitatore64246@example.org,25-34,VA,SI,newsletter
+L2500730,P1-B10,ESP013,2025-12-20 18:07,visitatore15006@example.org,18-24,VA,SI,evento
+L2500731,P1-B10,ESP013,2025-12-19 17:50,visitatore18701@example.org,25-34,PR,SI,newsletter
+L2500732,P1-B10,ESP013,2025-12-21 12:10,visitatore65314@example.org,18-24,BG,SI,beta test
+L2500733,P1-B10,ESP013,2025-12-19 14:53,visitatore82211@example.org,35-44,MI,SI,newsletter
+L2500734,P1-B10,ESP013,2025-12-19 18:05,visitatore87555@example.org,18-24,MI,SI,prodotto
+L2500735,P1-B10,ESP013,2025-12-19 13:41,visitatore12444@example.org,45+,MB,SI,beta test
+L2500736,P1-B10,ESP013,2025-12-21 11:18,visitatore81789@example.org,18-24,CO,SI,beta test
+L2500737,P1-B10,ESP013,2025-12-19 12:55,visitatore62244@example.org,45+,PC,SI,beta test
+L2500738,P1-B10,ESP013,2025-12-21 17:56,visitatore50375@example.org,18-24,MI,SI,lavoro/stage
+L2500739,P1-B10,ESP013,2025-12-21 15:51,visitatore61051@example.org,18-24,MI,SI,beta test
+L2500740,P1-B10,ESP013,2025-12-19 15:59,visitatore15025@example.org,18-24,TO,SI,beta test
+L2500741,P1-B10,ESP013,2025-12-19 14:36,visitatore59808@example.org,18-24,BS,SI,beta test
+L2500742,P1-B10,ESP013,2025-12-20 10:23,visitatore38464@example.org,45+,MI,SI,evento
+L2500743,P1-B10,ESP013,2025-12-19 11:24,visitatore70686@example.org,25-34,BO,SI,prodotto
+L2500744,P1-B10,ESP013,2025-12-19 11:08,visitatore61543@example.org,18-24,GE,SI,newsletter
+L2500745,P1-B10,ESP013,2025-12-19 17:33,visitatore52314@example.org,35-44,PC,SI,newsletter
+L2500746,P1-B10,ESP013,2025-12-20 13:25,visitatore95368@example.org,18-24,BS,SI,prodotto
+L2500747,P1-B10,ESP013,2025-12-19 10:45,visitatore19414@example.org,18-24,PV,SI,beta test
+L2500748,P1-B10,ESP013,2025-12-19 14:07,visitatore39807@example.org,18-24,BG,SI,lavoro/stage
+L2500749,P1-B10,ESP013,2025-12-21 16:27,visitatore90752@example.org,18-24,PC,SI,lavoro/stage
+L2500750,P1-B10,ESP013,2025-12-19 13:49,visitatore73360@example.org,35-44,MI,SI,evento
+L2500751,P1-B10,ESP013,2025-12-20 12:11,visitatore13320@example.org,18-24,MB,SI,evento
+L2500752,P1-B10,ESP013,2025-12-20 14:56,visitatore42896@example.org,25-34,BO,SI,beta test
+L2500753,P1-B10,ESP013,2025-12-21 16:12,visitatore43765@example.org,25-34,PC,SI,prodotto
+L2500754,P1-B10,ESP013,2025-12-21 16:14,visitatore33108@example.org,18-24,MI,SI,newsletter
+L2500755,P1-B10,ESP013,2025-12-19 09:31,visitatore35606@example.org,35-44,MI,SI,newsletter
+L2500756,P1-B10,ESP013,2025-12-20 13:54,visitatore14546@example.org,18-24,LC,SI,beta test
+L2500757,P1-B10,ESP013,2025-12-20 15:55,visitatore89256@example.org,18-24,MB,SI,prodotto
+L2500758,P1-B10,ESP013,2025-12-21 09:55,visitatore79825@example.org,18-24,MB,SI,prodotto
+L2500759,P1-B10,ESP013,2025-12-21 13:35,visitatore63382@example.org,18-24,MB,SI,newsletter
+L2500760,P1-B10,ESP013,2025-12-20 10:58,visitatore79309@example.org,18-24,VA,SI,lavoro/stage
+L2500761,P1-B10,ESP013,2025-12-20 13:18,visitatore99855@example.org,18-24,VR,SI,newsletter
+L2500762,P1-B10,ESP013,2025-12-21 11:00,visitatore20232@example.org,18-24,MI,SI,beta test
+L2500763,P1-B10,ESP013,2025-12-21 17:28,visitatore92568@example.org,18-24,NA,SI,prodotto
+L2500764,P3-B09,ESP026,2025-12-19 11:33,visitatore89324@example.org,25-34,BG,SI,beta test
+L2500765,P3-B09,ESP026,2025-12-19 10:23,visitatore79936@example.org,25-34,FI,SI,evento
+L2500766,P3-B09,ESP026,2025-12-20 13:06,visitatore75073@example.org,18-24,MI,SI,lavoro/stage
+L2500767,P3-B09,ESP026,2025-12-20 14:49,visitatore25192@example.org,18-24,MI,SI,evento
+L2500768,P3-B09,ESP026,2025-12-20 16:22,visitatore64029@example.org,25-34,VR,SI,newsletter
+L2500769,P3-B09,ESP026,2025-12-21 12:17,visitatore17547@example.org,25-34,MI,SI,prodotto
+L2500770,P3-B09,ESP026,2025-12-21 12:05,visitatore27310@example.org,35-44,CO,SI,beta test
+L2500771,P3-B09,ESP026,2025-12-21 12:44,visitatore11424@example.org,25-34,TO,SI,evento
+L2500772,P3-B09,ESP026,2025-12-20 16:11,visitatore70220@example.org,18-24,MI,SI,lavoro/stage
+L2500773,P3-B09,ESP026,2025-12-19 16:35,visitatore28821@example.org,45+,LC,SI,beta test
+L2500774,P3-B09,ESP026,2025-12-20 13:46,visitatore22640@example.org,25-34,MI,SI,newsletter
+L2500775,P3-B09,ESP026,2025-12-21 13:55,visitatore35674@example.org,25-34,BO,SI,beta test
+L2500776,P3-B09,ESP026,2025-12-20 10:51,visitatore72618@example.org,35-44,VA,SI,newsletter
+L2500777,P3-B09,ESP026,2025-12-19 10:47,visitatore86482@example.org,25-34,BS,SI,beta test
+L2500778,P3-B09,ESP026,2025-12-21 16:58,visitatore78352@example.org,18-24,RM,SI,lavoro/stage
+L2500779,P3-B09,ESP026,2025-12-21 12:58,visitatore92703@example.org,45+,MB,SI,beta test
+L2500780,P3-C09,ESP063,2025-12-21 09:52,visitatore22216@example.org,25-34,PD,SI,lavoro/stage
+L2500781,P3-C09,ESP063,2025-12-21 09:50,visitatore21026@example.org,18-24,FI,SI,evento
+L2500782,P3-C09,ESP063,2025-12-21 12:03,visitatore30460@example.org,35-44,MB,SI,prodotto
+L2500783,P3-C09,ESP063,2025-12-21 15:55,visitatore28663@example.org,18-24,NO,SI,beta test
+L2500784,P3-C09,ESP063,2025-12-20 15:22,visitatore55636@example.org,25-34,MI,SI,newsletter
+L2500785,P3-C09,ESP063,2025-12-19 13:47,visitatore30585@example.org,18-24,BG,SI,lavoro/stage
+L2500786,P3-C09,ESP063,2025-12-21 14:55,visitatore40351@example.org,45+,MI,SI,prodotto
+L2500787,P3-C09,ESP063,2025-12-19 12:05,visitatore59425@example.org,18-24,BS,SI,prodotto
+L2500788,P3-C09,ESP063,2025-12-20 17:02,visitatore15948@example.org,25-34,MI,SI,lavoro/stage
+L2500789,P3-C09,ESP063,2025-12-21 14:46,visitatore11350@example.org,45+,PV,SI,beta test
+L2500790,P3-B05,ESP048,2025-12-20 14:16,visitatore73544@example.org,25-34,PC,SI,evento
+L2500791,P3-B05,ESP048,2025-12-20 13:02,visitatore24968@example.org,45+,NA,SI,evento
+L2500792,P3-B05,ESP048,2025-12-21 13:12,visitatore21240@example.org,18-24,MI,SI,lavoro/stage
+L2500793,P3-B05,ESP048,2025-12-19 15:46,visitatore87560@example.org,18-24,MI,SI,evento
+L2500794,P3-B05,ESP048,2025-12-19 09:42,visitatore18875@example.org,35-44,PR,SI,beta test
+L2500795,P3-B05,ESP048,2025-12-19 11:38,visitatore48326@example.org,18-24,PR,SI,prodotto
+L2500796,P3-B05,ESP048,2025-12-19 11:33,visitatore37391@example.org,45+,NA,SI,evento
+L2500797,P3-B05,ESP048,2025-12-20 17:15,visitatore65919@example.org,35-44,MB,SI,beta test
+L2500798,P3-B05,ESP048,2025-12-21 18:43,visitatore32286@example.org,18-24,FI,SI,lavoro/stage
+L2500799,P3-B05,ESP048,2025-12-21 14:18,visitatore38880@example.org,25-34,NO,SI,newsletter
+L2500800,P3-B05,ESP048,2025-12-19 14:44,visitatore88597@example.org,25-34,MI,SI,evento
+L2500801,P3-B05,ESP048,2025-12-20 17:44,visitatore39832@example.org,18-24,NA,SI,beta test
+L2500802,P3-B05,ESP048,2025-12-19 14:59,visitatore29152@example.org,18-24,MI,SI,lavoro/stage
+L2500803,P3-B05,ESP048,2025-12-20 10:41,visitatore39406@example.org,35-44,VA,SI,beta test
+L2500804,P3-B05,ESP048,2025-12-20 15:58,visitatore64942@example.org,18-24,MI,SI,prodotto
+L2500805,P1-B11,ESP078,2025-12-20 10:25,visitatore32301@example.org,35-44,RM,SI,beta test
+L2500806,P1-B11,ESP078,2025-12-21 16:16,visitatore87069@example.org,35-44,MI,SI,evento
+L2500807,P1-B11,ESP078,2025-12-21 09:36,visitatore26003@example.org,25-34,MI,SI,lavoro/stage
+L2500808,P1-B11,ESP078,2025-12-21 12:06,visitatore68049@example.org,25-34,FI,SI,evento
+L2500809,P1-B11,ESP078,2025-12-20 16:53,visitatore95217@example.org,18-24,MI,SI,evento
+L2500810,P1-B11,ESP078,2025-12-21 16:20,visitatore93305@example.org,25-34,MI,SI,lavoro/stage
+L2500811,P1-B11,ESP078,2025-12-21 15:29,visitatore59207@example.org,18-24,MI,SI,lavoro/stage
+L2500812,P1-B11,ESP078,2025-12-19 10:09,visitatore38537@example.org,25-34,BG,SI,lavoro/stage
+L2500813,P1-B11,ESP078,2025-12-20 10:26,visitatore68912@example.org,35-44,MI,SI,lavoro/stage
+L2500814,P1-B11,ESP078,2025-12-19 17:10,visitatore10357@example.org,45+,VA,SI,prodotto
+L2500815,P1-B11,ESP078,2025-12-19 18:34,visitatore82976@example.org,18-24,MI,SI,prodotto
+L2500816,P1-B11,ESP078,2025-12-19 12:00,visitatore52396@example.org,18-24,MI,SI,prodotto
+L2500817,P1-B11,ESP078,2025-12-20 11:06,visitatore88945@example.org,18-24,MI,SI,beta test
+L2500818,P1-B11,ESP078,2025-12-21 10:37,visitatore84942@example.org,45+,MI,SI,evento
+L2500819,P1-B11,ESP078,2025-12-20 10:04,visitatore94259@example.org,18-24,BG,SI,evento
+L2500820,P1-B11,ESP078,2025-12-19 15:56,visitatore54187@example.org,25-34,MI,SI,evento
+L2500821,P1-B11,ESP078,2025-12-19 16:12,visitatore30156@example.org,18-24,TO,SI,evento
+L2500822,P1-B11,ESP078,2025-12-20 16:19,visitatore35088@example.org,18-24,TO,SI,beta test
+L2500823,P1-B11,ESP078,2025-12-21 15:06,visitatore10728@example.org,45+,NO,SI,beta test
+L2500824,P1-B11,ESP078,2025-12-20 16:19,visitatore74982@example.org,18-24,VA,SI,beta test
+L2500825,P1-B11,ESP078,2025-12-21 17:37,visitatore98368@example.org,45+,MB,SI,newsletter
+L2500826,P1-B11,ESP078,2025-12-21 10:19,visitatore67780@example.org,45+,MI,SI,evento
+L2500827,P1-B11,ESP078,2025-12-20 10:07,visitatore58161@example.org,18-24,TO,SI,prodotto
+L2500828,P3-A13,ESP044,2025-12-20 09:39,visitatore80028@example.org,18-24,MI,SI,evento
+L2500829,P3-A13,ESP044,2025-12-19 13:27,visitatore27940@example.org,35-44,LO,SI,lavoro/stage
+L2500830,P3-A13,ESP044,2025-12-19 13:11,visitatore20011@example.org,18-24,CR,SI,beta test
+L2500831,P2-C04,ESP107,2025-12-20 16:16,visitatore51416@example.org,25-34,MI,SI,evento
+L2500832,P2-C04,ESP107,2025-12-21 18:14,visitatore43617@example.org,18-24,RM,SI,newsletter
+L2500833,P2-C04,ESP107,2025-12-20 09:36,visitatore55817@example.org,18-24,FI,SI,newsletter
+L2500834,P2-C04,ESP107,2025-12-21 16:26,visitatore48188@example.org,18-24,VA,SI,beta test
+L2500835,P2-C04,ESP107,2025-12-20 10:27,visitatore34899@example.org,25-34,MI,SI,beta test
+L2500836,P3-B14,ESP077,2025-12-21 10:51,visitatore72244@example.org,45+,BG,SI,lavoro/stage
+L2500837,P3-B14,ESP077,2025-12-21 11:11,visitatore65091@example.org,25-34,MB,SI,prodotto
+L2500838,P3-B14,ESP077,2025-12-19 14:35,visitatore94872@example.org,18-24,MB,SI,prodotto
+L2500839,P3-B14,ESP077,2025-12-20 16:20,visitatore82119@example.org,25-34,GE,SI,evento
+L2500840,P1-A10,ESP054,2025-12-20 14:55,visitatore54025@example.org,18-24,MB,SI,evento
+L2500841,P1-A10,ESP054,2025-12-19 14:17,visitatore49607@example.org,25-34,MI,SI,prodotto
+L2500842,P1-A10,ESP054,2025-12-19 17:20,visitatore69063@example.org,18-24,NO,SI,beta test
+L2500843,P1-A10,ESP054,2025-12-19 13:58,visitatore82296@example.org,18-24,MI,SI,newsletter
+L2500844,P1-A10,ESP054,2025-12-19 16:29,visitatore99704@example.org,25-34,MI,SI,newsletter
+L2500845,P1-A10,ESP054,2025-12-21 18:13,visitatore61205@example.org,18-24,MI,SI,evento
+L2500846,P1-A10,ESP054,2025-12-20 12:39,visitatore64972@example.org,18-24,MI,SI,beta test
+L2500847,P1-A10,ESP054,2025-12-19 13:52,visitatore38633@example.org,18-24,BG,SI,prodotto
+L2500848,P1-A10,ESP054,2025-12-19 18:20,visitatore97917@example.org,45+,MB,SI,newsletter
+L2500849,P1-A10,ESP054,2025-12-19 14:08,visitatore72086@example.org,45+,VA,SI,lavoro/stage
+L2500850,P1-A10,ESP054,2025-12-20 18:26,visitatore25191@example.org,25-34,MI,SI,lavoro/stage
+L2500851,P1-A10,ESP054,2025-12-20 17:37,visitatore94960@example.org,18-24,BS,SI,newsletter
+L2500852,P1-A10,ESP054,2025-12-19 12:47,visitatore58273@example.org,35-44,PC,SI,lavoro/stage
+L2500853,P1-A10,ESP054,2025-12-20 15:52,visitatore73578@example.org,25-34,CO,SI,beta test
+L2500854,P1-A10,ESP054,2025-12-20 11:57,visitatore33621@example.org,18-24,MI,SI,newsletter
+L2500855,P1-A10,ESP054,2025-12-19 16:24,visitatore31099@example.org,18-24,BG,SI,beta test
+L2500856,P1-A10,ESP054,2025-12-20 09:46,visitatore68420@example.org,18-24,BS,SI,beta test
+L2500857,P1-A10,ESP054,2025-12-19 12:23,visitatore90127@example.org,25-34,MI,SI,newsletter
+L2500858,P1-A10,ESP054,2025-12-19 18:33,visitatore57269@example.org,18-24,MI,SI,newsletter
+L2500859,P1-A10,ESP054,2025-12-19 14:36,visitatore99254@example.org,45+,BO,SI,lavoro/stage
+L2500860,P1-A10,ESP054,2025-12-20 13:13,visitatore16996@example.org,18-24,GE,SI,newsletter
+L2500861,P1-A10,ESP054,2025-12-19 15:38,visitatore71602@example.org,25-34,MI,SI,newsletter
+L2500862,P1-A10,ESP054,2025-12-20 13:33,visitatore11426@example.org,25-34,MI,SI,beta test
+L2500863,P1-A10,ESP054,2025-12-19 14:10,visitatore96977@example.org,18-24,NA,SI,beta test
+L2500864,P1-A10,ESP054,2025-12-19 10:35,visitatore10227@example.org,25-34,PV,SI,prodotto
+L2500865,P1-A10,ESP054,2025-12-20 10:13,visitatore12105@example.org,25-34,BG,SI,lavoro/stage
+L2500866,P1-A10,ESP054,2025-12-19 15:32,visitatore86065@example.org,18-24,PV,SI,evento
+L2500867,P1-A10,ESP054,2025-12-20 11:07,visitatore37188@example.org,18-24,MI,SI,lavoro/stage
+L2500868,P1-A10,ESP054,2025-12-21 14:36,visitatore68893@example.org,18-24,PC,SI,beta test
+L2500869,P1-A10,ESP054,2025-12-21 18:36,visitatore61196@example.org,18-24,MI,SI,prodotto
+L2500870,P1-A10,ESP054,2025-12-21 14:36,visitatore10950@example.org,18-24,NA,SI,lavoro/stage
+L2500871,P1-A10,ESP054,2025-12-21 16:17,visitatore55626@example.org,25-34,TO,SI,prodotto
+L2500872,P1-A10,ESP054,2025-12-20 16:16,visitatore83000@example.org,45+,PC,SI,lavoro/stage
+L2500873,P1-A10,ESP054,2025-12-19 14:55,visitatore73225@example.org,18-24,NO,SI,newsletter
+L2500874,P1-A10,ESP054,2025-12-19 14:05,visitatore71547@example.org,18-24,BG,SI,newsletter
+L2500875,P1-A10,ESP054,2025-12-21 11:23,visitatore87179@example.org,18-24,MI,SI,lavoro/stage
+L2500876,P1-A10,ESP054,2025-12-21 11:15,visitatore16919@example.org,45+,VA,SI,newsletter
+L2500877,P1-A10,ESP054,2025-12-21 15:27,visitatore14416@example.org,18-24,CR,SI,newsletter
+L2500878,P1-A10,ESP054,2025-12-20 14:32,visitatore39665@example.org,35-44,MI,SI,newsletter
+L2500879,P1-A10,ESP054,2025-12-21 15:06,visitatore84935@example.org,25-34,MI,SI,evento
+L2500880,P1-A10,ESP054,2025-12-21 12:28,visitatore42652@example.org,18-24,BO,SI,beta test
+L2500881,P1-A10,ESP054,2025-12-21 15:23,visitatore99799@example.org,35-44,NO,SI,prodotto
+L2500882,P1-A10,ESP054,2025-12-21 16:33,visitatore76613@example.org,45+,CO,SI,prodotto
+L2500883,P1-A10,ESP054,2025-12-19 14:27,visitatore90524@example.org,35-44,MI,SI,newsletter
+L2500884,P1-A10,ESP054,2025-12-20 13:58,visitatore73603@example.org,25-34,MB,SI,prodotto
+L2500885,P1-A10,ESP054,2025-12-19 17:44,visitatore57872@example.org,25-34,TO,SI,lavoro/stage
+L2500886,P1-A10,ESP054,2025-12-21 17:44,visitatore46378@example.org,18-24,MI,SI,lavoro/stage
+L2500887,P1-A10,ESP054,2025-12-19 12:05,visitatore68078@example.org,18-24,BO,SI,prodotto
+L2500888,P1-A10,ESP054,2025-12-19 17:01,visitatore14647@example.org,25-34,TO,SI,beta test
+L2500889,P1-A10,ESP054,2025-12-21 16:54,visitatore97346@example.org,18-24,LO,SI,beta test
+L2500890,P1-A10,ESP054,2025-12-19 18:02,visitatore87082@example.org,25-34,VR,SI,beta test
+L2500891,P1-A10,ESP054,2025-12-21 13:57,visitatore81688@example.org,25-34,BG,SI,beta test
+L2500892,P1-A10,ESP054,2025-12-21 15:55,visitatore87955@example.org,18-24,PV,SI,lavoro/stage
+L2500893,P1-A10,ESP054,2025-12-21 10:07,visitatore31583@example.org,25-34,TO,SI,beta test
+L2500894,P1-A10,ESP054,2025-12-19 13:24,visitatore62993@example.org,45+,MI,SI,beta test
+L2500895,P1-A10,ESP054,2025-12-20 09:30,visitatore61297@example.org,45+,BS,SI,lavoro/stage
+L2500896,P1-A10,ESP054,2025-12-20 11:00,visitatore69978@example.org,18-24,MB,SI,newsletter
+L2500897,P1-A10,ESP054,2025-12-19 17:48,visitatore63413@example.org,25-34,VA,SI,lavoro/stage
+L2500898,P1-A10,ESP054,2025-12-19 18:35,visitatore77115@example.org,25-34,NA,SI,prodotto
+L2500899,P1-A10,ESP054,2025-12-19 12:11,visitatore73693@example.org,45+,MI,SI,prodotto
+L2500900,P1-A10,ESP054,2025-12-20 11:12,visitatore36036@example.org,35-44,FI,,lavoro/stage
+L2500901,P1-A10,ESP054,2025-12-20 09:49,visitatore58816@example.org,25-34,MI,SI,lavoro/stage
+L2500902,P1-A10,ESP054,2025-12-21 10:51,visitatore31366@example.org,18-24,RM,SI,evento
+L2500903,P1-A10,ESP054,2025-12-21 14:10,visitatore69424@example.org,25-34,MI,SI,beta test
+L2500904,P1-A10,ESP054,2025-12-21 16:48,visitatore23255@example.org,35-44,BS,SI,newsletter
+L2500905,P1-A10,ESP054,2025-12-21 18:20,visitatore91548@example.org,18-24,NA,SI,prodotto
+L2500906,P1-A10,ESP054,2025-12-19 11:11,visitatore91318@example.org,35-44,PR,SI,lavoro/stage
+L2500907,P1-A10,ESP054,2025-12-20 15:34,visitatore98218@example.org,25-34,TO,SI,beta test
+L2500908,P1-A10,ESP054,2025-12-19 10:51,visitatore88081@example.org,18-24,MI,SI,newsletter
+L2500909,P1-A10,ESP054,2025-12-19 11:40,visitatore41645@example.org,35-44,CO,SI,lavoro/stage
+L2500910,P1-A10,ESP054,2025-12-20 15:37,visitatore86952@example.org,25-34,MI,SI,prodotto
+L2500911,P1-A10,ESP054,2025-12-21 15:03,visitatore23836@example.org,18-24,VA,SI,beta test
+L2500912,P1-A10,ESP054,2025-12-19 17:45,visitatore75270@example.org,18-24,MI,SI,newsletter
+L2500913,P1-A10,ESP054,2025-12-19 15:01,visitatore20927@example.org,18-24,MI,SI,beta test
+L2500914,P1-A10,ESP054,2025-12-21 13:55,visitatore52003@example.org,25-34,VA,SI,prodotto
+L2500915,P1-A10,ESP054,2025-12-20 16:25,visitatore62219@example.org,18-24,LC,SI,prodotto
+L2500916,P1-A10,ESP054,2025-12-21 15:58,visitatore13069@example.org,18-24,MI,SI,lavoro/stage
+L2500917,P1-A10,ESP054,2025-12-19 16:38,visitatore41926@example.org,18-24,NA,SI,lavoro/stage
+L2500918,P2-B02,ESP009,2025-12-21 18:15,visitatore82226@example.org,35-44,PD,SI,lavoro/stage
+L2500919,P2-B02,ESP009,2025-12-20 09:46,visitatore90264@example.org,18-24,PR,SI,beta test
+L2500920,P2-B02,ESP009,2025-12-20 15:06,visitatore52642@example.org,18-24,MI,SI,beta test
+L2500921,P2-B02,ESP009,2025-12-21 17:58,visitatore34557@example.org,35-44,RM,SI,prodotto
+L2500922,P2-B02,ESP009,2025-12-21 11:31,visitatore63669@example.org,25-34,PV,SI,evento
+L2500923,P2-B02,ESP009,2025-12-20 16:33,visitatore72530@example.org,25-34,MI,SI,lavoro/stage
+L2500924,P2-B02,ESP009,2025-12-21 12:45,visitatore36066@example.org,35-44,PC,SI,beta test
+L2500925,P2-B02,ESP009,2025-12-21 10:12,visitatore76069@example.org,25-34,LC,SI,newsletter
+L2500926,P2-B02,ESP009,2025-12-19 14:35,visitatore67937@example.org,18-24,MI,SI,newsletter
+L2500927,P2-B02,ESP009,2025-12-19 13:12,visitatore53269@example.org,18-24,PC,,prodotto
+L2500928,P2-B02,ESP009,2025-12-21 10:53,visitatore65025@example.org,25-34,PR,SI,beta test
+L2500929,P2-B02,ESP009,2025-12-21 09:49,visitatore47776@example.org,18-24,MI,SI,newsletter
+L2500930,P2-B02,ESP009,2025-12-21 14:58,visitatore14275@example.org,18-24,NO,SI,newsletter
+L2500931,P2-B02,ESP009,2025-12-19 17:24,visitatore99373@example.org,18-24,VA,SI,lavoro/stage
+L2500932,P2-B02,ESP009,2025-12-20 12:25,visitatore86920@example.org,35-44,BO,SI,lavoro/stage
+L2500933,P2-B02,ESP009,2025-12-20 17:36,visitatore22836@example.org,25-34,MI,SI,beta test
+L2500934,P2-B02,ESP009,2025-12-21 16:16,visitatore19764@example.org,18-24,PV,SI,evento
+L2500935,P2-B02,ESP009,2025-12-21 14:58,visitatore85540@example.org,25-34,BS,SI,newsletter
+L2500936,P2-B02,ESP009,2025-12-19 17:51,visitatore29369@example.org,18-24,MI,SI,newsletter
+L2500937,P2-B02,ESP009,2025-12-21 15:07,visitatore21942@example.org,25-34,VA,SI,evento
+L2500938,P2-B02,ESP009,2025-12-20 11:05,visitatore17592@example.org,18-24,PV,SI,lavoro/stage
+L2500939,P2-B02,ESP009,2025-12-21 16:36,visitatore35859@example.org,18-24,BS,SI,prodotto
+L2500940,P2-B02,ESP009,2025-12-21 13:56,visitatore55940@example.org,25-34,MI,SI,newsletter
+L2500941,P2-C07,ESP082,2025-12-20 18:42,visitatore74480@example.org,25-34,FI,SI,beta test
+L2500942,P2-C07,ESP082,2025-12-20 09:57,visitatore14700@example.org,18-24,PD,SI,newsletter
+L2500943,P2-C07,ESP082,2025-12-21 16:56,visitatore48025@example.org,18-24,MB,SI,prodotto
+L2500944,P2-C07,ESP082,2025-12-20 17:08,visitatore26326@example.org,18-24,PD,SI,prodotto
+L2500945,P2-C07,ESP082,2025-12-20 17:40,visitatore81354@example.org,25-34,MI,SI,evento
+L2500946,P3-A10,ESP103,2025-12-21 11:50,visitatore72051@example.org,18-24,VA,SI,prodotto
+L2500947,P3-A10,ESP103,2025-12-21 12:12,visitatore17740@example.org,18-24,PR,SI,beta test
+L2500948,P3-A10,ESP103,2025-12-20 15:48,visitatore96104@example.org,18-24,NO,SI,beta test
+L2500949,P3-A10,ESP103,2025-12-21 10:23,visitatore47034@example.org,18-24,MI,SI,newsletter
+L2500950,P3-A10,ESP103,2025-12-19 14:59,visitatore76474@example.org,35-44,BS,SI,newsletter
+L2500951,P3-A10,ESP103,2025-12-20 13:27,visitatore24785@example.org,18-24,GE,SI,newsletter
+L2500952,P3-A10,ESP103,2025-12-19 18:41,visitatore36081@example.org,45+,MI,SI,evento
+L2500953,P3-A10,ESP103,2025-12-19 14:13,visitatore45034@example.org,25-34,MI,SI,lavoro/stage
+L2500954,P3-A10,ESP103,2025-12-21 10:00,visitatore20689@example.org,35-44,FI,SI,newsletter
+L2500955,P3-A10,ESP103,2025-12-19 10:54,visitatore76245@example.org,35-44,MI,SI,prodotto
+L2500956,P3-A10,ESP103,2025-12-20 09:46,visitatore80561@example.org,25-34,MI,SI,newsletter
+L2500957,P1-B12,ESP034,2025-12-20 14:07,visitatore12224@example.org,35-44,MI,SI,newsletter
+L2500958,P1-B12,ESP034,2025-12-20 15:23,visitatore70802@example.org,18-24,RM,SI,evento
+L2500959,P1-B12,ESP034,2025-12-21 15:15,visitatore45222@example.org,25-34,BO,SI,evento
+L2500960,P1-B12,ESP034,2025-12-21 18:12,visitatore96919@example.org,18-24,PR,SI,evento
+L2500961,P1-B12,ESP034,2025-12-19 16:47,visitatore86913@example.org,25-34,MI,SI,evento
+L2500962,P1-B12,ESP034,2025-12-20 12:21,visitatore26157@example.org,18-24,CO,SI,beta test
+L2500963,P1-B12,ESP034,2025-12-21 18:40,visitatore12769@example.org,18-24,MI,,lavoro/stage
+L2500964,P1-B12,ESP034,2025-12-19 12:49,visitatore30369@example.org,18-24,NO,SI,evento
+L2500965,P1-B12,ESP034,2025-12-19 11:29,visitatore73600@example.org,18-24,PV,SI,lavoro/stage
+L2500966,P1-B12,ESP034,2025-12-21 14:27,visitatore44438@example.org,35-44,MI,SI,evento
+L2500967,P1-B12,ESP034,2025-12-21 13:34,visitatore10049@example.org,45+,VA,SI,prodotto
+L2500968,P1-B12,ESP034,2025-12-19 16:41,visitatore60430@example.org,18-24,BO,SI,lavoro/stage
+L2500969,P1-B12,ESP034,2025-12-20 18:24,visitatore15027@example.org,18-24,MI,SI,prodotto
+L2500970,P1-B12,ESP034,2025-12-20 13:44,visitatore28842@example.org,25-34,NA,SI,newsletter
+L2500971,P1-B12,ESP034,2025-12-20 12:20,visitatore49343@example.org,45+,GE,SI,beta test
+L2500972,P1-B12,ESP034,2025-12-20 11:30,visitatore49127@example.org,18-24,BO,SI,lavoro/stage
+L2500973,P3-B03,ESP007,2025-12-19 12:56,visitatore10617@example.org,18-24,NO,SI,beta test
+L2500974,P3-B03,ESP007,2025-12-20 16:20,visitatore47859@example.org,25-34,VA,SI,evento
+L2500975,P3-B03,ESP007,2025-12-20 16:58,visitatore25226@example.org,45+,FI,SI,prodotto
+L2500976,P3-B03,ESP007,2025-12-19 13:18,visitatore24314@example.org,25-34,BG,SI,lavoro/stage
+L2500977,P3-B03,ESP007,2025-12-21 15:00,visitatore40483@example.org,25-34,PV,SI,newsletter
+L2500978,P3-A11,ESP052,2025-12-20 13:26,visitatore33318@example.org,18-24,RM,SI,lavoro/stage
+L2500979,P3-A11,ESP052,2025-12-20 18:42,visitatore54017@example.org,45+,PV,SI,lavoro/stage
+L2500980,P3-A11,ESP052,2025-12-21 11:08,visitatore51215@example.org,35-44,CO,SI,evento
+L2500981,P3-A11,ESP052,2025-12-19 15:37,visitatore59975@example.org,18-24,LO,SI,evento
+L2500982,P3-A11,ESP052,2025-12-19 11:20,visitatore27661@example.org,35-44,PC,SI,prodotto
+L2500983,P3-A11,ESP052,2025-12-19 15:03,visitatore38063@example.org,25-34,FI,SI,beta test
+L2500984,P3-A11,ESP052,2025-12-19 12:56,visitatore35801@example.org,45+,LC,SI,lavoro/stage
+L2500985,P3-A11,ESP052,2025-12-21 14:37,visitatore20605@example.org,35-44,GE,SI,evento
+L2500986,P3-A11,ESP052,2025-12-20 17:19,visitatore48417@example.org,18-24,NO,SI,newsletter
+L2500987,P3-A11,ESP052,2025-12-19 13:20,visitatore83011@example.org,18-24,TO,SI,evento
+L2500988,P3-A11,ESP052,2025-12-19 14:53,visitatore39398@example.org,14-17,MI,SI,prodotto
+L2500989,P3-A12,ESP029,2025-12-20 09:45,visitatore66739@example.org,25-34,MI,SI,lavoro/stage
+L2500990,P3-A12,ESP029,2025-12-21 09:42,visitatore98711@example.org,35-44,MI,SI,lavoro/stage
+L2500991,P3-A12,ESP029,2025-12-19 10:18,visitatore26106@example.org,25-34,MB,SI,evento
+L2500992,P3-A12,ESP029,2025-12-21 12:24,visitatore40334@example.org,18-24,CO,SI,evento
+L2500993,P3-A12,ESP029,2025-12-19 10:45,visitatore55043@example.org,35-44,BG,SI,beta test
+L2500994,P3-A12,ESP029,2025-12-21 18:08,visitatore72284@example.org,25-34,GE,SI,beta test
+L2500995,P3-A12,ESP029,2025-12-20 12:08,visitatore82607@example.org,25-34,PD,SI,lavoro/stage
+L2500996,P2-C06,ESP086,2025-12-21 16:39,visitatore14590@example.org,25-34,NO,SI,prodotto
+L2500997,P2-C06,ESP086,2025-12-21 17:45,visitatore53524@example.org,18-24,MI,SI,newsletter
+L2500998,P2-C06,ESP086,2025-12-21 15:46,visitatore16422@example.org,35-44,PD,SI,evento
+L2500999,P2-C06,ESP086,2025-12-19 10:16,visitatore97084@example.org,18-24,BG,SI,newsletter
+L2501000,P2-C06,ESP086,2025-12-20 17:56,visitatore58244@example.org,45+,LO,SI,newsletter
+L2501001,P2-C06,ESP086,2025-12-19 17:46,visitatore19208@example.org,35-44,MI,SI,newsletter
+L2501002,P2-C06,ESP086,2025-12-19 14:30,visitatore23991@example.org,35-44,MI,SI,evento
+L2501003,P2-C06,ESP086,2025-12-19 14:21,visitatore90345@example.org,18-24,CO,SI,evento
+L2501004,P2-C06,ESP086,2025-12-19 10:36,visitatore78370@example.org,18-24,MB,SI,lavoro/stage
+L2501005,P2-C06,ESP086,2025-12-20 10:24,visitatore13029@example.org,18-24,MI,SI,newsletter
+L2501006,P2-C06,ESP086,2025-12-20 17:38,visitatore30339@example.org,25-34,MI,SI,beta test
+L2501007,P2-C06,ESP086,2025-12-20 18:42,visitatore43156@example.org,45+,RM,SI,beta test
+L2501008,P2-C06,ESP086,2025-12-21 16:03,visitatore42840@example.org,45+,CR,SI,beta test
+L2501009,P2-C06,ESP086,2025-12-19 15:34,visitatore82671@example.org,45+,PD,SI,beta test
+L2501010,P1-A13,ESP075,2025-12-21 10:55,visitatore16942@example.org,18-24,MI,SI,lavoro/stage
+L2501011,P1-A13,ESP075,2025-12-20 17:09,visitatore53148@example.org,18-24,MI,SI,prodotto
+L2501012,P1-A13,ESP075,2025-12-19 17:03,visitatore48053@example.org,25-34,MB,SI,evento
+L2501013,P1-A13,ESP075,2025-12-20 12:30,visitatore41954@example.org,25-34,MI,SI,lavoro/stage
+L2501014,P1-A13,ESP075,2025-12-21 18:46,visitatore28898@example.org,25-34,BG,SI,evento
+L2501015,P1-A13,ESP075,2025-12-20 16:14,visitatore18484@example.org,18-24,CO,SI,newsletter
+L2501016,P1-A13,ESP075,2025-12-20 13:22,visitatore40095@example.org,25-34,MB,SI,beta test
+L2501017,P1-A13,ESP075,2025-12-20 18:39,visitatore34522@example.org,25-34,PC,SI,newsletter
+L2501018,P1-A13,ESP075,2025-12-21 16:21,visitatore69666@example.org,25-34,BO,SI,newsletter
+L2501019,P1-A13,ESP075,2025-12-20 17:57,visitatore11770@example.org,25-34,MB,SI,newsletter
+L2501020,P1-A13,ESP075,2025-12-19 11:08,visitatore49717@example.org,35-44,CO,SI,lavoro/stage
+L2501021,P1-A13,ESP075,2025-12-20 15:51,visitatore58206@example.org,25-34,NO,SI,evento
+L2501022,P1-A13,ESP075,2025-12-21 17:39,visitatore82848@example.org,25-34,BG,SI,newsletter
+L2501023,P1-A13,ESP075,2025-12-20 11:15,visitatore29467@example.org,35-44,CO,SI,lavoro/stage
+L2501024,P1-A13,ESP075,2025-12-19 18:03,visitatore36465@example.org,18-24,MI,SI,lavoro/stage
+L2501025,P1-A13,ESP075,2025-12-21 10:46,visitatore69213@example.org,35-44,MI,SI,lavoro/stage
+L2501026,P1-A13,ESP075,2025-12-19 16:27,visitatore20432@example.org,18-24,MI,SI,newsletter
+L2501027,P1-A13,ESP075,2025-12-21 12:35,visitatore26163@example.org,35-44,VA,SI,beta test
+L2501028,P1-A13,ESP075,2025-12-21 14:57,visitatore12692@example.org,25-34,LC,,newsletter
+L2501029,P1-A13,ESP075,2025-12-21 14:23,visitatore42978@example.org,35-44,BS,SI,evento
+L2501030,P1-A13,ESP075,2025-12-20 16:36,visitatore51194@example.org,18-24,BG,SI,newsletter
+L2501031,P1-A13,ESP075,2025-12-20 17:56,visitatore34182@example.org,18-24,MI,SI,prodotto
+L2501032,P1-A13,ESP075,2025-12-21 13:52,visitatore41372@example.org,18-24,VR,SI,beta test
+L2501033,P1-A13,ESP075,2025-12-19 15:20,visitatore58200@example.org,18-24,NO,SI,prodotto
+L2501034,P1-A13,ESP075,2025-12-21 10:48,visitatore52988@example.org,25-34,BG,SI,newsletter
+L2501035,P1-A13,ESP075,2025-12-20 12:16,visitatore14432@example.org,25-34,VR,SI,prodotto
+L2501036,P1-A13,ESP075,2025-12-20 16:42,visitatore89038@example.org,18-24,PR,SI,newsletter
+L2501037,P1-A13,ESP075,2025-12-19 09:31,visitatore24731@example.org,25-34,LO,SI,newsletter
+L2501038,P1-A13,ESP075,2025-12-19 14:55,visitatore84292@example.org,25-34,VA,SI,lavoro/stage
+L2501039,P1-A13,ESP075,2025-12-20 12:03,visitatore95549@example.org,35-44,VA,SI,newsletter
+L2501040,P1-A13,ESP075,2025-12-20 10:41,visitatore40500@example.org,14-17,MI,SI,lavoro/stage
+L2501041,P1-A13,ESP075,2025-12-21 13:59,visitatore37183@example.org,18-24,MI,SI,newsletter
+L2501042,P1-A13,ESP075,2025-12-20 15:07,visitatore81277@example.org,25-34,NO,SI,prodotto
+L2501043,P1-A13,ESP075,2025-12-19 17:16,visitatore28037@example.org,14-17,MI,SI,evento
+L2501044,P1-A13,ESP075,2025-12-21 12:29,visitatore23964@example.org,35-44,MI,SI,prodotto
+L2501045,P1-A13,ESP075,2025-12-20 11:51,visitatore10166@example.org,18-24,RM,SI,beta test
+L2501046,P1-A13,ESP075,2025-12-21 11:22,visitatore75426@example.org,45+,MI,SI,beta test
+L2501047,P1-A13,ESP075,2025-12-19 17:34,visitatore51367@example.org,25-34,BO,SI,prodotto
+L2501048,P1-A13,ESP075,2025-12-19 17:04,visitatore23989@example.org,25-34,TO,SI,prodotto
+L2501049,P1-A13,ESP075,2025-12-21 09:49,visitatore96594@example.org,18-24,MI,SI,lavoro/stage
+L2501050,P1-A13,ESP075,2025-12-21 10:39,visitatore15406@example.org,18-24,PV,SI,lavoro/stage
+L2501051,P1-A13,ESP075,2025-12-21 10:07,visitatore70792@example.org,25-34,TO,SI,lavoro/stage
+L2501052,P1-A13,ESP075,2025-12-19 13:55,visitatore26787@example.org,25-34,MI,SI,beta test
+L2501053,P1-A13,ESP075,2025-12-21 17:09,visitatore70086@example.org,45+,PV,SI,evento
+L2501054,P1-A13,ESP075,2025-12-20 14:52,visitatore38514@example.org,45+,BS,SI,evento
+L2501055,P1-A13,ESP075,2025-12-20 16:02,visitatore23407@example.org,18-24,BG,SI,lavoro/stage
+L2501056,P1-A13,ESP075,2025-12-21 10:35,visitatore83510@example.org,35-44,MI,SI,beta test
+L2501057,P1-A13,ESP075,2025-12-19 17:19,visitatore67585@example.org,18-24,NA,SI,newsletter
+L2501058,P1-A13,ESP075,2025-12-21 12:44,visitatore82596@example.org,35-44,GE,SI,beta test
+L2501059,P1-A13,ESP075,2025-12-19 18:40,visitatore74625@example.org,35-44,MI,SI,beta test
+L2501060,P1-A13,ESP075,2025-12-20 11:09,visitatore99080@example.org,25-34,MI,SI,newsletter
+L2501061,P1-A13,ESP075,2025-12-20 10:52,visitatore61761@example.org,35-44,PC,SI,evento
+L2501062,P1-A13,ESP075,2025-12-21 17:28,visitatore52401@example.org,18-24,MI,SI,beta test
+L2501063,P1-A13,ESP075,2025-12-19 17:09,visitatore31064@example.org,25-34,VA,SI,evento
+L2501064,P1-A13,ESP075,2025-12-21 12:00,visitatore84632@example.org,18-24,VR,SI,newsletter
+L2501065,P1-A13,ESP075,2025-12-19 16:29,visitatore22683@example.org,45+,MI,SI,evento
+L2501066,P1-A13,ESP075,2025-12-21 12:34,visitatore72826@example.org,25-34,MI,SI,beta test
+L2501067,P1-A13,ESP075,2025-12-19 12:59,visitatore92122@example.org,18-24,CO,SI,prodotto
+L2501068,P1-A13,ESP075,2025-12-20 09:46,visitatore80434@example.org,18-24,MB,SI,prodotto
+L2501069,P1-A13,ESP075,2025-12-19 17:39,visitatore24698@example.org,18-24,MI,SI,evento
+L2501070,P1-A13,ESP075,2025-12-19 16:46,visitatore66343@example.org,35-44,NO,,newsletter
+L2501071,P1-A13,ESP075,2025-12-20 18:27,visitatore38315@example.org,45+,PC,SI,beta test
+L2501072,P1-A13,ESP075,2025-12-19 14:57,visitatore83960@example.org,25-34,FI,SI,newsletter
+L2501073,P1-A13,ESP075,2025-12-19 14:01,visitatore85073@example.org,18-24,MI,SI,lavoro/stage
+L2501074,P1-A13,ESP075,2025-12-19 16:33,visitatore99305@example.org,25-34,LO,SI,lavoro/stage
+L2501075,P1-A13,ESP075,2025-12-21 18:25,visitatore72807@example.org,18-24,MI,SI,prodotto
+L2501076,P1-A13,ESP075,2025-12-19 18:17,visitatore63528@example.org,25-34,BS,SI,newsletter
+L2501077,P1-A13,ESP075,2025-12-20 12:53,visitatore26011@example.org,25-34,PV,SI,newsletter
+L2501078,P1-A13,ESP075,2025-12-19 10:56,visitatore75629@example.org,25-34,MI,SI,newsletter
+L2501079,P1-A13,ESP075,2025-12-19 16:00,visitatore89157@example.org,35-44,MI,SI,beta test
+L2501080,P1-A13,ESP075,2025-12-21 10:06,visitatore55201@example.org,18-24,TO,SI,lavoro/stage
+L2501081,P1-A13,ESP075,2025-12-20 16:55,visitatore47946@example.org,25-34,MI,SI,evento
+L2501082,P1-A13,ESP075,2025-12-21 16:09,visitatore42129@example.org,25-34,GE,SI,evento
+L2501083,P1-A13,ESP075,2025-12-19 10:46,visitatore46664@example.org,18-24,PV,SI,beta test
+L2501084,P1-A13,ESP075,2025-12-21 13:59,visitatore77107@example.org,25-34,MI,SI,newsletter
+L2501085,P1-C11,ESP002,2025-12-19 18:26,visitatore15426@example.org,18-24,LC,SI,evento
+L2501086,P1-C11,ESP002,2025-12-19 14:50,visitatore40688@example.org,25-34,RM,SI,beta test
+L2501087,P1-C11,ESP002,2025-12-21 18:27,visitatore26986@example.org,25-34,MB,SI,lavoro/stage
+L2501088,P1-C11,ESP002,2025-12-21 13:22,visitatore15222@example.org,45+,VA,SI,prodotto
+L2501089,P1-C11,ESP002,2025-12-20 14:43,visitatore79318@example.org,18-24,BS,SI,evento
+L2501090,P1-C11,ESP002,2025-12-19 10:06,visitatore61233@example.org,18-24,RM,SI,evento
+L2501091,P1-C11,ESP002,2025-12-20 14:41,visitatore89883@example.org,18-24,MI,SI,lavoro/stage
+L2501092,P1-C11,ESP002,2025-12-19 11:30,visitatore22739@example.org,18-24,GE,SI,evento
+L2501093,P1-B13,ESP104,2025-12-20 18:16,visitatore74656@example.org,25-34,BS,SI,lavoro/stage
+L2501094,P1-B13,ESP104,2025-12-20 15:56,visitatore24669@example.org,25-34,PR,SI,evento
+L2501095,P1-B13,ESP104,2025-12-21 18:45,visitatore95618@example.org,45+,MB,SI,lavoro/stage
+L2501096,P1-B13,ESP104,2025-12-21 12:28,visitatore83559@example.org,25-34,MB,SI,prodotto
+L2501097,P1-B13,ESP104,2025-12-20 10:31,visitatore72053@example.org,25-34,MI,SI,newsletter
+L2501098,P1-B13,ESP104,2025-12-21 17:15,visitatore35663@example.org,45+,BG,SI,evento
+L2501099,P1-B13,ESP104,2025-12-19 17:41,visitatore97922@example.org,18-24,MB,SI,prodotto
+L2501100,P1-B13,ESP104,2025-12-20 18:39,visitatore62124@example.org,25-34,MI,SI,evento
+L2501101,P1-B13,ESP104,2025-12-19 16:30,visitatore49304@example.org,18-24,BG,SI,evento
+L2501102,P1-B13,ESP104,2025-12-19 14:49,visitatore16085@example.org,25-34,MI,SI,lavoro/stage
+L2501103,P1-B13,ESP104,2025-12-19 14:20,visitatore32147@example.org,25-34,MI,SI,newsletter
+L2501104,P1-B13,ESP104,2025-12-20 15:30,visitatore45340@example.org,18-24,NO,SI,evento
+L2501105,P1-B13,ESP104,2025-12-20 14:55,visitatore76046@example.org,18-24,PV,SI,newsletter
+L2501106,P1-B13,ESP104,2025-12-20 14:59,visitatore98894@example.org,25-34,MI,SI,beta test
+L2501107,P1-B13,ESP104,2025-12-21 11:28,visitatore76004@example.org,18-24,PD,SI,prodotto
+L2501108,P1-B13,ESP104,2025-12-20 15:00,visitatore14822@example.org,45+,TO,SI,prodotto
+L2501109,P1-B13,ESP104,2025-12-19 18:43,visitatore34646@example.org,18-24,NO,SI,newsletter
+L2501110,P1-B13,ESP104,2025-12-21 10:46,visitatore36160@example.org,18-24,BS,SI,newsletter
+L2501111,P1-B13,ESP104,2025-12-20 11:50,visitatore69440@example.org,18-24,MI,SI,beta test
+L2501112,P1-B13,ESP104,2025-12-19 11:38,visitatore43605@example.org,25-34,PC,SI,beta test
+L2501113,P1-B13,ESP104,2025-12-21 11:47,visitatore54714@example.org,18-24,VR,SI,prodotto
+L2501114,P1-B13,ESP104,2025-12-19 11:07,visitatore21171@example.org,35-44,VA,SI,evento
+L2501115,P1-B13,ESP104,2025-12-19 18:07,visitatore61730@example.org,25-34,MB,SI,newsletter
+L2501116,P1-B13,ESP104,2025-12-21 11:25,visitatore54124@example.org,18-24,CO,SI,newsletter
+L2501117,P1-B13,ESP104,2025-12-21 11:42,visitatore89144@example.org,18-24,LO,SI,beta test
+L2501118,P1-B13,ESP104,2025-12-19 14:34,visitatore72508@example.org,45+,MI,SI,lavoro/stage
+L2501119,P1-B13,ESP104,2025-12-19 11:19,visitatore53060@example.org,25-34,TO,SI,beta test
+L2501120,P1-B13,ESP104,2025-12-20 09:34,visitatore96189@example.org,25-34,LO,SI,evento
+L2501121,P1-B13,ESP104,2025-12-19 16:38,visitatore28142@example.org,25-34,VR,SI,newsletter
+L2501122,P1-B13,ESP104,2025-12-20 15:43,visitatore29650@example.org,25-34,MI,SI,prodotto
+L2501123,P1-B13,ESP104,2025-12-20 18:42,visitatore80386@example.org,25-34,TO,SI,newsletter
+L2501124,P1-B13,ESP104,2025-12-20 17:37,visitatore20526@example.org,35-44,GE,SI,prodotto
+L2501125,P1-B13,ESP104,2025-12-19 11:18,visitatore36920@example.org,18-24,BO,SI,evento
+L2501126,P1-C08,ESP090,2025-12-19 18:29,visitatore87587@example.org,25-34,MB,SI,prodotto
+L2501127,P1-C08,ESP090,2025-12-21 17:06,visitatore23367@example.org,25-34,BG,SI,beta test
+L2501128,P1-C08,ESP090,2025-12-20 10:57,visitatore13372@example.org,25-34,BG,SI,newsletter
+L2501129,P1-C08,ESP090,2025-12-19 13:14,visitatore19590@example.org,25-34,MI,SI,beta test
+L2501130,P1-C08,ESP090,2025-12-20 10:37,visitatore38457@example.org,25-34,PC,SI,newsletter
+L2501131,P1-C08,ESP090,2025-12-20 16:46,visitatore80071@example.org,25-34,VA,SI,prodotto
+L2501132,P1-C08,ESP090,2025-12-20 14:37,visitatore64187@example.org,25-34,MB,SI,evento
+L2501133,P1-C08,ESP090,2025-12-21 18:03,visitatore61727@example.org,35-44,RM,SI,beta test
+L2501134,P1-C08,ESP090,2025-12-19 15:53,visitatore93899@example.org,18-24,MI,SI,newsletter
+L2501135,P1-C08,ESP090,2025-12-21 12:24,visitatore87016@example.org,25-34,PR,SI,beta test
+L2501136,P1-C08,ESP090,2025-12-19 13:31,visitatore60988@example.org,18-24,MI,SI,beta test
+L2501137,P1-C08,ESP090,2025-12-19 14:56,visitatore63139@example.org,25-34,RM,SI,prodotto
+L2501138,P1-C08,ESP090,2025-12-21 17:07,visitatore98022@example.org,18-24,MI,SI,newsletter
+L2501139,P1-C08,ESP090,2025-12-19 13:30,visitatore60380@example.org,35-44,MI,SI,newsletter
+L2501140,P1-C08,ESP090,2025-12-21 12:57,visitatore47963@example.org,45+,MB,SI,lavoro/stage
+L2501141,P1-C08,ESP090,2025-12-19 17:25,visitatore49091@example.org,18-24,MI,SI,prodotto
+L2501142,P1-C08,ESP090,2025-12-19 13:52,visitatore17756@example.org,25-34,VA,SI,evento
+L2501143,P1-C08,ESP090,2025-12-20 18:38,visitatore32194@example.org,25-34,TO,SI,lavoro/stage
+L2501144,P1-C08,ESP090,2025-12-20 10:22,visitatore13339@example.org,18-24,CR,SI,evento
+L2501145,P1-C08,ESP090,2025-12-20 13:41,visitatore79356@example.org,45+,TO,SI,newsletter
+L2501146,P1-C08,ESP090,2025-12-19 09:50,visitatore19985@example.org,45+,MI,SI,newsletter
+L2501147,P1-C08,ESP090,2025-12-21 12:01,visitatore72054@example.org,45+,MI,SI,newsletter
+L2501148,P1-C15,ESP114,2025-12-20 13:43,visitatore98871@example.org,18-24,MI,SI,evento
+L2501149,P1-C15,ESP114,2025-12-21 12:33,visitatore33214@example.org,25-34,MI,SI,newsletter
+L2501150,P1-C15,ESP114,2025-12-19 13:39,visitatore65010@example.org,18-24,MI,SI,newsletter
+L2501151,P1-C15,ESP114,2025-12-20 17:02,visitatore83579@example.org,35-44,MI,SI,prodotto
+L2501152,P1-C15,ESP114,2025-12-20 11:57,visitatore46237@example.org,18-24,PC,SI,prodotto
+L2501153,P1-C15,ESP114,2025-12-19 14:05,visitatore59849@example.org,25-34,MI,SI,beta test
+L2501154,P1-C15,ESP114,2025-12-21 14:08,visitatore41352@example.org,45+,RM,SI,newsletter
+L2501155,P1-C15,ESP114,2025-12-19 16:23,visitatore52604@example.org,45+,MB,SI,prodotto
+L2501156,P1-C15,ESP114,2025-12-20 12:02,visitatore41363@example.org,18-24,CO,SI,newsletter
+L2501157,P1-C15,ESP114,2025-12-21 14:53,visitatore19171@example.org,25-34,MI,SI,lavoro/stage
+L2501158,P1-C15,ESP114,2025-12-20 12:06,visitatore46115@example.org,35-44,BS,SI,beta test
+L2501159,P1-C15,ESP114,2025-12-19 12:16,visitatore17980@example.org,18-24,LO,SI,lavoro/stage
+L2501160,P2-B06,ESP035,2025-12-19 10:22,visitatore27672@example.org,25-34,MI,SI,lavoro/stage
+L2501161,P2-B06,ESP035,2025-12-20 17:14,visitatore55993@example.org,35-44,MI,SI,beta test
+L2501162,P2-B06,ESP035,2025-12-21 18:11,visitatore98596@example.org,25-34,VA,SI,newsletter
+L2501163,P2-B06,ESP035,2025-12-21 16:16,visitatore82587@example.org,14-17,BO,SI,prodotto
+L2501164,P2-B06,ESP035,2025-12-19 12:17,visitatore34619@example.org,35-44,GE,SI,evento
+L2501165,P2-B06,ESP035,2025-12-20 17:22,visitatore33679@example.org,18-24,LC,SI,beta test
+L2501166,P2-B06,ESP035,2025-12-19 12:46,visitatore90803@example.org,25-34,RM,SI,prodotto
+L2501167,P2-B06,ESP035,2025-12-20 10:49,visitatore84443@example.org,18-24,PD,SI,newsletter
+L2501168,P2-B06,ESP035,2025-12-19 17:24,visitatore41730@example.org,45+,LO,SI,prodotto
+L2501169,P2-B06,ESP035,2025-12-19 13:54,visitatore61087@example.org,25-34,VA,SI,prodotto
+L2501170,P1-C14,ESP055,2025-12-21 13:32,visitatore45381@example.org,25-34,MI,SI,evento
+L2501171,P1-C14,ESP055,2025-12-19 13:34,visitatore60335@example.org,25-34,PD,SI,evento
+L2501172,P1-C14,ESP055,2025-12-21 11:54,visitatore98110@example.org,18-24,GE,SI,evento
+L2501173,P1-C14,ESP055,2025-12-20 17:02,visitatore29652@example.org,18-24,PC,SI,beta test
+L2501174,P1-C14,ESP055,2025-12-19 14:08,visitatore50427@example.org,18-24,MI,SI,prodotto
+L2501175,P1-C14,ESP055,2025-12-19 12:49,visitatore45966@example.org,18-24,MI,SI,beta test
+L2501176,P2-C13,ESP049,2025-12-20 18:11,visitatore72571@example.org,18-24,BO,SI,lavoro/stage
+L2501177,P2-C13,ESP049,2025-12-20 11:07,visitatore35371@example.org,18-24,NO,SI,beta test
+L2501178,P2-C13,ESP049,2025-12-20 13:20,visitatore72477@example.org,25-34,VA,SI,newsletter
+L2501179,P2-C13,ESP049,2025-12-20 15:46,visitatore85488@example.org,25-34,BO,SI,prodotto
+L2501180,P2-C13,ESP049,2025-12-20 13:29,visitatore89737@example.org,25-34,MI,SI,newsletter
+L2501181,P2-C13,ESP049,2025-12-21 16:37,visitatore71224@example.org,14-17,MI,SI,newsletter
+L2501182,P3-C14,ESP100,2025-12-21 16:28,visitatore10381@example.org,35-44,BS,SI,evento
+L2501183,P3-C14,ESP100,2025-12-21 12:39,visitatore87420@example.org,25-34,CO,SI,evento
+L2501184,P3-C14,ESP100,2025-12-19 17:31,visitatore51303@example.org,25-34,BS,SI,newsletter
+L2501185,P2-C10,ESP131,2025-12-21 16:50,visitatore40209@example.org,35-44,VA,SI,evento
+L2501186,P2-C10,ESP131,2025-12-19 17:08,visitatore17649@example.org,18-24,MI,SI,lavoro/stage
+L2501187,P2-C10,ESP131,2025-12-21 14:32,visitatore98199@example.org,25-34,MI,SI,lavoro/stage
+L2501188,P2-C10,ESP131,2025-12-21 11:18,visitatore88562@example.org,25-34,LO,SI,newsletter
+L2501189,P2-C10,ESP131,2025-12-19 10:28,visitatore51598@example.org,25-34,CO,SI,newsletter
+L2501190,P2-C10,ESP131,2025-12-21 16:50,visitatore44098@example.org,25-34,BG,SI,newsletter
+L2501191,P2-C10,ESP131,2025-12-21 14:35,visitatore54030@example.org,25-34,GE,SI,lavoro/stage
+L2501192,P2-C10,ESP131,2025-12-19 12:05,visitatore62600@example.org,35-44,BS,SI,lavoro/stage
+L2501193,P2-C10,ESP131,2025-12-20 13:43,visitatore25310@example.org,45+,VR,SI,lavoro/stage
+L2501194,P2-C10,ESP131,2025-12-19 14:12,visitatore83491@example.org,25-34,LO,SI,lavoro/stage
+L2501195,P2-C10,ESP131,2025-12-19 12:46,visitatore58528@example.org,35-44,MI,SI,newsletter
+L2501196,P2-C10,ESP131,2025-12-19 11:12,visitatore34556@example.org,18-24,BO,SI,prodotto
+L2501197,P2-C10,ESP131,2025-12-21 12:23,visitatore99678@example.org,18-24,MI,SI,beta test
+L2501198,P2-C10,ESP131,2025-12-19 13:09,visitatore24766@example.org,18-24,FI,SI,lavoro/stage
+L2501199,P2-C10,ESP131,2025-12-19 13:36,visitatore44006@example.org,25-34,MI,SI,evento
+L2501200,P2-C10,ESP131,2025-12-21 13:20,visitatore47674@example.org,18-24,MI,SI,evento
+L2501201,P2-C10,ESP131,2025-12-19 18:07,visitatore65043@example.org,45+,BG,SI,prodotto
+L2501202,P2-C10,ESP131,2025-12-21 11:52,visitatore66799@example.org,18-24,MI,SI,lavoro/stage
+L2501203,P2-C10,ESP131,2025-12-20 13:00,visitatore16054@example.org,45+,PD,SI,lavoro/stage
+L2501204,P2-C10,ESP131,2025-12-21 17:55,visitatore52911@example.org,35-44,MI,SI,prodotto
+L2501205,P2-C10,ESP131,2025-12-19 14:46,visitatore82268@example.org,35-44,BO,SI,evento
+L2501206,P2-C10,ESP131,2025-12-19 12:09,visitatore11651@example.org,25-34,MI,SI,evento
+L2501207,P2-C10,ESP131,2025-12-20 12:40,visitatore99154@example.org,18-24,MI,SI,prodotto
+L2501208,P2-C10,ESP131,2025-12-19 18:13,visitatore33507@example.org,45+,PR,SI,evento
+L2501209,P2-C10,ESP131,2025-12-21 17:48,visitatore30610@example.org,25-34,BG,SI,evento
+L2501210,P2-C10,ESP131,2025-12-21 16:01,visitatore98163@example.org,25-34,VR,SI,beta test
+L2501211,P2-C10,ESP131,2025-12-20 15:24,visitatore39369@example.org,35-44,MI,SI,evento
+L2501212,P2-C10,ESP131,2025-12-21 10:16,visitatore25039@example.org,18-24,CO,SI,evento
+L2501213,P1-B14,ESP120,2025-12-20 13:49,visitatore30129@example.org,25-34,MI,SI,newsletter
+L2501214,P1-B14,ESP120,2025-12-20 12:16,visitatore57736@example.org,18-24,MI,SI,beta test
+L2501215,P1-B14,ESP120,2025-12-21 15:25,visitatore63156@example.org,25-34,MI,SI,beta test
+L2501216,P1-B14,ESP120,2025-12-19 14:58,visitatore18523@example.org,25-34,BG,SI,newsletter
+L2501217,P1-B14,ESP120,2025-12-21 17:40,visitatore52808@example.org,25-34,VA,SI,evento
+L2501218,P1-B14,ESP120,2025-12-21 16:31,visitatore28962@example.org,18-24,PD,SI,lavoro/stage
+L2501219,P1-B14,ESP120,2025-12-21 10:43,visitatore16660@example.org,18-24,GE,SI,evento
+L2501220,P1-B14,ESP120,2025-12-21 13:17,visitatore96818@example.org,18-24,TO,SI,lavoro/stage
+L2501221,P1-B14,ESP120,2025-12-19 09:55,visitatore94201@example.org,18-24,MI,SI,evento
+L2501222,P1-B14,ESP120,2025-12-20 18:20,visitatore24173@example.org,25-34,LC,SI,beta test
+L2501223,P1-B14,ESP120,2025-12-20 13:24,visitatore37532@example.org,18-24,MI,SI,lavoro/stage
+L2501224,P1-B14,ESP120,2025-12-21 13:36,visitatore72147@example.org,25-34,PC,SI,newsletter
+L2501225,P1-B14,ESP120,2025-12-19 16:18,visitatore40272@example.org,25-34,CO,SI,newsletter
+L2501226,P1-B14,ESP120,2025-12-20 18:09,visitatore55962@example.org,25-34,MI,SI,beta test
+L2501227,P1-B14,ESP120,2025-12-21 13:30,visitatore54500@example.org,45+,MI,SI,beta test
+L2501228,P1-B14,ESP120,2025-12-20 11:19,visitatore66466@example.org,18-24,MI,SI,evento
+L2501229,P1-B14,ESP120,2025-12-21 13:47,visitatore58528@example.org,18-24,PV,SI,prodotto
+L2501230,P1-B14,ESP120,2025-12-19 12:44,visitatore25494@example.org,25-34,MI,SI,lavoro/stage
+L2501231,P1-B14,ESP120,2025-12-19 15:49,visitatore78631@example.org,18-24,BS,SI,beta test
+L2501232,P1-B14,ESP120,2025-12-21 16:13,visitatore77432@example.org,25-34,MI,SI,beta test
+L2501233,P1-B14,ESP120,2025-12-21 16:59,visitatore32386@example.org,35-44,MI,SI,newsletter
+L2501234,P1-B14,ESP120,2025-12-20 13:31,visitatore96601@example.org,35-44,FI,SI,prodotto
+L2501235,P1-B14,ESP120,2025-12-19 16:45,visitatore70308@example.org,25-34,CO,SI,prodotto
+L2501236,P1-B14,ESP120,2025-12-21 16:09,visitatore17232@example.org,18-24,BG,SI,prodotto
+L2501237,P1-B14,ESP120,2025-12-20 11:25,visitatore68296@example.org,25-34,MI,SI,lavoro/stage
+L2501238,P1-B14,ESP120,2025-12-20 16:05,visitatore28501@example.org,45+,LO,SI,prodotto
+L2501239,P1-B14,ESP120,2025-12-21 15:18,visitatore64951@example.org,18-24,FI,SI,beta test
+L2501240,P1-B14,ESP120,2025-12-19 18:22,visitatore11551@example.org,25-34,MI,SI,evento
+L2501241,P1-B14,ESP120,2025-12-21 10:25,visitatore83315@example.org,25-34,BS,SI,newsletter
+L2501242,P1-B14,ESP120,2025-12-20 17:26,visitatore85059@example.org,18-24,NO,SI,lavoro/stage
+L2501243,P1-B14,ESP120,2025-12-20 11:11,visitatore23219@example.org,18-24,NO,SI,lavoro/stage
+L2501244,P1-B14,ESP120,2025-12-21 09:54,visitatore89299@example.org,45+,NA,SI,beta test
+L2501245,P1-B14,ESP120,2025-12-21 16:16,visitatore85140@example.org,45+,PR,SI,beta test
+L2501246,P1-B14,ESP120,2025-12-19 17:23,visitatore93598@example.org,18-24,MI,SI,evento
+L2501247,P1-B14,ESP120,2025-12-21 14:55,visitatore78363@example.org,18-24,GE,SI,lavoro/stage
+L2501248,P1-B14,ESP120,2025-12-19 14:36,visitatore94714@example.org,35-44,VA,SI,newsletter
+L2501249,P1-B14,ESP120,2025-12-20 15:30,visitatore86662@example.org,18-24,MI,SI,prodotto
+L2501250,P1-B14,ESP120,2025-12-21 09:48,visitatore71882@example.org,25-34,VA,SI,lavoro/stage
+L2501251,P1-B14,ESP120,2025-12-20 09:36,visitatore13384@example.org,25-34,GE,SI,evento
+L2501252,P1-B14,ESP120,2025-12-20 13:45,visitatore52699@example.org,25-34,TO,SI,beta test
+L2501253,P1-B14,ESP120,2025-12-19 12:28,visitatore81180@example.org,25-34,VA,SI,prodotto
+L2501254,P1-B14,ESP120,2025-12-21 14:55,visitatore55847@example.org,25-34,BG,SI,beta test
+L2501255,P1-B14,ESP120,2025-12-21 18:13,visitatore15535@example.org,45+,MB,SI,prodotto
+L2501256,P1-B14,ESP120,2025-12-19 13:37,visitatore61120@example.org,18-24,LO,SI,newsletter
+L2501257,P1-B14,ESP120,2025-12-20 15:23,visitatore80672@example.org,45+,VA,SI,evento
+L2501258,P1-B14,ESP120,2025-12-20 09:57,visitatore64953@example.org,25-34,VR,SI,lavoro/stage
+L2501259,P1-B14,ESP120,2025-12-19 13:56,visitatore81068@example.org,35-44,MB,SI,newsletter
+L2501260,P1-B14,ESP120,2025-12-20 12:54,visitatore90258@example.org,25-34,MI,SI,beta test
+L2501261,P1-B14,ESP120,2025-12-19 14:12,visitatore22712@example.org,25-34,BG,SI,beta test
+L2501262,P1-B14,ESP120,2025-12-19 12:41,visitatore84977@example.org,25-34,MI,SI,prodotto
+L2501263,P1-B14,ESP120,2025-12-19 17:03,visitatore92510@example.org,25-34,BS,SI,evento
+L2501264,P1-B14,ESP120,2025-12-21 11:55,visitatore53446@example.org,35-44,MB,SI,lavoro/stage
+L2501265,P1-B14,ESP120,2025-12-21 12:40,visitatore47504@example.org,25-34,MB,SI,evento
+L2501266,P1-B14,ESP120,2025-12-21 16:18,visitatore38663@example.org,18-24,VA,SI,prodotto
+L2501267,P1-B14,ESP120,2025-12-21 09:55,visitatore33912@example.org,25-34,MI,SI,evento
+L2501268,P1-C06,ESP031,2025-12-20 14:56,visitatore43601@example.org,25-34,MI,SI,newsletter
+L2501269,P1-C06,ESP031,2025-12-20 10:40,visitatore89117@example.org,18-24,PD,SI,evento
+L2501270,P1-C06,ESP031,2025-12-20 14:54,visitatore60601@example.org,35-44,BO,SI,evento
+L2501271,P1-C06,ESP031,2025-12-20 17:09,visitatore37066@example.org,45+,TO,SI,lavoro/stage
+L2501272,P1-C06,ESP031,2025-12-20 14:00,visitatore67836@example.org,25-34,MI,SI,prodotto
+L2501273,P1-C06,ESP031,2025-12-21 12:45,visitatore71897@example.org,45+,TO,SI,newsletter
+L2501274,P1-C06,ESP031,2025-12-20 16:50,visitatore22770@example.org,45+,CO,SI,lavoro/stage
+L2501275,P1-C06,ESP031,2025-12-19 17:11,visitatore79857@example.org,25-34,TO,SI,prodotto
+L2501276,P1-C06,ESP031,2025-12-21 16:16,visitatore96726@example.org,25-34,BO,SI,prodotto
+L2501277,P1-C06,ESP031,2025-12-19 17:37,visitatore54108@example.org,25-34,BG,SI,evento
+L2501278,P1-C06,ESP031,2025-12-19 14:24,visitatore43469@example.org,18-24,BG,SI,evento
+L2501279,P1-C06,ESP031,2025-12-19 15:13,visitatore32227@example.org,18-24,MB,SI,beta test
+L2501280,P1-C06,ESP031,2025-12-21 09:32,visitatore44714@example.org,18-24,MI,SI,prodotto
+L2501281,P1-C06,ESP031,2025-12-21 09:52,visitatore79449@example.org,18-24,MI,SI,newsletter
+L2501282,P1-C06,ESP031,2025-12-19 12:45,visitatore56670@example.org,45+,BG,SI,prodotto
+L2501283,P1-C06,ESP031,2025-12-19 15:24,visitatore47456@example.org,45+,TO,SI,evento
+L2501284,P1-C06,ESP031,2025-12-21 11:50,visitatore75927@example.org,18-24,MB,SI,beta test
+L2501285,P1-C06,ESP031,2025-12-19 13:05,visitatore62096@example.org,18-24,MI,SI,lavoro/stage
+L2501286,P3-C12,ESP125,2025-12-20 15:20,visitatore87791@example.org,45+,VR,SI,prodotto
+L2501287,P3-C12,ESP125,2025-12-21 12:40,visitatore74000@example.org,25-34,LO,SI,beta test
+L2501288,P3-C12,ESP125,2025-12-19 13:44,visitatore71899@example.org,25-34,BG,SI,newsletter
+L2501289,P3-C12,ESP125,2025-12-20 18:05,visitatore50065@example.org,18-24,BG,SI,prodotto
+L2501290,P3-C13,ESP080,2025-12-19 11:56,visitatore56286@example.org,45+,LO,SI,lavoro/stage
+L2501291,P3-C13,ESP080,2025-12-20 17:54,visitatore13788@example.org,25-34,MI,SI,beta test
+L2501292,P3-C13,ESP080,2025-12-21 18:12,visitatore32047@example.org,18-24,VA,SI,beta test
+L2501293,P3-C13,ESP080,2025-12-21 18:16,visitatore51757@example.org,14-17,MI,SI,newsletter
+L2501294,P3-C13,ESP080,2025-12-21 16:01,visitatore95902@example.org,35-44,MI,SI,newsletter
+L2501295,P3-C13,ESP080,2025-12-20 16:25,visitatore89155@example.org,45+,MI,SI,evento
+L2501296,P1-A01,ESP128,2025-12-20 14:13,visitatore44061@example.org,45+,MI,SI,beta test
+L2501297,P1-A01,ESP128,2025-12-19 13:51,visitatore81898@example.org,35-44,MB,SI,lavoro/stage
+L2501298,P1-A01,ESP128,2025-12-19 14:05,visitatore82276@example.org,18-24,VA,SI,evento
+L2501299,P1-A01,ESP128,2025-12-19 11:49,visitatore56058@example.org,25-34,MI,SI,lavoro/stage
+L2501300,P1-A01,ESP128,2025-12-20 16:58,visitatore96368@example.org,25-34,MI,SI,prodotto
+L2501301,P1-A01,ESP128,2025-12-19 15:20,visitatore98892@example.org,25-34,MI,SI,newsletter
+L2501302,P1-A01,ESP128,2025-12-19 10:33,visitatore10829@example.org,18-24,VR,SI,prodotto
+L2501303,P1-A01,ESP128,2025-12-21 12:18,visitatore30579@example.org,18-24,MB,SI,lavoro/stage
+L2501304,P1-A01,ESP128,2025-12-21 11:02,visitatore35034@example.org,45+,MI,SI,evento
+L2501305,P1-A01,ESP128,2025-12-19 17:04,visitatore52272@example.org,18-24,CO,SI,beta test
+L2501306,P1-A01,ESP128,2025-12-20 12:25,visitatore59425@example.org,18-24,VA,SI,evento
+L2501307,P1-A01,ESP128,2025-12-19 11:45,visitatore66441@example.org,18-24,MI,SI,prodotto
+L2501308,P1-A01,ESP128,2025-12-20 10:00,visitatore61606@example.org,18-24,FI,SI,newsletter
+L2501309,P1-A01,ESP128,2025-12-20 18:18,visitatore60397@example.org,45+,LC,SI,lavoro/stage
+L2501310,P1-A01,ESP128,2025-12-19 17:26,visitatore84527@example.org,35-44,MB,SI,newsletter
+L2501311,P1-A01,ESP128,2025-12-19 13:52,visitatore46071@example.org,45+,GE,SI,beta test
+L2501312,P1-A01,ESP128,2025-12-19 12:35,visitatore32495@example.org,25-34,LC,SI,newsletter
+L2501313,P1-A01,ESP128,2025-12-19 13:38,visitatore31792@example.org,25-34,BG,SI,newsletter
+L2501314,P1-A01,ESP128,2025-12-21 17:23,visitatore84903@example.org,35-44,MI,SI,beta test
+L2501315,P1-A01,ESP128,2025-12-19 16:58,visitatore43583@example.org,25-34,MI,SI,lavoro/stage
+L2501316,P1-A01,ESP128,2025-12-20 13:20,visitatore37435@example.org,35-44,BS,SI,evento
+L2501317,P1-A01,ESP128,2025-12-19 09:38,visitatore77991@example.org,35-44,MI,SI,beta test
+L2501318,P1-A01,ESP128,2025-12-21 16:44,visitatore12872@example.org,25-34,BS,SI,lavoro/stage
+L2501319,P1-A01,ESP128,2025-12-20 15:51,visitatore88287@example.org,25-34,MI,SI,beta test
+L2501320,P3-C01,ESP033,2025-12-19 14:16,visitatore51502@example.org,18-24,LO,SI,evento
+L2501321,P3-C01,ESP033,2025-12-21 13:54,visitatore98819@example.org,18-24,MI,SI,evento
+L2501322,P3-C01,ESP033,2025-12-19 09:32,visitatore61583@example.org,45+,VA,SI,newsletter
+L2501323,P3-C01,ESP033,2025-12-21 14:11,visitatore31558@example.org,35-44,MI,SI,evento
+L2501324,P3-C01,ESP033,2025-12-21 12:18,visitatore39284@example.org,18-24,VR,SI,beta test
+L2501325,P3-C01,ESP033,2025-12-19 12:05,visitatore24403@example.org,25-34,BO,SI,beta test
+L2501326,P3-C01,ESP033,2025-12-20 15:04,visitatore30751@example.org,18-24,CR,SI,lavoro/stage
+L2501327,P3-C02,ESP123,2025-12-21 12:25,visitatore83766@example.org,25-34,RM,SI,beta test
+L2501328,P3-C02,ESP123,2025-12-21 18:19,visitatore44313@example.org,25-34,BS,SI,prodotto
+L2501329,P3-C02,ESP123,2025-12-20 18:22,visitatore27651@example.org,45+,NA,SI,prodotto
+L2501330,P3-C02,ESP123,2025-12-19 12:43,visitatore14459@example.org,25-34,MB,SI,lavoro/stage
+L2501331,P3-C02,ESP123,2025-12-20 12:33,visitatore40016@example.org,18-24,MI,SI,evento
+L2501332,P3-C02,ESP123,2025-12-21 13:30,visitatore34327@example.org,25-34,MI,SI,newsletter
+L2501333,P3-C02,ESP123,2025-12-20 15:15,visitatore24479@example.org,25-34,CO,SI,lavoro/stage
+L2501334,P3-C02,ESP123,2025-12-19 12:16,visitatore99692@example.org,18-24,TO,SI,lavoro/stage
+L2501335,P3-C02,ESP123,2025-12-21 15:00,visitatore48152@example.org,18-24,MB,SI,prodotto
+L2501336,P3-C02,ESP123,2025-12-19 13:34,visitatore77725@example.org,18-24,NO,SI,evento
+L2501337,P2-C14,ESP115,2025-12-20 10:25,visitatore72121@example.org,45+,MI,SI,newsletter
+L2501338,P2-C14,ESP115,2025-12-21 18:41,visitatore74098@example.org,25-34,CO,SI,evento
+L2501339,P2-C14,ESP115,2025-12-20 17:31,visitatore28796@example.org,25-34,VA,SI,prodotto
+L2501340,P2-C14,ESP115,2025-12-21 13:58,visitatore78884@example.org,18-24,TO,SI,lavoro/stage
+L2501341,P2-C14,ESP115,2025-12-21 13:31,visitatore60646@example.org,18-24,MI,SI,evento
+L2501342,P2-C14,ESP115,2025-12-20 15:42,visitatore70446@example.org,25-34,LO,SI,beta test
+L2501343,P2-B07,ESP121,2025-12-20 16:30,visitatore85140@example.org,35-44,MI,SI,evento
+L2501344,P2-B07,ESP121,2025-12-19 12:54,visitatore78530@example.org,35-44,FI,SI,lavoro/stage
+L2501345,P2-B07,ESP121,2025-12-21 11:46,visitatore80796@example.org,25-34,MB,SI,prodotto
+L2501346,P2-B07,ESP121,2025-12-20 13:30,visitatore75875@example.org,18-24,MI,SI,prodotto
+L2501347,P2-B07,ESP121,2025-12-21 10:06,visitatore80504@example.org,25-34,MI,SI,newsletter
+L2501348,P2-B07,ESP121,2025-12-21 10:37,visitatore88219@example.org,18-24,VA,SI,beta test
+L2501349,P2-B07,ESP121,2025-12-20 15:08,visitatore32764@example.org,35-44,MI,SI,lavoro/stage
+L2501350,P2-B07,ESP121,2025-12-19 11:20,visitatore19916@example.org,18-24,MI,SI,evento
+L2501351,P2-B07,ESP121,2025-12-20 12:17,visitatore54009@example.org,45+,PR,SI,beta test
+L2501352,P2-B07,ESP121,2025-12-21 15:25,visitatore48095@example.org,25-34,MI,SI,beta test
+L2501353,P2-B07,ESP121,2025-12-20 13:46,visitatore74559@example.org,18-24,MI,SI,lavoro/stage
+L2501354,P2-B07,ESP121,2025-12-20 10:39,visitatore24730@example.org,25-34,MB,SI,evento
+L2501355,P2-B07,ESP121,2025-12-21 16:40,visitatore49108@example.org,18-24,VR,SI,lavoro/stage
+L2501356,P2-B07,ESP121,2025-12-20 13:40,visitatore20325@example.org,45+,MI,SI,lavoro/stage
+L2501357,P2-C03,ESP135,2025-12-19 17:22,visitatore94185@example.org,25-34,GE,SI,lavoro/stage
+L2501358,P2-C03,ESP135,2025-12-21 10:08,visitatore99365@example.org,18-24,MI,SI,evento
+L2501359,P2-C03,ESP135,2025-12-20 17:45,visitatore23047@example.org,18-24,PR,SI,lavoro/stage
+L2501360,P2-C03,ESP135,2025-12-21 11:45,visitatore42845@example.org,35-44,PV,SI,prodotto
+L2501361,P2-C03,ESP135,2025-12-21 16:18,visitatore29309@example.org,35-44,BO,SI,evento
+L2501362,P1-C03,ESP053,2025-12-19 12:59,visitatore43511@example.org,25-34,MB,SI,evento
+L2501363,P1-C03,ESP053,2025-12-20 14:59,visitatore90787@example.org,18-24,CO,SI,newsletter
+L2501364,P1-C03,ESP053,2025-12-21 10:55,visitatore39818@example.org,25-34,MI,SI,beta test
+L2501365,P1-C03,ESP053,2025-12-21 18:19,visitatore76048@example.org,18-24,PR,SI,newsletter
+L2501366,P1-C03,ESP053,2025-12-21 16:27,visitatore69646@example.org,25-34,PC,SI,prodotto
+L2501367,P1-C03,ESP053,2025-12-20 16:14,visitatore29656@example.org,18-24,MI,SI,evento
+L2501368,P1-C03,ESP053,2025-12-19 15:31,visitatore12463@example.org,18-24,MI,SI,newsletter
+L2501369,P1-C03,ESP053,2025-12-21 10:22,visitatore75881@example.org,18-24,FI,SI,prodotto
+L2501370,P1-C03,ESP053,2025-12-19 18:23,visitatore73217@example.org,25-34,MI,SI,prodotto
+L2501371,P1-C03,ESP053,2025-12-20 17:24,visitatore81005@example.org,18-24,PD,SI,lavoro/stage
+L2501372,P1-C03,ESP053,2025-12-20 17:57,visitatore35574@example.org,18-24,CO,SI,lavoro/stage
+L2501373,P1-C03,ESP053,2025-12-21 13:22,visitatore37293@example.org,25-34,NA,SI,newsletter
+L2501374,P1-C03,ESP053,2025-12-21 14:30,visitatore66389@example.org,35-44,PR,SI,beta test
+L2501375,P1-C03,ESP053,2025-12-21 18:00,visitatore84804@example.org,45+,FI,SI,newsletter
+L2501376,P1-C03,ESP053,2025-12-19 17:47,visitatore22278@example.org,45+,PD,SI,newsletter
+L2501377,P1-C03,ESP053,2025-12-20 18:39,visitatore60590@example.org,25-34,LC,SI,evento
+L2501378,P1-C03,ESP053,2025-12-20 16:34,visitatore29281@example.org,18-24,BG,SI,evento
+L2501379,P1-C03,ESP053,2025-12-21 12:47,visitatore38356@example.org,25-34,BG,SI,prodotto
+L2501380,P1-C03,ESP053,2025-12-21 11:58,visitatore74793@example.org,25-34,LO,SI,lavoro/stage
+L2501381,P1-C03,ESP053,2025-12-19 17:51,visitatore36017@example.org,18-24,TO,SI,beta test
+L2501382,P1-C03,ESP053,2025-12-20 11:05,visitatore91883@example.org,18-24,MB,SI,beta test
+L2501383,P1-C03,ESP053,2025-12-20 14:56,visitatore56644@example.org,25-34,VA,SI,beta test
+L2501384,P1-C03,ESP053,2025-12-19 17:15,visitatore24120@example.org,18-24,MI,SI,lavoro/stage
+L2501385,P1-C03,ESP053,2025-12-19 09:34,visitatore36265@example.org,35-44,RM,SI,lavoro/stage
+L2501386,P1-C03,ESP053,2025-12-21 14:18,visitatore33071@example.org,35-44,PV,SI,evento
+L2501387,P1-C03,ESP053,2025-12-20 15:01,visitatore38824@example.org,25-34,MB,SI,prodotto
+L2501388,P1-C03,ESP053,2025-12-21 17:14,visitatore28268@example.org,18-24,GE,SI,beta test
+L2501389,P1-C03,ESP053,2025-12-19 14:15,visitatore43271@example.org,25-34,CR,SI,beta test
+L2501390,P1-C03,ESP053,2025-12-19 13:54,visitatore89733@example.org,25-34,VA,SI,prodotto
+L2501391,P1-A09,ESP010,2025-12-19 10:42,visitatore68278@example.org,25-34,MB,SI,lavoro/stage
+L2501392,P1-A09,ESP010,2025-12-21 15:01,visitatore27839@example.org,25-34,MI,SI,prodotto
+L2501393,P1-A09,ESP010,2025-12-19 10:34,visitatore37015@example.org,18-24,NA,SI,newsletter
+L2501394,P1-A09,ESP010,2025-12-21 15:35,visitatore31911@example.org,45+,MI,SI,evento
+L2501395,P1-A09,ESP010,2025-12-19 11:28,visitatore82040@example.org,25-34,MI,SI,newsletter
+L2501396,P1-A09,ESP010,2025-12-21 10:12,visitatore20334@example.org,18-24,MI,SI,beta test
+L2501397,P1-A09,ESP010,2025-12-19 18:18,visitatore98606@example.org,18-24,PV,SI,newsletter
+L2501398,P1-A09,ESP010,2025-12-20 16:14,visitatore68493@example.org,18-24,MI,SI,beta test
+L2501399,P1-A09,ESP010,2025-12-21 15:12,visitatore46567@example.org,25-34,CO,SI,evento
+L2501400,P1-A09,ESP010,2025-12-19 10:35,visitatore27752@example.org,25-34,BS,SI,newsletter
+L2501401,P1-A09,ESP010,2025-12-21 14:40,visitatore17049@example.org,25-34,PV,SI,lavoro/stage
+L2501402,P1-A09,ESP010,2025-12-19 17:27,visitatore50966@example.org,18-24,MB,SI,lavoro/stage
+L2501403,P1-A09,ESP010,2025-12-20 10:42,visitatore19298@example.org,35-44,LC,SI,newsletter
+L2501404,P1-A09,ESP010,2025-12-21 10:18,visitatore78642@example.org,18-24,MI,SI,prodotto
+L2501405,P1-A09,ESP010,2025-12-21 17:47,visitatore96555@example.org,25-34,RM,SI,lavoro/stage
+L2501406,P1-A09,ESP010,2025-12-19 18:46,visitatore90810@example.org,35-44,LC,SI,lavoro/stage
+L2501407,P1-A09,ESP010,2025-12-21 16:14,visitatore49951@example.org,25-34,RM,SI,newsletter
+L2501408,P1-A09,ESP010,2025-12-19 10:57,visitatore46823@example.org,25-34,NA,SI,newsletter
+L2501409,P1-A09,ESP010,2025-12-19 11:37,visitatore64250@example.org,35-44,TO,SI,prodotto
+L2501410,P1-A09,ESP010,2025-12-19 10:22,visitatore98486@example.org,25-34,BG,SI,evento
+L2501411,P1-A09,ESP010,2025-12-21 16:02,visitatore20673@example.org,45+,MI,SI,newsletter
+L2501412,P1-A09,ESP010,2025-12-21 12:44,visitatore90994@example.org,18-24,MI,SI,newsletter
+L2501413,P1-A09,ESP010,2025-12-20 17:50,visitatore34249@example.org,18-24,MI,SI,evento
+L2501414,P1-A09,ESP010,2025-12-19 15:31,visitatore78704@example.org,25-34,MI,SI,newsletter
+L2501415,P1-A09,ESP010,2025-12-21 17:23,visitatore75829@example.org,25-34,MI,SI,evento
+L2501416,P1-A09,ESP010,2025-12-21 13:26,visitatore10785@example.org,25-34,MI,SI,prodotto
+L2501417,P1-A09,ESP010,2025-12-20 10:49,visitatore87442@example.org,18-24,MI,SI,newsletter
+L2501418,P1-A09,ESP010,2025-12-21 13:49,visitatore81681@example.org,25-34,MI,SI,newsletter
+L2501419,P1-A09,ESP010,2025-12-21 09:57,visitatore12840@example.org,25-34,MI,SI,beta test
+L2501420,P1-A09,ESP010,2025-12-20 16:31,visitatore54672@example.org,35-44,VA,SI,prodotto
+L2501421,P1-A09,ESP010,2025-12-21 11:52,visitatore39452@example.org,18-24,BS,SI,beta test
+L2501422,P1-A09,ESP010,2025-12-20 18:28,visitatore22806@example.org,18-24,TO,SI,evento
+L2501423,P1-A09,ESP010,2025-12-19 17:21,visitatore67476@example.org,35-44,VA,SI,lavoro/stage
+L2501424,P1-A09,ESP010,2025-12-20 14:19,visitatore43744@example.org,25-34,BS,SI,beta test
+L2501425,P1-A09,ESP010,2025-12-19 17:42,visitatore47792@example.org,18-24,MI,SI,prodotto
+L2501426,P1-A09,ESP010,2025-12-19 17:42,visitatore84000@example.org,18-24,BO,SI,beta test
+L2501427,P1-A09,ESP010,2025-12-21 12:57,visitatore15320@example.org,25-34,BO,SI,beta test
+L2501428,P1-A09,ESP010,2025-12-20 17:07,visitatore84436@example.org,18-24,MI,SI,newsletter
+L2501429,P1-A09,ESP010,2025-12-19 16:25,visitatore81918@example.org,18-24,GE,SI,lavoro/stage
+L2501430,P1-A09,ESP010,2025-12-20 12:55,visitatore25446@example.org,45+,MI,SI,beta test
+L2501431,P1-A09,ESP010,2025-12-21 18:43,visitatore68958@example.org,18-24,TO,SI,newsletter
+L2501432,P1-A09,ESP010,2025-12-20 12:03,visitatore36254@example.org,25-34,MB,SI,newsletter
+L2501433,P1-A09,ESP010,2025-12-20 14:54,visitatore88863@example.org,25-34,FI,SI,beta test
+L2501434,P1-A09,ESP010,2025-12-20 15:20,visitatore97858@example.org,25-34,MI,SI,newsletter
+L2501435,P1-A09,ESP010,2025-12-20 13:19,visitatore38054@example.org,14-17,PC,SI,lavoro/stage
+L2501436,P1-A09,ESP010,2025-12-21 10:30,visitatore32118@example.org,18-24,PV,SI,beta test
+L2501437,P1-A09,ESP010,2025-12-19 18:19,visitatore28045@example.org,18-24,MI,SI,beta test
+L2501438,P1-A09,ESP010,2025-12-19 10:04,visitatore41878@example.org,18-24,BG,SI,evento
+L2501439,P1-A09,ESP010,2025-12-20 11:36,visitatore31219@example.org,18-24,MI,SI,newsletter
+L2501440,P1-A09,ESP010,2025-12-20 17:41,visitatore88278@example.org,18-24,TO,SI,evento
+L2501441,P1-A09,ESP010,2025-12-19 15:21,visitatore42140@example.org,18-24,MI,SI,prodotto
+L2501442,P1-A09,ESP010,2025-12-19 10:35,visitatore40860@example.org,18-24,MI,SI,newsletter
+L2501443,P1-A09,ESP010,2025-12-20 17:07,visitatore50457@example.org,25-34,BS,SI,beta test
+L2501444,P1-A09,ESP010,2025-12-20 15:18,visitatore49897@example.org,25-34,PV,SI,prodotto
+L2501445,P1-A09,ESP010,2025-12-20 11:21,visitatore69085@example.org,18-24,PC,SI,evento
+L2501446,P1-A09,ESP010,2025-12-20 10:22,visitatore40482@example.org,25-34,MI,SI,prodotto
+L2501447,P1-A09,ESP010,2025-12-21 10:33,visitatore84888@example.org,18-24,BG,SI,lavoro/stage
+L2501448,P1-A09,ESP010,2025-12-20 13:20,visitatore49696@example.org,25-34,MI,SI,evento
+L2501449,P1-A09,ESP010,2025-12-20 17:59,visitatore20068@example.org,18-24,NA,SI,prodotto
+L2501450,P1-A09,ESP010,2025-12-20 11:25,visitatore24713@example.org,35-44,BS,SI,newsletter
+L2501451,P1-A09,ESP010,2025-12-19 13:18,visitatore38597@example.org,25-34,CR,SI,newsletter
+L2501452,P1-A09,ESP010,2025-12-21 13:24,visitatore24168@example.org,25-34,MI,SI,newsletter
+L2501453,P1-A09,ESP010,2025-12-19 14:50,visitatore24233@example.org,25-34,VR,SI,newsletter
+L2501454,P1-A09,ESP010,2025-12-19 13:42,visitatore16015@example.org,25-34,MI,SI,beta test
+L2501455,P1-A09,ESP010,2025-12-19 11:17,visitatore28475@example.org,25-34,FI,SI,evento
+L2501456,P1-A09,ESP010,2025-12-21 10:49,visitatore43555@example.org,18-24,PV,SI,beta test
+L2501457,P1-A09,ESP010,2025-12-19 15:05,visitatore89544@example.org,25-34,MI,SI,newsletter
+L2501458,P1-A09,ESP010,2025-12-21 13:41,visitatore92115@example.org,25-34,MI,SI,lavoro/stage
+L2501459,P1-A09,ESP010,2025-12-19 15:55,visitatore57432@example.org,18-24,MI,SI,lavoro/stage
+L2501460,P1-A09,ESP010,2025-12-21 11:49,visitatore79088@example.org,25-34,MI,SI,evento
+L2501461,P1-A09,ESP010,2025-12-20 17:06,visitatore93082@example.org,18-24,MI,SI,evento
+L2501462,P1-A09,ESP010,2025-12-21 12:55,visitatore99944@example.org,18-24,MI,SI,prodotto
+L2501463,P1-A09,ESP010,2025-12-20 16:01,visitatore35569@example.org,25-34,MI,SI,newsletter
+L2501464,P1-A09,ESP010,2025-12-21 17:42,visitatore72547@example.org,18-24,MI,SI,evento
+L2501465,P1-A09,ESP010,2025-12-21 10:50,visitatore11251@example.org,35-44,MI,SI,beta test
+L2501466,P1-A09,ESP010,2025-12-21 13:00,visitatore90798@example.org,25-34,RM,SI,beta test
+L2501467,P1-A09,ESP010,2025-12-20 17:54,visitatore42861@example.org,25-34,CO,SI,beta test
+L2501468,P1-A09,ESP010,2025-12-19 13:44,visitatore75495@example.org,25-34,MI,SI,prodotto
+L2501469,P1-A09,ESP010,2025-12-19 17:36,visitatore15756@example.org,25-34,TO,SI,beta test
+L2501470,P1-A09,ESP010,2025-12-20 16:42,visitatore22130@example.org,35-44,BO,SI,beta test
+L2501471,P1-A09,ESP010,2025-12-20 14:27,visitatore32469@example.org,18-24,BG,SI,beta test
+L2501472,P1-A09,ESP010,2025-12-21 15:47,visitatore10049@example.org,35-44,GE,SI,lavoro/stage
+L2501473,P1-A09,ESP010,2025-12-20 10:55,visitatore35836@example.org,25-34,MI,SI,evento
+L2501474,P1-A09,ESP010,2025-12-21 10:22,visitatore60651@example.org,25-34,VR,SI,lavoro/stage
+L2501475,P1-A09,ESP010,2025-12-19 14:53,visitatore73418@example.org,25-34,BG,SI,evento
+L2501476,P1-A09,ESP010,2025-12-21 16:37,visitatore49123@example.org,18-24,NA,SI,beta test
+L2501477,P1-A09,ESP010,2025-12-19 09:57,visitatore41557@example.org,18-24,MI,SI,beta test
+L2501478,P1-A09,ESP010,2025-12-19 13:28,visitatore44775@example.org,35-44,MI,SI,newsletter
+L2501479,P1-A09,ESP010,2025-12-20 18:33,visitatore50939@example.org,18-24,MI,SI,lavoro/stage
+L2501480,P1-A09,ESP010,2025-12-19 14:09,visitatore50779@example.org,25-34,MI,SI,evento
+L2501481,P1-A09,ESP010,2025-12-20 13:43,visitatore99601@example.org,45+,BO,SI,prodotto
+L2501482,P1-A09,ESP010,2025-12-20 14:39,visitatore76066@example.org,18-24,PC,SI,beta test
+L2501483,P1-A09,ESP010,2025-12-21 18:43,visitatore52579@example.org,25-34,BG,SI,beta test
+L2501484,P1-A09,ESP010,2025-12-19 14:45,visitatore36118@example.org,18-24,VR,SI,evento
+L2501485,P1-A09,ESP010,2025-12-21 15:26,visitatore46384@example.org,45+,MI,SI,newsletter
+L2501486,P1-A09,ESP010,2025-12-21 15:20,visitatore25499@example.org,25-34,MI,SI,newsletter
+L2501487,P1-A09,ESP010,2025-12-20 11:09,visitatore61211@example.org,25-34,NA,SI,beta test
+L2501488,P1-A09,ESP010,2025-12-21 10:41,visitatore87828@example.org,18-24,BS,SI,beta test
+L2501489,P1-A09,ESP010,2025-12-20 17:59,visitatore95283@example.org,35-44,BG,SI,newsletter
+L2501490,P1-A09,ESP010,2025-12-19 12:50,visitatore99931@example.org,45+,BG,SI,beta test
+L2501491,P1-A09,ESP010,2025-12-20 10:53,visitatore78924@example.org,18-24,PV,SI,lavoro/stage
+L2501492,P1-A09,ESP010,2025-12-21 13:11,visitatore77414@example.org,25-34,VA,SI,newsletter
+L2501493,P1-A09,ESP010,2025-12-19 18:33,visitatore93747@example.org,35-44,MI,SI,beta test
+L2501494,P1-A09,ESP010,2025-12-19 12:24,visitatore25742@example.org,25-34,CR,SI,newsletter
+L2501495,P1-A09,ESP010,2025-12-19 09:31,visitatore81063@example.org,25-34,MI,SI,lavoro/stage
+L2501496,P1-A09,ESP010,2025-12-19 15:29,visitatore13474@example.org,25-34,NO,SI,newsletter
+L2501497,P1-A09,ESP010,2025-12-21 15:04,visitatore39936@example.org,18-24,MI,SI,evento
+L2501498,P1-A09,ESP010,2025-12-21 17:57,visitatore38052@example.org,18-24,BO,SI,newsletter
+L2501499,P1-A09,ESP010,2025-12-19 12:32,visitatore46091@example.org,25-34,MI,SI,newsletter
+L2501500,P1-A09,ESP010,2025-12-19 10:39,visitatore30575@example.org,18-24,TO,SI,beta test
+L2501501,P1-A09,ESP010,2025-12-21 15:46,visitatore62336@example.org,35-44,PV,SI,prodotto
+L2501502,P1-A09,ESP010,2025-12-20 14:55,visitatore43512@example.org,35-44,BS,SI,beta test
+L2501503,P1-A09,ESP010,2025-12-21 17:51,visitatore59198@example.org,45+,VA,SI,newsletter
+L2501504,P1-A09,ESP010,2025-12-21 12:49,visitatore64312@example.org,25-34,MI,SI,prodotto
+L2501505,P1-A09,ESP010,2025-12-21 11:20,visitatore47454@example.org,25-34,TO,SI,beta test
+L2501506,P1-A09,ESP010,2025-12-21 09:42,visitatore20023@example.org,18-24,PR,SI,evento
+L2501507,P1-A09,ESP010,2025-12-21 14:13,visitatore21132@example.org,18-24,MI,SI,evento
+L2501508,P1-A09,ESP010,2025-12-21 12:46,visitatore83593@example.org,25-34,MB,SI,evento
+L2501509,P1-A09,ESP010,2025-12-20 17:44,visitatore34922@example.org,18-24,RM,SI,newsletter
+L2501510,P1-A09,ESP010,2025-12-20 13:07,visitatore66341@example.org,18-24,MI,SI,newsletter
+L2501511,P1-A09,ESP010,2025-12-21 16:39,visitatore77831@example.org,18-24,MI,SI,beta test
+L2501512,P1-A09,ESP010,2025-12-21 12:13,visitatore32382@example.org,18-24,BO,SI,prodotto
+L2501513,P1-A09,ESP010,2025-12-21 11:34,visitatore85279@example.org,18-24,MI,SI,prodotto
+L2501514,P1-A09,ESP010,2025-12-20 12:34,visitatore63176@example.org,35-44,FI,SI,lavoro/stage
+L2501515,P1-A09,ESP010,2025-12-21 12:06,visitatore19554@example.org,25-34,PV,SI,evento
+L2501516,P1-A09,ESP010,2025-12-21 13:47,visitatore62492@example.org,18-24,PD,SI,evento
+L2501517,P1-A09,ESP010,2025-12-21 15:14,visitatore87709@example.org,18-24,NA,SI,newsletter
+L2501518,P1-A09,ESP010,2025-12-20 17:13,visitatore47604@example.org,25-34,RM,SI,evento
+L2501519,P1-A09,ESP010,2025-12-19 16:36,visitatore55297@example.org,25-34,MI,SI,beta test
+L2501520,P1-A09,ESP010,2025-12-19 14:33,visitatore95765@example.org,25-34,BG,SI,evento
+L2501521,P1-A09,ESP010,2025-12-19 12:02,visitatore15501@example.org,45+,MI,SI,newsletter
+L2501522,P1-A09,ESP010,2025-12-21 14:53,visitatore94069@example.org,25-34,BO,SI,beta test
+L2501523,P1-A09,ESP010,2025-12-19 17:10,visitatore82041@example.org,25-34,MI,SI,beta test
+L2501524,P1-A09,ESP010,2025-12-19 15:52,visitatore36910@example.org,25-34,MI,SI,beta test
+L2501525,P1-A09,ESP010,2025-12-19 10:16,visitatore17520@example.org,18-24,CO,SI,lavoro/stage
+L2501526,P1-A09,ESP010,2025-12-21 18:11,visitatore11955@example.org,25-34,CR,SI,evento
+L2501527,P1-A09,ESP010,2025-12-20 17:06,visitatore82423@example.org,35-44,MI,SI,beta test
+L2501528,P1-A09,ESP010,2025-12-19 14:41,visitatore65078@example.org,25-34,BS,SI,lavoro/stage
+L2501529,P1-A09,ESP010,2025-12-20 14:19,visitatore40262@example.org,45+,MI,SI,lavoro/stage
+L2501530,P1-A09,ESP010,2025-12-20 17:22,visitatore29836@example.org,25-34,CR,SI,evento
+L2501531,P1-A09,ESP010,2025-12-19 17:02,visitatore32133@example.org,18-24,GE,SI,newsletter
+L2501532,P1-A09,ESP010,2025-12-21 15:02,visitatore69670@example.org,25-34,PR,SI,evento
+L2501533,P1-A09,ESP010,2025-12-21 17:40,visitatore76397@example.org,18-24,MI,SI,evento
+L2501534,P1-A09,ESP010,2025-12-21 12:58,visitatore62082@example.org,18-24,MI,SI,beta test
+L2501535,P1-A09,ESP010,2025-12-21 12:44,visitatore79728@example.org,35-44,CR,SI,beta test
+L2501536,P1-A09,ESP010,2025-12-21 15:48,visitatore20736@example.org,35-44,MI,SI,beta test
+L2501537,P1-A09,ESP010,2025-12-19 13:36,visitatore61912@example.org,35-44,MI,SI,lavoro/stage
+L2501538,P1-A09,ESP010,2025-12-19 12:39,visitatore66520@example.org,25-34,RM,SI,evento
+L2501539,P1-A09,ESP010,2025-12-19 17:26,visitatore10199@example.org,35-44,GE,SI,newsletter
+L2501540,P1-A09,ESP010,2025-12-21 10:22,visitatore33394@example.org,25-34,TO,SI,newsletter
+L2501541,P1-A09,ESP010,2025-12-19 14:25,visitatore59222@example.org,35-44,MI,SI,prodotto
+L2501542,P1-A09,ESP010,2025-12-21 17:13,visitatore21667@example.org,18-24,NA,SI,beta test
+L2501543,P1-A09,ESP010,2025-12-20 13:33,visitatore55234@example.org,35-44,BS,SI,evento
+L2501544,P1-A09,ESP010,2025-12-20 09:32,visitatore86511@example.org,25-34,MI,SI,lavoro/stage
+L2501545,P1-A09,ESP010,2025-12-19 12:52,visitatore23719@example.org,18-24,MI,SI,evento
+L2501546,P1-A09,ESP010,2025-12-21 11:02,visitatore73400@example.org,25-34,CO,SI,lavoro/stage
+L2501547,P1-A09,ESP010,2025-12-19 17:47,visitatore23988@example.org,18-24,NA,SI,evento
+L2501548,P1-A09,ESP010,2025-12-21 10:33,visitatore53661@example.org,35-44,BO,SI,evento
+L2501549,P1-A09,ESP010,2025-12-21 13:19,visitatore95848@example.org,35-44,NO,SI,newsletter
+L2501550,P1-A09,ESP010,2025-12-19 10:44,visitatore41897@example.org,35-44,MI,SI,evento
+L2501551,P1-A09,ESP010,2025-12-20 12:02,visitatore88418@example.org,45+,VA,SI,prodotto
+L2501552,P1-A09,ESP010,2025-12-20 17:14,visitatore55345@example.org,18-24,MB,SI,lavoro/stage
+L2501553,P1-A09,ESP010,2025-12-20 11:37,visitatore44940@example.org,18-24,MI,SI,newsletter
+L2501554,P1-A09,ESP010,2025-12-20 14:14,visitatore13131@example.org,45+,MI,SI,newsletter
+L2501555,P1-A09,ESP010,2025-12-19 15:38,visitatore25513@example.org,25-34,MB,SI,lavoro/stage
+L2501556,P1-A09,ESP010,2025-12-19 16:58,visitatore25737@example.org,25-34,BO,SI,newsletter
+L2501557,P3-B11,ESP081,2025-12-20 11:10,visitatore56066@example.org,35-44,BS,SI,lavoro/stage
+L2501558,P3-B11,ESP081,2025-12-20 14:33,visitatore44983@example.org,25-34,PD,SI,lavoro/stage
+L2501559,P3-B11,ESP081,2025-12-20 14:40,visitatore74662@example.org,25-34,FI,SI,newsletter
+L2501560,P3-B11,ESP081,2025-12-21 12:41,visitatore46979@example.org,25-34,BS,SI,beta test
+L2501561,P3-B11,ESP081,2025-12-19 16:58,visitatore57161@example.org,18-24,TO,SI,beta test
+L2501562,P1-C04,ESP050,2025-12-19 10:15,visitatore97125@example.org,18-24,MI,SI,beta test
+L2501563,P1-C04,ESP050,2025-12-21 12:07,visitatore40817@example.org,25-34,MB,SI,prodotto
+L2501564,P1-C04,ESP050,2025-12-20 12:03,visitatore84226@example.org,18-24,BG,SI,beta test
+L2501565,P1-C04,ESP050,2025-12-21 10:11,visitatore21680@example.org,18-24,VR,SI,evento
+L2501566,P1-C04,ESP050,2025-12-21 11:36,visitatore10244@example.org,35-44,BO,SI,evento
+L2501567,P1-C04,ESP050,2025-12-19 12:25,visitatore23665@example.org,18-24,PR,SI,beta test
+L2501568,P1-C04,ESP050,2025-12-19 18:16,visitatore80311@example.org,18-24,BO,SI,beta test
+L2501569,P1-C04,ESP050,2025-12-20 15:36,visitatore94324@example.org,18-24,MI,SI,newsletter
+L2501570,P1-C04,ESP050,2025-12-20 16:14,visitatore73273@example.org,25-34,VR,SI,evento
+L2501571,P1-C04,ESP050,2025-12-21 15:54,visitatore94263@example.org,25-34,MI,SI,newsletter
+L2501572,P1-C04,ESP050,2025-12-20 17:21,visitatore91118@example.org,25-34,TO,SI,newsletter
+L2501573,P1-C04,ESP050,2025-12-21 12:44,visitatore73458@example.org,25-34,MI,SI,prodotto
+L2501574,P1-C04,ESP050,2025-12-19 09:50,visitatore33862@example.org,25-34,MI,SI,evento
+L2501575,P1-C04,ESP050,2025-12-19 12:48,visitatore10261@example.org,18-24,MI,SI,beta test
+L2501576,P1-C04,ESP050,2025-12-21 16:25,visitatore27980@example.org,18-24,VA,,prodotto
+L2501577,P1-C04,ESP050,2025-12-21 16:18,visitatore70128@example.org,25-34,LC,SI,beta test
+L2501578,P1-C04,ESP050,2025-12-21 11:18,visitatore10799@example.org,18-24,MI,SI,evento
+L2501579,P1-C04,ESP050,2025-12-20 17:13,visitatore34213@example.org,18-24,PV,SI,lavoro/stage
+L2501580,P1-C04,ESP050,2025-12-19 16:24,visitatore74201@example.org,18-24,MI,SI,newsletter
+L2501581,P1-C04,ESP050,2025-12-20 09:39,visitatore49081@example.org,18-24,NA,SI,evento
+L2501582,P1-C04,ESP050,2025-12-19 14:32,visitatore71535@example.org,18-24,MI,SI,beta test
+L2501583,P1-C04,ESP050,2025-12-20 13:30,visitatore40746@example.org,25-34,FI,SI,beta test
+L2501584,P1-C04,ESP050,2025-12-21 17:00,visitatore45781@example.org,18-24,PV,SI,beta test
+L2501585,P1-C04,ESP050,2025-12-21 10:48,visitatore81720@example.org,25-34,MI,SI,lavoro/stage
+L2501586,P1-C04,ESP050,2025-12-21 14:41,visitatore15406@example.org,25-34,MI,SI,newsletter
+L2501587,P1-C04,ESP050,2025-12-21 14:46,visitatore44260@example.org,18-24,VA,SI,evento
+L2501588,P1-C04,ESP050,2025-12-19 09:38,visitatore70030@example.org,25-34,CO,SI,newsletter
+L2501589,P1-C04,ESP050,2025-12-19 16:59,visitatore53319@example.org,35-44,MI,SI,beta test
+L2501590,P1-C04,ESP050,2025-12-19 13:22,visitatore10780@example.org,18-24,VA,SI,newsletter
+L2501591,P1-C04,ESP050,2025-12-19 14:06,visitatore30138@example.org,18-24,NO,SI,prodotto
+L2501592,P1-C04,ESP050,2025-12-21 14:53,visitatore49784@example.org,25-34,MI,SI,beta test
+L2501593,P3-C10,ESP071,2025-12-21 15:59,visitatore15654@example.org,25-34,BS,SI,evento
+L2501594,P3-C10,ESP071,2025-12-21 15:01,visitatore98692@example.org,18-24,MI,SI,beta test
+L2501595,P3-C10,ESP071,2025-12-19 14:25,visitatore82265@example.org,18-24,MI,SI,prodotto
+L2501596,P3-C10,ESP071,2025-12-21 15:52,visitatore61256@example.org,45+,RM,SI,prodotto
+L2501597,P3-C10,ESP071,2025-12-21 13:23,visitatore53872@example.org,35-44,NO,SI,prodotto
+L2501598,P3-C15,ESP130,2025-12-19 15:51,visitatore84163@example.org,25-34,TO,SI,evento
+L2501599,P3-C15,ESP130,2025-12-21 13:13,visitatore24404@example.org,18-24,MB,SI,beta test
+L2501600,P3-C15,ESP130,2025-12-19 17:49,visitatore44844@example.org,45+,MI,SI,newsletter
+L2501601,P3-C15,ESP130,2025-12-20 15:10,visitatore58898@example.org,25-34,VA,SI,prodotto
+L2501602,P3-C15,ESP130,2025-12-20 14:43,visitatore56561@example.org,25-34,VA,SI,lavoro/stage
+L2501603,P3-C15,ESP130,2025-12-19 16:27,visitatore37326@example.org,25-34,MB,SI,newsletter
+L2501604,P3-C15,ESP130,2025-12-21 14:15,visitatore43215@example.org,35-44,MI,SI,newsletter
+L2501605,P3-C15,ESP130,2025-12-20 17:02,visitatore78356@example.org,35-44,CO,SI,prodotto
+L2501606,P3-A05,ESP126,2025-12-21 09:51,visitatore64151@example.org,18-24,CO,SI,newsletter
+L2501607,P3-A05,ESP126,2025-12-20 10:53,visitatore61829@example.org,25-34,MI,SI,lavoro/stage
+L2501608,P3-A05,ESP126,2025-12-19 11:15,visitatore89820@example.org,18-24,FI,SI,newsletter
+L2501609,P3-A05,ESP126,2025-12-20 11:44,visitatore17646@example.org,25-34,MB,SI,lavoro/stage
+L2501610,P3-C11,ESP098,2025-12-20 17:07,visitatore29828@example.org,45+,BS,SI,newsletter
+L2501611,P3-C11,ESP098,2025-12-21 16:06,visitatore86475@example.org,18-24,BS,SI,evento
+L2501612,P3-C11,ESP098,2025-12-21 13:21,visitatore71020@example.org,35-44,GE,SI,evento
+L2501613,P3-C11,ESP098,2025-12-19 10:59,visitatore51815@example.org,18-24,BS,SI,beta test
+L2501614,P3-C11,ESP098,2025-12-21 17:33,visitatore20536@example.org,25-34,NA,SI,prodotto
+L2501615,P3-C11,ESP098,2025-12-21 17:58,visitatore59735@example.org,18-24,BO,SI,newsletter
+L2501616,P3-C11,ESP098,2025-12-21 11:01,visitatore56404@example.org,18-24,BO,SI,lavoro/stage
+L2501617,P3-C11,ESP098,2025-12-19 17:29,visitatore83663@example.org,35-44,MI,SI,evento
+L2501618,P3-C11,ESP098,2025-12-20 11:49,visitatore92431@example.org,18-24,FI,SI,prodotto
+L2501619,P3-C11,ESP098,2025-12-19 09:46,visitatore95394@example.org,18-24,BG,SI,prodotto
+L2501620,P3-C11,ESP098,2025-12-21 12:30,visitatore89076@example.org,25-34,MI,SI,lavoro/stage
+L2501621,P3-C11,ESP098,2025-12-21 13:54,visitatore22134@example.org,25-34,BS,SI,beta test
+L2501622,P3-A03,ESP073,2025-12-21 15:22,visitatore55177@example.org,25-34,MI,SI,evento
+L2501623,P3-A03,ESP073,2025-12-19 17:40,visitatore92737@example.org,18-24,BG,SI,newsletter
+L2501624,P3-A03,ESP073,2025-12-21 17:38,visitatore83411@example.org,18-24,MB,SI,prodotto
+L2501625,P3-A03,ESP073,2025-12-21 14:17,visitatore89736@example.org,18-24,MI,SI,prodotto
+L2501626,P3-A03,ESP073,2025-12-20 15:29,visitatore82742@example.org,18-24,MI,SI,prodotto
+L2501627,P3-A03,ESP073,2025-12-21 17:07,visitatore33132@example.org,45+,MI,SI,prodotto
+L2501628,P3-A03,ESP073,2025-12-20 15:11,visitatore26009@example.org,18-24,MB,SI,beta test
+L2501629,P3-A03,ESP073,2025-12-19 13:19,visitatore24351@example.org,18-24,MB,SI,prodotto
+L2501630,P3-A03,ESP073,2025-12-19 11:30,visitatore51248@example.org,25-34,CO,SI,beta test
+L2501631,P3-A03,ESP073,2025-12-21 10:10,visitatore65942@example.org,35-44,VA,SI,prodotto
+L2501632,P3-A03,ESP073,2025-12-19 11:23,visitatore32207@example.org,45+,LO,SI,newsletter
+L2501633,P1-A14,ESP109,2025-12-19 15:47,visitatore19427@example.org,35-44,CR,SI,prodotto
+L2501634,P1-A14,ESP109,2025-12-19 13:26,visitatore43647@example.org,25-34,MI,SI,lavoro/stage
+L2501635,P1-A14,ESP109,2025-12-21 11:48,visitatore31663@example.org,18-24,MI,SI,lavoro/stage
+L2501636,P1-A14,ESP109,2025-12-21 16:25,visitatore49895@example.org,45+,VA,SI,newsletter
+L2501637,P1-A14,ESP109,2025-12-19 11:13,visitatore34511@example.org,25-34,PV,SI,beta test
+L2501638,P1-A14,ESP109,2025-12-20 16:51,visitatore13045@example.org,18-24,TO,SI,evento
+L2501639,P1-A14,ESP109,2025-12-21 16:44,visitatore46719@example.org,45+,MI,SI,newsletter
+L2501640,P1-A14,ESP109,2025-12-21 10:11,visitatore16446@example.org,18-24,MI,SI,evento
+L2501641,P1-A14,ESP109,2025-12-19 16:48,visitatore78936@example.org,18-24,TO,SI,beta test
+L2501642,P1-A14,ESP109,2025-12-19 11:25,visitatore87625@example.org,35-44,PV,SI,prodotto
+L2501643,P1-A14,ESP109,2025-12-19 09:40,visitatore85296@example.org,25-34,MI,SI,lavoro/stage
+L2501644,P1-A14,ESP109,2025-12-21 12:41,visitatore47765@example.org,18-24,MI,SI,prodotto
+L2501645,P1-A14,ESP109,2025-12-20 14:57,visitatore41206@example.org,35-44,MI,SI,evento
+L2501646,P1-A14,ESP109,2025-12-21 14:56,visitatore38344@example.org,35-44,GE,SI,newsletter
+L2501647,P1-A14,ESP109,2025-12-21 13:16,visitatore21062@example.org,35-44,BS,SI,prodotto
+L2501648,P1-A14,ESP109,2025-12-21 15:37,visitatore35973@example.org,35-44,MI,SI,beta test
+L2501649,P1-A14,ESP109,2025-12-21 10:13,visitatore58600@example.org,18-24,MI,SI,beta test
+L2501650,P1-A14,ESP109,2025-12-19 16:16,visitatore26585@example.org,18-24,MI,SI,lavoro/stage
+L2501651,P1-A14,ESP109,2025-12-20 18:45,visitatore13874@example.org,18-24,CO,SI,prodotto
+L2501652,P1-A14,ESP109,2025-12-20 15:02,visitatore55857@example.org,14-17,MI,SI,newsletter
+L2501653,P1-A14,ESP109,2025-12-21 16:11,visitatore57536@example.org,35-44,PV,SI,evento
+L2501654,P1-A14,ESP109,2025-12-20 16:02,visitatore73123@example.org,25-34,CO,SI,newsletter
+L2501655,P1-A14,ESP109,2025-12-20 16:28,visitatore84204@example.org,45+,RM,SI,newsletter
+L2501656,P1-A14,ESP109,2025-12-20 13:18,visitatore10480@example.org,18-24,MI,SI,beta test
+L2501657,P1-A14,ESP109,2025-12-21 18:14,visitatore13040@example.org,18-24,MI,SI,beta test
+L2501658,P1-A14,ESP109,2025-12-21 15:23,visitatore43608@example.org,25-34,MB,SI,lavoro/stage
+L2501659,P1-A14,ESP109,2025-12-19 10:25,visitatore10466@example.org,25-34,MB,SI,lavoro/stage
+L2501660,P1-A14,ESP109,2025-12-21 10:17,visitatore20075@example.org,18-24,MI,SI,prodotto
+L2501661,P1-A14,ESP109,2025-12-19 10:32,visitatore53952@example.org,25-34,MI,SI,evento
+L2501662,P1-A14,ESP109,2025-12-20 16:11,visitatore13666@example.org,18-24,VA,SI,evento
+L2501663,P1-A14,ESP109,2025-12-21 10:05,visitatore79977@example.org,25-34,BG,SI,beta test
+L2501664,P1-A14,ESP109,2025-12-19 15:36,visitatore23374@example.org,18-24,LC,SI,prodotto
+L2501665,P1-A14,ESP109,2025-12-20 17:23,visitatore95669@example.org,18-24,MI,SI,newsletter
+L2501666,P2-A07,ESP129,2025-12-20 13:41,visitatore27034@example.org,25-34,BS,SI,lavoro/stage
+L2501667,P2-A07,ESP129,2025-12-21 16:01,visitatore35360@example.org,25-34,VA,SI,lavoro/stage
+L2501668,P2-A07,ESP129,2025-12-20 14:28,visitatore21914@example.org,18-24,GE,SI,lavoro/stage
+L2501669,P2-A07,ESP129,2025-12-21 15:52,visitatore15043@example.org,18-24,TO,SI,evento
+L2501670,P2-A07,ESP129,2025-12-21 12:27,visitatore27948@example.org,35-44,MI,SI,newsletter
+L2501671,P2-A07,ESP129,2025-12-21 15:21,visitatore38432@example.org,18-24,BO,SI,lavoro/stage
+L2501672,P2-A07,ESP129,2025-12-20 16:54,visitatore65285@example.org,25-34,MI,SI,lavoro/stage
+L2501673,P2-A07,ESP129,2025-12-21 12:55,visitatore29583@example.org,18-24,BG,SI,prodotto
+L2501674,P2-A07,ESP129,2025-12-21 09:48,visitatore78165@example.org,18-24,TO,SI,newsletter
+L2501675,P2-A07,ESP129,2025-12-20 12:27,visitatore19664@example.org,25-34,BO,SI,lavoro/stage
+L2501676,P2-A07,ESP129,2025-12-20 11:53,visitatore70244@example.org,45+,BS,SI,evento
+L2501677,P2-A07,ESP129,2025-12-21 12:32,visitatore39880@example.org,18-24,CR,SI,lavoro/stage
+L2501678,P2-A07,ESP129,2025-12-20 10:43,visitatore68693@example.org,25-34,MI,SI,evento
+L2501679,P3-A01,ESP127,2025-12-21 12:57,visitatore10493@example.org,18-24,TO,SI,lavoro/stage
+L2501680,P3-A01,ESP127,2025-12-19 14:37,visitatore11994@example.org,18-24,MI,SI,prodotto
+L2501681,P3-A01,ESP127,2025-12-21 16:48,visitatore67659@example.org,25-34,BG,SI,newsletter
+L2501682,P3-A01,ESP127,2025-12-19 12:20,visitatore18838@example.org,45+,BO,SI,newsletter
+L2501683,P3-A01,ESP127,2025-12-21 16:38,visitatore69618@example.org,25-34,BS,SI,beta test
+L2501684,P2-B12,ESP105,2025-12-19 09:59,visitatore65291@example.org,18-24,TO,SI,newsletter
+L2501685,P2-B12,ESP105,2025-12-19 18:40,visitatore59285@example.org,18-24,CO,SI,beta test
+L2501686,P2-B12,ESP105,2025-12-21 10:10,visitatore12719@example.org,35-44,GE,SI,prodotto
+L2501687,P2-B12,ESP105,2025-12-21 11:22,visitatore17082@example.org,18-24,MI,SI,beta test
+L2501688,P2-B12,ESP105,2025-12-20 15:56,visitatore52406@example.org,25-34,GE,SI,lavoro/stage
+L2501689,P2-B12,ESP105,2025-12-21 14:55,visitatore41160@example.org,25-34,PV,SI,beta test
+L2501690,P2-B12,ESP105,2025-12-20 17:09,visitatore30893@example.org,18-24,VA,SI,prodotto
+L2501691,P2-B12,ESP105,2025-12-19 17:38,visitatore85146@example.org,45+,MI,SI,beta test
+L2501692,P2-B12,ESP105,2025-12-20 12:15,visitatore92752@example.org,25-34,MI,SI,beta test
+L2501693,P2-B12,ESP105,2025-12-19 16:54,visitatore31882@example.org,18-24,NO,SI,lavoro/stage
+L2501694,P2-B12,ESP105,2025-12-20 11:44,visitatore20139@example.org,18-24,GE,SI,evento
+L2501695,P2-B12,ESP105,2025-12-20 14:07,visitatore58555@example.org,45+,CO,SI,evento
+L2501696,P2-B12,ESP105,2025-12-21 17:36,visitatore30343@example.org,18-24,PR,SI,newsletter
+L2501697,P2-B12,ESP105,2025-12-19 15:56,visitatore53592@example.org,45+,MI,SI,beta test
+L2501698,P2-B12,ESP105,2025-12-21 14:59,visitatore61329@example.org,18-24,BO,SI,evento
+L2501699,P2-B12,ESP105,2025-12-21 18:28,visitatore12250@example.org,25-34,BG,SI,evento
+L2501700,P2-B12,ESP105,2025-12-20 16:58,visitatore11439@example.org,18-24,RM,SI,beta test
+L2501701,P2-B12,ESP105,2025-12-19 13:30,visitatore60368@example.org,25-34,MI,SI,prodotto
+L2501702,P2-B12,ESP105,2025-12-20 17:15,visitatore68077@example.org,25-34,TO,SI,prodotto
+L2501703,P2-B12,ESP105,2025-12-19 10:48,visitatore77892@example.org,18-24,NO,SI,newsletter
+L2501704,P2-B12,ESP105,2025-12-19 13:43,visitatore25614@example.org,18-24,MI,SI,newsletter
+L2501705,P2-B12,ESP105,2025-12-21 18:14,visitatore60807@example.org,35-44,MI,SI,newsletter
+L2501706,P2-B12,ESP105,2025-12-20 15:41,visitatore50599@example.org,18-24,MI,SI,newsletter
+L2501707,P2-B12,ESP105,2025-12-21 13:44,visitatore92293@example.org,18-24,GE,SI,beta test

@@ -1,0 +1,24 @@
+# --- SICUREZZA E CREDENZIALI (Fondamentale!) ---
+# Esclude il file di configurazione reale contenente la password di Supabase
+conf/flyway.conf
+*.env
+
+flyway/jre
+flyway/lib
+
+# --- FILE GENERATI DINAMICAMENTE ---
+# Esclude lo script SQL temporaneo rigenerato ad ogni caricamento CSV
+sql/R__import_dati.sql
+
+# --- PYTHON ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# --- AMBIENTI DI SVILUPPO E SISTEMA OPERATIVO ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

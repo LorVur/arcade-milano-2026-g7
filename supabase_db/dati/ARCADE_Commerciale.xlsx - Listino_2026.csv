@@ -1,0 +1,21 @@
+codice,voce,unita,prezzo_unitario_eur,disponibilita,note
+SPAZIO-P1,Area espositiva Console & PC,m²,190,da planimetria,
+SPAZIO-P2,Area espositiva Esports & Community,m²,170,da planimetria,
+SPAZIO-P3,"Area espositiva Indie, Retro & Cosplay",m²,125,da planimetria,
+MAGG-ANGOLO,Maggiorazione stand angolo,% su area,"0,1",,applicata al solo costo area
+MAGG-PENISOLA,Maggiorazione stand penisola,% su area,"0,15",,applicata al solo costo area
+MAGG-ISOLA,Maggiorazione stand isola,% su area,"0,25",,applicata al solo costo area
+SP-STAGE,Naming Main Stage,pacchetto,40000,1,
+SP-TORNEO,Sponsor torneo esports,pacchetto,15000,3,
+SP-COSPLAY,Sponsor contest cosplay,pacchetto,8000,1,
+SP-BADGE,Logo su braccialetto d'ingresso,pacchetto,12000,1,
+SP-SOCIAL,Pacchetto contenuti social,pacchetto,3000,10,
+SP-INDIE,Sponsor Indie Showcase,pacchetto,6000,1,
+EX-EL3,Allaccio elettrico 3 kW,cad.,250,,
+EX-EL6,Allaccio elettrico 6 kW,cad.,420,,
+EX-FIBRA,Connessione fibra dedicata,cad.,600,,
+EX-ARR,Arredo base (al m²),m²,25,,
+EX-PASS,Pass espositore aggiuntivo,cad.,20,,
+EX-PARK,Parcheggio carico/scarico,cad.,60,,
+COND-ACCONTO,Acconto alla firma,%,"0,3",,saldo entro 30 giorni prima dell'apertura
+COND-PRELAZ,Prelazione espositori edizione precedente,,,,fino al 31 marzo 2026 sullo stesso stand
