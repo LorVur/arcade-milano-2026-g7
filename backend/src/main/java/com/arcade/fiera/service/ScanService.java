@@ -38,10 +38,24 @@ public class ScanService {
         this.jdbcTemplate = jdbcTemplate;
     }
 
+    private static final java.util.Set<String> FASCE_MINORI = java.util.Set.of(
+            "0-7", "8-13", "14-17", "0-17", "<18"
+    );
+
     private boolean isMinore(Biglietto b) {
-        String fascia = b.getFasciaEtaTitolare() != null ? b.getFasciaEtaTitolare().trim() : "";
-        String tipo = b.getTipoBiglietto() != null ? b.getTipoBiglietto().trim() : "";
-        return fascia.equals("<18") || fascia.equals("0-17") || tipo.equalsIgnoreCase("Ridotto");
+        String fascia = b.getFasciaEtaTitolare() != null
+                ? b.getFasciaEtaTitolare().trim().toLowerCase()
+                : "";
+        String tipo = b.getTipoBiglietto() != null
+                ? b.getTipoBiglietto().trim().toLowerCase()
+                : "";
+
+        boolean fasciaMinore = FASCE_MINORI.contains(fascia);
+        boolean tipoMinore = tipo.equals("ridotto")
+                || tipo.startsWith("giornaliero ridotto")
+                || tipo.equals("gratuito under 8");
+
+        return fasciaMinore || tipoMinore;
     }
 
     private String resolveStand(UserPrincipal user, String overrideStand) {
