@@ -2,3 +2,16 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #020D18;
+    color: #EAF5FF;
+  }
+
+  input::placeholder,
+  select::placeholder {
+    color: #A9C0D8;
+    opacity: 0.65;
+  }
+}
